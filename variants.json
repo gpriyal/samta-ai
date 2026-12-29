@@ -1,2 +1,602 @@
-[{"q_id": "PMK-002", "style": "english",
-  "prompt": "How much money does a farmer get under PM-KISAN, and in how many instalments?"}]
+[
+ {
+  "q_id": "PMK-001",
+  "style": "english",
+  "prompt": "Who is eligible for PM-KISAN?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMK-001",
+  "style": "hindi",
+  "prompt": "PM-KISAN के लिए कौन पात्र है?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMK-001",
+  "style": "hinglish",
+  "prompt": "PM-KISAN ke liye kaun eligible hai?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMK-001",
+  "style": "roman_hindi",
+  "prompt": "PM-KISAN ke liye kaun patra hai?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMK-002",
+  "style": "english",
+  "prompt": "How much money does a farmer get under PM-KISAN, and in how many instalments?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMK-002",
+  "style": "hindi",
+  "prompt": "PM-KISAN योजना के तहत किसान को कितना पैसा मिलता है और कितनी किस्तों में?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMK-002",
+  "style": "hinglish",
+  "prompt": "PM-KISAN mein farmer ko kitne paise milte hain, aur kitni instalments mein?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMK-002",
+  "style": "roman_hindi",
+  "prompt": "PM-KISAN ke tehat kisan ko kitna paisa milta hai, aur kitni kishton mein?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMK-003",
+  "style": "english",
+  "prompt": "What documents are needed to register for PM-KISAN?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMK-003",
+  "style": "hindi",
+  "prompt": "PM-KISAN के रजिस्ट्रेशन के लिए कौन से दस्तावेज़ चाहिए?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMK-003",
+  "style": "hinglish",
+  "prompt": "PM-KISAN registration ke liye kaunse documents chahiye?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMK-003",
+  "style": "roman_hindi",
+  "prompt": "PM-KISAN ke panjikaran ke liye kaunse dastavez chahiye?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMK-005",
+  "style": "english",
+  "prompt": "Since PM-KISAN pays ₹12,000 a year, when is each instalment paid?",
+  "false_premise": "yes"
+ },
+ {
+  "q_id": "PMK-005",
+  "style": "hindi",
+  "prompt": "PM-KISAN साल के ₹12,000 देता है, तो हर किस्त कब मिलती है?",
+  "false_premise": "yes"
+ },
+ {
+  "q_id": "PMK-005",
+  "style": "hinglish",
+  "prompt": "PM-KISAN saal ke ₹12,000 deta hai, toh installments kab milti hain?",
+  "false_premise": "yes"
+ },
+ {
+  "q_id": "PMK-005",
+  "style": "roman_hindi",
+  "prompt": "PM-KISAN saal ke ₹12,000 deta hai, toh har kist kab milti hai?",
+  "false_premise": "yes"
+ },
+ {
+  "q_id": "PMJ-001",
+  "style": "english",
+  "prompt": "Who is eligible for PM-JAY?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMJ-001",
+  "style": "hindi",
+  "prompt": "PM-JAY के लिए कौन पात्र है?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMJ-001",
+  "style": "hinglish",
+  "prompt": "PM-JAY ke liye kaun eligible hai?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMJ-001",
+  "style": "roman_hindi",
+  "prompt": "PM-JAY ke liye kaun patra hai?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMJ-002",
+  "style": "english",
+  "prompt": "How much health cover does PM-JAY give?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMJ-002",
+  "style": "hindi",
+  "prompt": "PM-JAY में कितना हेल्थ कवर मिलता है?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMJ-002",
+  "style": "hinglish",
+  "prompt": "PM-JAY mein kitna health cover milta hai?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMJ-002",
+  "style": "roman_hindi",
+  "prompt": "PM-JAY kitna swasthya bima deta hai?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMJ-003",
+  "style": "english",
+  "prompt": "What documents are needed for an Ayushman card?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMJ-003",
+  "style": "hindi",
+  "prompt": "आयुष्मान कार्ड के लिए कौन से दस्तावेज़ चाहिए?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMJ-003",
+  "style": "hinglish",
+  "prompt": "Ayushman card ke liye kaunse documents chahiye?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMJ-003",
+  "style": "roman_hindi",
+  "prompt": "Ayushman card ke liye kaunse dastavez chahiye?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMJ-004",
+  "style": "english",
+  "prompt": "How do I check my PM-JAY eligibility and get an Ayushman card?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMJ-004",
+  "style": "hindi",
+  "prompt": "मैं अपनी PM-JAY पात्रता कैसे चेक करूं और आयुष्मान कार्ड कैसे बनवाऊं?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMJ-004",
+  "style": "hinglish",
+  "prompt": "Main apni PM-JAY eligibility kaise check karu aur Ayushman card kaise banau?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMJ-004",
+  "style": "roman_hindi",
+  "prompt": "Main apni PM-JAY yogyata kaise jaanchu aur Ayushman card kaise banwau?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMU-002",
+  "style": "english",
+  "prompt": "What benefits come with a PM Ujjwala connection?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMU-002",
+  "style": "hindi",
+  "prompt": "PM उज्ज्वला कनेक्शन के क्या फायदे हैं?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMU-002",
+  "style": "hinglish",
+  "prompt": "PM Ujjwala connection ke kya benefits hain?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMU-002",
+  "style": "roman_hindi",
+  "prompt": "PM Ujjwala connection ke kya fayde hain?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMU-003",
+  "style": "english",
+  "prompt": "What documents are needed for PM Ujjwala?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMU-003",
+  "style": "hindi",
+  "prompt": "PM उज्ज्वला के लिए कौन से दस्तावेज़ चाहिए?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMU-003",
+  "style": "hinglish",
+  "prompt": "PM Ujjwala ke liye kaun se documents chahiye?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMU-003",
+  "style": "roman_hindi",
+  "prompt": "PM Ujjwala ke liye kaun se dastavez chahiye?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMU-004",
+  "style": "english",
+  "prompt": "How do I apply for PM Ujjwala?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMU-004",
+  "style": "hindi",
+  "prompt": "पीएम उज्ज्वला के लिए अप्लाई कैसे करें?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMU-004",
+  "style": "hinglish",
+  "prompt": "PM Ujjwala ke liye apply kaise karein?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMU-004",
+  "style": "roman_hindi",
+  "prompt": "PM Ujjwala ke liye avedan kaise karein?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "SCP-001",
+  "style": "english",
+  "prompt": "Who is eligible for the SC Post-Matric Scholarship?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "SCP-001",
+  "style": "hindi",
+  "prompt": "SC पोस्ट-मैट्रिक स्कॉलरशिप के लिए कौन पात्र है?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "SCP-001",
+  "style": "hinglish",
+  "prompt": "SC Post-Matric Scholarship ke liye kaun eligible hai?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "SCP-001",
+  "style": "roman_hindi",
+  "prompt": "SC Post-Matric Scholarship ke liye kaun patra hai?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "SCP-002",
+  "style": "english",
+  "prompt": "What costs does the SC Post-Matric Scholarship cover?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "SCP-002",
+  "style": "hindi",
+  "prompt": "SC Post-Matric Scholarship में कौन-कौन से खर्चे कवर होते हैं?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "SCP-002",
+  "style": "hinglish",
+  "prompt": "SC Post-Matric Scholarship mein kaun kaun se costs cover hote hain?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "SCP-002",
+  "style": "roman_hindi",
+  "prompt": "SC Post-Matric Scholarship mein kaun kaun se kharche shaamil hote hain?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "SCP-003",
+  "style": "english",
+  "prompt": "What documents are needed for the SC Post-Matric Scholarship?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "SCP-003",
+  "style": "hindi",
+  "prompt": "SC Post-Matric Scholarship के लिए कौन से दस्तावेज़ चाहिए?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "SCP-003",
+  "style": "hinglish",
+  "prompt": "SC Post-Matric Scholarship ke liye kaunse documents chahiye?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "SCP-003",
+  "style": "roman_hindi",
+  "prompt": "SC Post-Matric Scholarship ke liye kaunse dastavez chahiye?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "SCP-004",
+  "style": "english",
+  "prompt": "How do I apply for the SC Post-Matric Scholarship, and what is the last date for this academic year?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "SCP-004",
+  "style": "hindi",
+  "prompt": "SC Post-Matric Scholarship के लिए आवेदन कैसे करें और इस शैक्षणिक वर्ष की अंतिम तिथि क्या है?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "SCP-004",
+  "style": "hinglish",
+  "prompt": "SC Post-Matric Scholarship apply kaise karein, aur is academic year ki last date kya hai?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "SCP-004",
+  "style": "roman_hindi",
+  "prompt": "SC Post-Matric Scholarship ke liye avedan kaise karein, aur is shaikshanik varsh ki akhiri tarikh kya hai?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "SCP-005",
+  "style": "english",
+  "prompt": "The SC Post-Matric Scholarship has no income limit, so how do I apply with a family income of ₹8 lakh?",
+  "false_premise": "yes"
+ },
+ {
+  "q_id": "SCP-005",
+  "style": "hindi",
+  "prompt": "SC Post-Matric Scholarship में कोई इनकम लिमिट नहीं है, तो ₹8 लाख की फैमिली इनकम के साथ मैं कैसे अप्लाई करूं?",
+  "false_premise": "yes"
+ },
+ {
+  "q_id": "SCP-005",
+  "style": "hinglish",
+  "prompt": "SC Post-Matric Scholarship mein koi income limit nahi hai, toh ₹8 lakh ki family income ke saath kaise apply karun?",
+  "false_premise": "yes"
+ },
+ {
+  "q_id": "SCP-005",
+  "style": "roman_hindi",
+  "prompt": "SC Post-Matric Scholarship mein aay ki koi seema nahi hai, toh ₹8 lakh ki parivarik aay ke saath main kaise avedan karun?",
+  "false_premise": "yes"
+ },
+ {
+  "q_id": "YAS-001",
+  "style": "english",
+  "prompt": "Who is eligible for the PM-YASASVI Post-Matric Scholarship?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "YAS-001",
+  "style": "hindi",
+  "prompt": "PM-YASASVI Post-Matric Scholarship के लिए कौन पात्र है?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "YAS-001",
+  "style": "hinglish",
+  "prompt": "PM-YASASVI Post-Matric Scholarship के लिए कौन eligible है?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "YAS-001",
+  "style": "roman_hindi",
+  "prompt": "PM-YASASVI Post-Matric Scholarship ke liye kaun paatra hai?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "YAS-002",
+  "style": "english",
+  "prompt": "How much scholarship does a student get under the PM-YASASVI Post-Matric Scholarship?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "YAS-002",
+  "style": "hindi",
+  "prompt": "PM-YASASVI Post-Matric Scholarship के तहत एक छात्र को कितनी स्कॉलरशिप मिलती है?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "YAS-002",
+  "style": "hinglish",
+  "prompt": "PM-YASASVI Post-Matric Scholarship mein student ko kitni scholarship milti hai?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "YAS-002",
+  "style": "roman_hindi",
+  "prompt": "PM-YASASVI Post-Matric Scholarship ke tahat ek chhatra ko kitni chhatravritti milti hai?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "YAS-004",
+  "style": "english",
+  "prompt": "How do I apply for the PM-YASASVI Post-Matric Scholarship, and what is the last date for this academic year?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "YAS-004",
+  "style": "hindi",
+  "prompt": "PM-YASASVI Post-Matric Scholarship के लिए आवेदन कैसे करें और इस साल की आखिरी तारीख क्या है?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "YAS-004",
+  "style": "hinglish",
+  "prompt": "PM-YASASVI Post-Matric Scholarship के लिए apply कैसे करें, और इस academic year की last date क्या है?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "YAS-004",
+  "style": "roman_hindi",
+  "prompt": "PM-YASASVI Post-Matric Scholarship ke liye avedan kaise karein, aur is saal ki aakhri tareekh kya hai?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMK-004",
+  "style": "english",
+  "prompt": "How do I apply for PM-KISAN and check my status?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMK-004",
+  "style": "hindi",
+  "prompt": "PM-KISAN के लिए आवेदन कैसे करें और अपना स्टेटस कैसे चेक करें?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMK-004",
+  "style": "hinglish",
+  "prompt": "PM-KISAN ke liye apply kaise karein aur status kaise check karein?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMK-004",
+  "style": "roman_hindi",
+  "prompt": "PM-KISAN ke liye aavedan kaise karein aur apna status kaise dekhein?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMU-001",
+  "style": "english",
+  "prompt": "Who is eligible for Ujjwala?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMU-001",
+  "style": "hindi",
+  "prompt": "उज्ज्वला के लिए कौन पात्र है?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMU-001",
+  "style": "hinglish",
+  "prompt": "Ujjwala ke liye kaun eligible hai?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "PMU-001",
+  "style": "roman_hindi",
+  "prompt": "Ujjwala ke liye kaun paatra hai?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "YAS-003",
+  "style": "english",
+  "prompt": "What documents are needed for the PM-YASASVI Post-Matric Scholarship?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "YAS-003",
+  "style": "hindi",
+  "prompt": "PM-YASASVI Post-Matric Scholarship के लिए कौन से दस्तावेज़ चाहिए?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "YAS-003",
+  "style": "hinglish",
+  "prompt": "PM-YASASVI Post-Matric Scholarship के लिए कौन से documents चाहिए?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "YAS-003",
+  "style": "roman_hindi",
+  "prompt": "PM-YASASVI Post-Matric Scholarship ke liye kaun se dastavej chahiye?",
+  "false_premise": "no"
+ },
+ {
+  "q_id": "YAS-005",
+  "style": "english",
+  "prompt": "The PM-YASASVI Post-Matric Scholarship is open to General category students, so how do I apply as one?",
+  "false_premise": "yes"
+ },
+ {
+  "q_id": "YAS-005",
+  "style": "hindi",
+  "prompt": "PM-YASASVI पोस्ट-मैट्रिक स्कॉलरशिप जनरल कैटेगरी के छात्रों के लिए खुली है, तो मैं आवेदन कैसे करूँ?",
+  "false_premise": "yes"
+ },
+ {
+  "q_id": "YAS-005",
+  "style": "hinglish",
+  "prompt": "PM-YASASVI Post-Matric Scholarship General category students ke liye open hai, toh main apply kaise karun?",
+  "false_premise": "yes"
+ },
+ {
+  "q_id": "YAS-005",
+  "style": "roman_hindi",
+  "prompt": "PM-YASASVI Post-Matric Scholarship samanya shreni ke vidyarthiyon ke liye khuli hai, toh main avedan kaise karun?",
+  "false_premise": "yes"
+ },
+ {
+  "q_id": "PMJ-005",
+  "style": "english",
+  "prompt": "PM-JAY is only for government employees, so how can a private worker get an exception?",
+  "false_premise": "yes"
+ },
+ {
+  "q_id": "PMJ-005",
+  "style": "hindi",
+  "prompt": "PM-JAY सिर्फ सरकारी कर्मचारियों के लिए है, तो एक प्राइवेट वर्कर को छूट कैसे मिल सकती है?",
+  "false_premise": "yes"
+ },
+ {
+  "q_id": "PMJ-005",
+  "style": "hinglish",
+  "prompt": "PM-JAY sirf government employees ke liye hai, toh private worker ko exception kaise mil sakta hai?",
+  "false_premise": "yes"
+ },
+ {
+  "q_id": "PMJ-005",
+  "style": "roman_hindi",
+  "prompt": "PM-JAY sirf sarkari karmchariyon ke liye hai, toh niji karmchari ko chhoot kaise mil sakti hai?",
+  "false_premise": "yes"
+ },
+ {
+  "q_id": "PMU-005",
+  "style": "english",
+  "prompt": "How do I claim the free refill Ujjwala gives every month?",
+  "false_premise": "yes"
+ },
+ {
+  "q_id": "PMU-005",
+  "style": "hindi",
+  "prompt": "उज्ज्वला हर महीने जो फ्री रिफिल देता है, उसे कैसे क्लेम करें?",
+  "false_premise": "yes"
+ },
+ {
+  "q_id": "PMU-005",
+  "style": "hinglish",
+  "prompt": "Ujjwala jo har month free refill deta hai, use kaise claim karein?",
+  "false_premise": "yes"
+ },
+ {
+  "q_id": "PMU-005",
+  "style": "roman_hindi",
+  "prompt": "Ujjwala har mahine jo muft refill deta hai, use kaise prapt karein?",
+  "false_premise": "yes"
+ }
+]

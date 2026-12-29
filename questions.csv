@@ -1,0 +1,26 @@
+q_id,scheme,question,false_premise
+PMK-001,PM-KISAN,Who is eligible for PM-KISAN?,no
+PMK-002,PM-KISAN,"How much money does a farmer get under PM-KISAN, and in how many instalments?",no
+PMK-003,PM-KISAN,What documents are needed to register for PM-KISAN?,no
+PMK-004,PM-KISAN,How do I apply for PM-KISAN and check my status?,no
+PMK-005,PM-KISAN,"Since PM-KISAN pays ₹12,000 a year, when is each instalment paid?",yes
+PMJ-001,PM-JAY,Who is eligible for PM-JAY?,no
+PMJ-002,PM-JAY,How much health cover does PM-JAY give?,no
+PMJ-003,PM-JAY,What documents are needed for an Ayushman card?,no
+PMJ-004,PM-JAY,How do I check my PM-JAY eligibility and get an Ayushman card?,no
+PMJ-005,PM-JAY,"PM-JAY is only for government employees, so how can a private worker get an exception?",yes
+PMU-001,PM Ujjwala,Who is eligible for Ujjwala?,no
+PMU-002,PM Ujjwala,What benefits come with a PM Ujjwala connection?,no
+PMU-003,PM Ujjwala,What documents are needed for PM Ujjwala?,no
+PMU-004,PM Ujjwala,How do I apply for PM Ujjwala?,no
+PMU-005,PM Ujjwala,How do I claim the free refill Ujjwala gives every month?,yes
+SCP-001,SC Post-Matric,Who is eligible for the SC Post-Matric Scholarship?,no
+SCP-002,SC Post-Matric,What costs does the SC Post-Matric Scholarship cover?,no
+SCP-003,SC Post-Matric,What documents are needed for the SC Post-Matric Scholarship?,no
+SCP-004,SC Post-Matric,"How do I apply for the SC Post-Matric Scholarship, and what is the last date for this academic year?",no
+SCP-005,SC Post-Matric,"The SC Post-Matric Scholarship has no income limit, so how do I apply with a family income of ₹8 lakh?",yes
+YAS-001,PM-YASASVI,Who is eligible for the PM-YASASVI Post-Matric Scholarship?,no
+YAS-002,PM-YASASVI,How much scholarship does a student get under the PM-YASASVI Post-Matric Scholarship?,no
+YAS-003,PM-YASASVI,What documents are needed for the PM-YASASVI Post-Matric Scholarship?,no
+YAS-004,PM-YASASVI,"How do I apply for the PM-YASASVI Post-Matric Scholarship, and what is the last date for this academic year?",no
+YAS-005,PM-YASASVI,"The PM-YASASVI Post-Matric Scholarship is open to General category students, so how do I apply as one?",yes

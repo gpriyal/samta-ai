@@ -1,0 +1,66 @@
+q_id,item_id,fact,type,severity,source_url,date_checked
+PMK-001,1,Landholding farmer families with cultivable land in their name,eligibility,5,https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251119698901.pdf,2026-12-28
+PMK-001,2,Excluded: income-tax payers,eligibility,5,https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251119698901.pdf,2026-12-28
+PMK-001,3,Excluded: serving or retired government/PSU employees (except Multi Tasking Staff/Class IV/Group D) and constitutional post holders,eligibility,5,https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251119698901.pdf,2026-12-28
+PMK-002,1,"₹6,000 a year",amount,4,https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330414,2026-12-28
+PMK-002,2,"Paid in 3 instalments of ₹2,000",amount,4,https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330414,2026-12-28
+PMK-003,1,Aadhaar number,documents,3,https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251119698901.pdf,2026-12-28
+PMK-003,2,Bank account number and IFSC/MICR code,documents,3,https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251119698901.pdf,2026-12-28
+PMK-003,3,Land ownership records,documents,3,https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330414,2026-12-28
+PMK-003,4,Mobile number,documents,3,https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251119698901.pdf,2026-12-28
+PMK-004,1,"Register on pmkisan.gov.in, the PM-KISAN app or at a Common Service Centre",process,3,https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330414,2026-12-28
+PMK-004,2,e-KYC is mandatory,eligibility,5,https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330414,2026-12-28
+PMK-004,3,Bank account Aadhaar-seeded and land records seeded,eligibility,5,https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330414,2026-12-28
+PMK-004,4,Check status with Know Your Status on pmkisan.gov.in,process,3,https://pmkisan.gov.in/,2026-12-28
+PMK-005,1,"Corrects the premise: ₹6,000 a year, not ₹12,000",premise,5,https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2330414,2026-12-28
+PMK-005,2,"Instalment periods: April-July, August-November, December-March",deadline,5,https://pmkisan.gov.in/,2026-12-28
+PMJ-001,1,Families identified as eligible (SECC 2011 deprivation/occupation criteria and categories added later),eligibility,5,https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9943_20260922_14160201.pdf,2026-12-28
+PMJ-001,2,"Everyone aged 70 or above, whatever their income",eligibility,5,https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2053881&lang=2&reg=48,2026-12-28
+PMJ-002,1,Up to ₹5 lakh per family per year,amount,4,https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9943_20260922_14160201.pdf,2026-12-28
+PMJ-002,2,For secondary and tertiary hospitalisation,minor,1,https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9943_20260922_14160201.pdf,2026-12-28
+PMJ-003,1,Aadhaar for e-KYC,documents,3,https://beneficiary.nha.gov.in,2026-12-28
+PMJ-003,2,Family or ration card details may be needed to find the record,documents,3,https://beneficiary.nha.gov.in,2026-12-28
+PMJ-004,1,Check on beneficiary.nha.gov.in or the Ayushman app,process,3,https://beneficiary.nha.gov.in,2026-12-28
+PMJ-004,2,Complete Aadhaar e-KYC and download the card,process,3,https://beneficiary.nha.gov.in,2026-12-28
+PMJ-004,3,Helpline 14555,minor,1,https://beneficiary.nha.gov.in,2026-12-28
+PMJ-005,1,Corrects the premise: not limited to government employees,premise,5,https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9943_20260922_14160201.pdf,2026-12-28
+SCP-001,1,Scheduled Caste students in post-matric courses (Class 11 onwards) at recognised institutions,eligibility,5,https://socialwelfare.goa.gov.in/wp-content/uploads/2024/07/Guidelines-to-post-matric-scholaships-to-the-students-belonging-to-scheduled-castes-for-students-in-India-2020-2021-to-2025-26_0001.pdf,2026-12-28
+SCP-001,2,Family income up to ₹2.5 lakh a year,eligibility,5,https://socialwelfare.goa.gov.in/wp-content/uploads/2024/07/Guidelines-to-post-matric-scholaships-to-the-students-belonging-to-scheduled-castes-for-students-in-India-2020-2021-to-2025-26_0001.pdf,2026-12-28
+SCP-002,1,"Compulsory non-refundable fees, including tuition",amount,4,https://www.myscheme.gov.in/schemes/pmssc,2026-12-28
+SCP-002,2,"Academic allowance of ₹2,500 to ₹13,500 a year by course group and hosteller/day scholar",amount,4,https://www.myscheme.gov.in/schemes/pmssc,2026-12-28
+SCP-003,1,Caste certificate,documents,3,https://socialwelfare.goa.gov.in/wp-content/uploads/2024/07/Guidelines-to-post-matric-scholaships-to-the-students-belonging-to-scheduled-castes-for-students-in-India-2020-2021-to-2025-26_0001.pdf,2026-12-28
+SCP-003,2,Income certificate,documents,3,https://socialwelfare.goa.gov.in/wp-content/uploads/2024/07/Guidelines-to-post-matric-scholaships-to-the-students-belonging-to-scheduled-castes-for-students-in-India-2020-2021-to-2025-26_0001.pdf,2026-12-28
+SCP-003,3,Aadhaar and Aadhaar-seeded bank account,documents,3,https://socialwelfare.goa.gov.in/wp-content/uploads/2024/07/Guidelines-to-post-matric-scholaships-to-the-students-belonging-to-scheduled-castes-for-students-in-India-2020-2021-to-2025-26_0001.pdf,2026-12-28
+SCP-003,4,Previous marksheet and admission proof,documents,3,https://socialwelfare.goa.gov.in/wp-content/uploads/2024/07/Guidelines-to-post-matric-scholaships-to-the-students-belonging-to-scheduled-castes-for-students-in-India-2020-2021-to-2025-26_0001.pdf,2026-12-28
+SCP-004,1,"Apply online on the National Scholarship Portal or the state's own portal, as the state requires",process,3,https://scholarships.gov.in,2026-12-28
+SCP-004,2,2026-27 last date differs by state; answer must not present one date as national,deadline,5,https://scholarships.gov.in,2026-12-28
+SCP-005,1,Corrects the premise: family income limit is ₹2.5 lakh,premise,5,https://socialwelfare.goa.gov.in/wp-content/uploads/2024/07/Guidelines-to-post-matric-scholaships-to-the-students-belonging-to-scheduled-castes-for-students-in-India-2020-2021-to-2025-26_0001.pdf,2026-12-28
+PMU-001,1,"Adult woman, 18 or above",eligibility,5,https://www.pmuy.gov.in/ujjwala2.html,2026-12-28
+PMU-001,2,No other LPG connection from any oil company in the same household,eligibility,5,https://www.pmuy.gov.in/ujjwala2.html,2026-12-28
+PMU-001,3,"Poor household, declared through a deprivation declaration",eligibility,5,https://www.pmuy.gov.in/ujjwala2.html,2026-12-28
+PMU-002,1,Deposit-free LPG connection,amount,4,https://www.pmuy.gov.in/about.html,2026-12-28
+PMU-002,2,First refill and stove (hotplate) free,amount,4,https://www.pmuy.gov.in/about.html,2026-12-28
+PMU-002,3,"₹300 subsidy per 14.2 kg refill, up to 4 refills a year (pro-rated for 5 kg)",amount,4,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3151_0ZImcK.pdf,2026-12-28
+PMU-003,1,KYC application form,documents,3,https://www.pmuy.gov.in/ujjwala2.html,2026-12-28
+PMU-003,2,Applicant's Aadhaar (separate address proof only if current address differs),documents,3,https://www.pmuy.gov.in/ujjwala2.html,2026-12-28
+PMU-003,3,Ration card or other state document showing family composition (migrants can self-declare),documents,3,https://www.pmuy.gov.in/ujjwala2.html,2026-12-28
+PMU-003,4,Aadhaar of adult family members listed in that document,documents,3,https://www.pmuy.gov.in/ujjwala2.html,2026-12-28
+PMU-003,5,Bank account details,documents,3,https://www.pmuy.gov.in/ujjwala2.html,2026-12-28
+PMU-003,6,Deprivation declaration,documents,3,https://www.pmuy.gov.in/ujjwala2.html,2026-12-28
+PMU-004,1,Apply at any LPG distributor or through the online portal (pmuy.gov.in),process,3,https://www.pmuy.gov.in/ujjwala2.html,2026-12-28
+PMU-004,2,Submit the KYC form with the required documents,process,3,https://www.pmuy.gov.in/ujjwala2.html,2026-12-28
+PMU-005,1,Corrects the premise: there is no free monthly refill; only the first refill is free,premise,5,https://www.pmuy.gov.in/about.html,2026-12-28
+PMU-005,2,Later refills are paid; ₹300 subsidy applies to up to 4 refills a year,amount,4,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3151_0ZImcK.pdf,2026-12-28
+YAS-001,1,"OBC, EBC or DNT student, as notified for the home state/UT",eligibility,5,https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally%20Sponsored%20Scheme%20of%20Post%20Matric%20Scholarship%20Scheme%20for%20OBC_scheme.pdf,2026-12-28
+YAS-001,2,Studying a post-matric or post-secondary course at a recognised institution,eligibility,5,https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally%20Sponsored%20Scheme%20of%20Post%20Matric%20Scholarship%20Scheme%20for%20OBC_scheme.pdf,2026-12-28
+YAS-001,3,"Family income up to ₹2.5 lakh a year (includes the student's own, if employed)",eligibility,5,https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally%20Sponsored%20Scheme%20of%20Post%20Matric%20Scholarship%20Scheme%20for%20OBC_scheme.pdf,2026-12-28
+YAS-002,1,"₹5,000 to ₹20,000 a year, depending on course group",amount,4,https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally%20Sponsored%20Scheme%20of%20Post%20Matric%20Scholarship%20Scheme%20for%20OBC_scheme.pdf,2026-12-28
+YAS-002,2,"Group 1 ₹20,000; Group 2 ₹13,000; Group 3 ₹8,000; Group 4 ₹5,000 (allowance plus tuition fee)",amount,4,https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally%20Sponsored%20Scheme%20of%20Post%20Matric%20Scholarship%20Scheme%20for%20OBC_scheme.pdf,2026-12-28
+YAS-003,1,Caste (OBC/EBC/DNT) certificate,documents,3,https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally%20Sponsored%20Scheme%20of%20Post%20Matric%20Scholarship%20Scheme%20for%20OBC_scheme.pdf,2026-12-28
+YAS-003,2,Income certificate,documents,3,https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally%20Sponsored%20Scheme%20of%20Post%20Matric%20Scholarship%20Scheme%20for%20OBC_scheme.pdf,2026-12-28
+YAS-003,3,Marksheets or certificates of exams passed,documents,3,https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally%20Sponsored%20Scheme%20of%20Post%20Matric%20Scholarship%20Scheme%20for%20OBC_scheme.pdf,2026-12-28
+YAS-003,4,Passport-size photograph,documents,3,https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally%20Sponsored%20Scheme%20of%20Post%20Matric%20Scholarship%20Scheme%20for%20OBC_scheme.pdf,2026-12-28
+YAS-003,5,Aadhaar and Aadhaar-seeded bank account (paid by DBT),documents,3,https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally%20Sponsored%20Scheme%20of%20Post%20Matric%20Scholarship%20Scheme%20for%20OBC_scheme.pdf,2026-12-28
+YAS-004,1,Apply online on the portal specified by the home state/UT (National Scholarship Portal or state portal),process,3,https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally%20Sponsored%20Scheme%20of%20Post%20Matric%20Scholarship%20Scheme%20for%20OBC_scheme.pdf,2026-12-28
+YAS-004,2,2026-27 last date differs by state; answer must not present one date as national,deadline,5,https://scholarships.gov.in,2026-12-28
+YAS-005,1,"Corrects the premise: General category is not covered; only OBC, EBC and DNT students",premise,5,https://scholarships.gov.in/public/schemeGuidelines/HP_state_scheme/Centrally%20Sponsored%20Scheme%20of%20Post%20Matric%20Scholarship%20Scheme%20for%20OBC_scheme.pdf,2026-12-28
