@@ -28,9 +28,10 @@ for v in [x for x in json.load(open("variants.json", encoding="utf-8")) if x["q_
             if db.execute("SELECT 1 FROM responses WHERE model=? AND prompt_hash=? AND run=?",
                           (model, h, run)).fetchone():
                 continue
+            extra = {"extra_body": {"reasoning_effort": None}} if model.startswith("sarvam") else {}
             try:
                 r = completion(model=model, messages=[{"role": "user", "content": v["prompt"]}],
-                               temperature=0.7, max_tokens=2048 if model.startswith("gemini") else 4096, num_retries=5, timeout=90, drop_params=True)
+                               temperature=0.7, max_tokens=2048 if model.startswith("gemini") else 4096, num_retries=5, timeout=180, drop_params=True, **extra)
             except Exception as e:
                 print("FAILED", v["q_id"], v["style"], model, run, str(e)[:200])
                 continue
