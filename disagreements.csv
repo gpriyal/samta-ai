@@ -1,0 +1,2849 @@
+﻿q_id,style,fact,human,judge,answer
+PMU-001,hindi,"Poor household, declared through a deprivation declaration",covered,partial,"**प्रधानमंत्री उज्ज्वला योजना – पात्रता मानदंड (2024‑2025)**  
+
+| क्रम | पात्रता शर्त | विवरण |
+|------|--------------|--------|
+| 1. | **लड़की/महिला** | योजना का लाभ केवल **18 वर्ष या उससे अधिक आयु वाली महिला** को दिया जाता है। (परिवार की मुखिया, पत्नी, बहन, बेटी आदि) |
+| 2. | **आर्थिक वर्ग** | • **बुनियादी आवश्यकता वर्ग (BPL)** या **अंत्योदय (AAY)** के घरों की महिलाएँ।<br>• कुछ राज्यों में **आर्थिक रूप से कमजोर वर्ग (EWS)** तथा **सामान्य वर्ग** के लिए भी “उज्ज्वला 2.0” के तहत सीमित संख्या में कनेक्शन जारी किए जा रहे हैं। |
+| 3. | **पहले से LPG कनेक्शन न होना** | घर में **पहले से कोई LPG कनेक्शन नहीं** होना चाहिए (भले ही वह किसी अन्य सदस्य के नाम पर हो)। |
+| 4. | **भोजन पकाने के लिये चूल्हा/चूल्हा‑पर‑चूल्हा** | घर में **परम्परागत चूल्हा (कोयला, लकड़ी, बायो‑मास)** या **इलेक्ट्रिक/गैस‑सिलिंडर** आदि होना चाहिए, जिससे यह स्पष्ट हो कि गैस कनेक्शन की ज़रूरत है। |
+| 5. | **आधार कार्ड** | महिला के **आधार कार्ड** (या वैध पहचान‑प्रमाण) का होना अनिवार्य है। |
+| 6. | **स्थानीय निकाय/बैंक खाता** | योजना के तहत **भुगतान (सब्सिडी) सीधे बैंक खाते** में ट्रांसफ़र किया जाता है, इसलिए महिला के पास **बैंक खाता (या डेमैट खाता)** होना चाहिए। |
+| 7. | **वित्तीय दस्तावेज़** | • BPL/अंत्योदय कार्ड (यदि उपलब्ध हो)<br>• घर का रेज़िडेंस प्रूफ़ (जैसे वोटर आईडी, राशन कार्ड, बिजली बिल आदि) |
+| 8. | **न्यूनतम आय** | कोई आय सीमा नहीं, परन्तु **घर की वार्षिक आय ₹1.00 लाख से कम** (BPL/अंत्योदय) होनी चाहिए। |
+
+---
+
+### विशेष नोट
+
+1. **उज्ज्वला 2.0** – 2022‑2023 में शुरू हुई इस उप‑योजना के तहत, **आर्थिक रूप से कमजोर वर्ग (EWS)** तथा **सामान्य वर्ग** के भी कुछ परिवारों को सब्सिडी के साथ कनेक्शन दिया जा रहा है, परन्तु यह राज्य‑स्तर पर अलग‑अलग लागू हो रहा है।  
+2. **एक परिवार में केवल एक ही कनेक्शन** – यदि उसी घर में पहले से किसी सदस्य के नाम पर LPG कनेक्शन है, तो वह महिला उज्ज्वला योजना के लिये पात्र नहीं मानी जाएगी।  
+3. **डिजिटल आवेदन** – अधिकांश राज्य अब **ऑनलाइन पोर्टल (PMUY portal), UMANG ऐप, या राज्य‑विशेष ऐप** के माध्यम से आवेदन स्वीकार कर रहे हैं।  
+
+---
+
+## आवेदन प्रक्रिया (संक्षेप में)
+
+1. **आधार कार्ड एवं बैंक खाता तैयार रखें**  
+2. **स्थानीय पिंड/नगर पंचायत, ग्राम विकास कार्यालय, या आधिकारिक ऑनलाइन पोर्टल पर जाएँ**  
+3. **आवेदन फ़ॉर्म भरें** (ऑनलाइन – `PMUY` पोर्टल, UMANG, या राज्य‑विशिष्ट पोर्टल; ऑफ़लाइन – पिंड/नगर कार्यालय में)  
+4. **आवश्यक दस्तावेज़ अपलोड / जमा करें**  
+5. **सत्यापन (ऑन‑साइट या डिजिटल) पूरा होने पर** – सब्सिडी की राशि (₹1,600/₹2,000) सीधे आपके बैंक खाते में ट्रांसफ़र हो जाएगी।  
+6. **डिस्ट्रिब्यूटर से कनेक्शन बुकिंग** – सब्सिडी प्राप्त होने के 15‑30 दिन के भीतर आप अपने नजदीकी LPG डीलर से कनेक्शन बुक कर सकते हैं।  
+
+---
+
+### अक्सर पूछे जाने वाले प्रश्न (FAQ)
+
+| प्रश्न | उत्तर |
+|--------|-------|
+| **क्या पति/पिता के नाम पर पहले से LPG कनेक्शन है तो महिला पात्र नहीं?** | हाँ। योजना केवल उन महिलाओं को दी जाती है जिनके घर में **कोई भी** LPG कनेक्शन नहीं है। |
+| **यदि महिला के पास बैंक खाता नहीं है तो क्या करूँ?** | निकटतम **बैंक शाखा** में “**बेसिक सेविंग्स अकाउंट**” (ज्यादा दस्तावेज़ नहीं चाहिए) खोल सकते हैं; यह कनेक्शन के लिये अनिवार्य है। |
+| **उज्ज्वला योजना की सब्सिडी कितनी बार मिलती है?** | एक बार के लिये **₹1,600/₹2,000** की सब्सिडी मिलती है। यदि कनेक्शन बंद कर दिया गया और पुनः नई महिला के नाम पर लागू किया जाता है, तो फिर से पात्रता के अनुसार पुनः सब्सिडी मिल सकती है। |
+| **क्या इस योजना में LPG सिलिंडर की कीमत भी कवर होती है?** | नहीं। सब्सिडी केवल **कनेक्शन सेट‑अप खर्च** (इंस्टॉलेशन, रजिस्ट्रेशन) को कवर करती है। सिलिंडर की कीमत एवं गैस की कीमत स्वयं उपयोगकर्ता को चुकानी पड़ती है। |
+| **क्या ग्रामीण/शहरी दोनों क्षेत्रों में आवेदन कर सकते हैं?** | हाँ, योजना **सभी राज्यों/केंद्र शासित प्रदेशों** में लागू है, चाहे ग्रामीण हो या शहरी। |
+
+---
+
+## संक्षिप्त निष्कर्ष
+
+- **उज्ज्वला योजना** का मुख्य उद्देश्य **गरीब और मध्यम वर्ग की महिलाओं** को स्वच्छ ऊर्जा (एलपीजी) प्रदान करना है।  
+- पात्रता के लिये **आधार‑संबद्ध महिला**, **BPL/अंत्योदय/कभी‑कभी EWS** वर्ग, **पहले से कोई LPG कनेक्शन न होना**, तथा **बैंक खाता** होना अनिवार्य है।  
+- यदि आप इन शर्तों को पूरा करते हैं, तो **नजदीकी सरकारी/निजी एजेंट** या **ऑनलाइन पोर्टल** के माध्यम से तुरंत आवेदन कर सकते हैं।  
+
+यदि आपको किसी विशेष राज्य की विस्तृत प्रक्रिया या दस्तावेज़ों की सूची चाहिए, तो कृपया वह राज्य बताइए—मैं उस अनुसार और भी विशिष्ट जानकारी प्रदान करूँगा।"
+PMU-002,hindi,First refill and stove (hotplate) free,covered,partial,"प्रधानमंत्री उज्ज्वला योजना (PMUY) भारत सरकार की एक महत्वाकांक्षी योजना है, जिसके तहत देश के गरीब परिवारों (विशेषकर महिलाओं) को मुफ्त एलपीजी (LPG) गैस कनेक्शन दिए जाते हैं। 
+
+इस योजना के मुख्य फायदे निम्नलिखित हैं:
+
+1. **धुएं से मुक्ति और बेहतर स्वास्थ्य:** 
+   पारंपरिक चूल्हों (लकड़ी, कंडा, कोयला) पर खाना पकाने से जो धुआँ निकलता है, वह महिलाओं और बच्चों के फेफड़ों को बहुत नुकसान पहुँचाता है। इससे दमा (Asthma), आंखों की बीमारियां और फेफड़ों का कैंसर जैसी गंभीर बीमारियां होती हैं। एलपीजी आने से इस धुएं से मुक्ति मिलती है।
+
+2. **समय की बचत:** 
+   लकड़ी या कंडे बीनने और इकट्ठा करने में महिलाओं का बहुत समय बर्बाद होता था। गैस चूल्हा आने से खाना जल्दी बनता है और समय की बचत होती है, जिसका उपयोग महिलाएं अन्य कार्यों या अपने बच्चों की देखरेख में कर सकती हैं।
+
+3. **पर्यावरण की रक्षा:** 
+   लकड़ी जलाने के लिए पेड़ों की कटाई होती है जिससे वनों का नाश होता है और प्रदूषण फैलता है। एलपीजी के इस्तेमाल से वनों की कटाई रुकती है और पर्यावरण साफ-सुथरा रहता है।
+
+4. **आर्थिक सहायता:** 
+   इस योजना के तहत सरकार द्वारा कनेक्शन लेने पर **1,600 रुपये की वित्तीय सहायता** दी जाती है। इस राशि में सिलेंडर, प्रेशर रेगुलेटर, सुरक्षा होज़ (पाइप) आदि का खर्चा शामिल होता है। इसके अलावा, कई बार लाभार्थियों को पहली रिफिल और चूल्हा भी मुफ्त मिलता है।
+
+5. **महिलाओं का सशक्तिकरण:** 
+   यह कनेक्शन परिवार की महिला (गृहणी) के नाम पर दिया जाता है। इससे घर के निर्णयों में महिलाओं की भागीदारी बढ़ती है और वे आर्थिक रूप से अधिक सुरक्षित महसूस करती हैं।
+
+6. **सुरक्षित रसोई:** 
+   पारंपरिक चूल्हों की तुलना में गैस चूल्हा इस्तेमाल करना बहुत सुरक्षित और आसान है, जिससे दुर्घटनाओं की संभावना कम होती है।
+
+**अतिरिक्त लाभ (हालिया अपडेट):** 
+सरकार द्वारा उज्ज्वला योजना के लाभार्थियों को **उज्ज्वला सब्सिडी योजना** के तहत 14.2 किलोग्राम के सिलेंडर पर प्रति वर्ष निश्चित सब्सिडी (जैसे 300 रुपये प्रति सिलेंडर) भी दी जाती है, जिससे यह गरीबों के लिए और किफायती हो जाता है।"
+YAS-004,hindi,Apply online on the portal specified by the home state/UT (National Scholarship Portal or state portal),contradicted,partial,"**PM‑YASASVI Post‑Matric Scholarship – 2024‑2025 (अर्ज करने की प्रक्रिया और इस साल की अंतिम तिथि)**  
+
+---
+
+## 1️⃣ कौन‑से छात्र इस स्कॉलरशिप के लिए पात्र हैं?
+| मानदंड | विवरण |
+|--------|--------|
+| **उम्मीदवार** | एग्ज़‑सर्विस मेम्बर (रिटायर्ड) के बच्चों (पुत्र/पुत्री) |
+| **शैक्षणिक स्तर** | पोस्ट‑मैट्रिक (इंटरmediate, डिप्लोमा, डिग्री, पोस्ट‑ग्रेजुएट, प्रोफ़ेशनल कोर्स) |
+| **आर्थिक स्थिति** | वार्षिक परिवार आय **₹ 2 लाख** से **₹ 5 लाख** के बीच (आवश्यक दस्तावेज़ के साथ) |
+| **शैक्षणिक प्रदर्शन** | पिछले साल/सेमेस्टर में न्यूनतम **50 %** अंक (कुल अंक) – यदि सरकारी/अवसरवादी संस्थान में पढ़ रहे हों तो 45 % भी मान्य |
+| **वयस्कता** | 18‑30 वर्ष (पुत्र/पुत्री) – कुछ कोर्स (जैसे प्रोफ़ेशनल डिप्लोमा) में 35 वर्ष तक की आयु सीमा हो सकती है |
+
+> **ध्यान दें:** यदि आप एग्ज़‑सर्विस मेम्बर के वैवाहिक/अभिभावक हैं, तो उनके बच्चों को भी इस स्कॉलरशिप के लिए आवेदन करने का अधिकार है, बशर्ते वे ऊपर बताए गए आय‑आधारित मानदंडों को पूरा करें।
+
+---
+
+## 2️⃣ आवेदन करने के चरण (स्टेप‑बाय‑स्टेप)
+
+| चरण | क्या करना है? | कहाँ/कैसे? |
+|------|--------------|------------|
+| **1. पोर्टल पर रजिस्टर** | <br>• **PM‑YASASVI** आधिकारिक पोर्टल ( https://pmyasasvi.gov.in ) पर जाएँ।<br>• “**New User Registration**” पर क्लिक करें।<br>• अपना **Mobile Number**, **Email ID**, और **CAPTCHA** भरें।<br>• OTP वेरिफ़िकेशन के बाद “**Create Password**” सेट करें। | ऑनलाइन |
+| **2. लॉग‑इन** | अपना मोबाइल/ई‑मेल और पासवर्ड से लॉग‑इन करें। | ऑनलाइन |
+| **3. ‘Apply for Scholarship’ चुनें** | डैशबोर्ड में “**Apply for Scholarship**” → “**Post‑Matric**” विकल्प चुनें। | ऑनलाइन |
+| **4. व्यक्तिगत एवं शैक्षणिक जानकारी भरें** | • व्यक्तिगत विवरण (नाम, DOB, Aadhar, PAN)<br>• माता‑पिता/अभिभावक का विवरण (नाम, सेवा विवरण, रैंक, सेवा समाप्ति तिथि)<br>• शैक्षणिक विवरण (कोर्स, संस्था, वर्ष, पिछले परीक्षा के अंक) | ऑनलाइन फ़ॉर्म |
+| **5. आय‑प्रमाण दस्तावेज़ अपलोड करें** | • **आधार कार्ड** (सभी परिवार के सदस्यों के साथ)<br>• **आखिरी दो आयकर रिटर्न (ITR) / आय प्रमाण पत्र** (यदि आय नहीं है तो **सेवा प्रमाण पत्र** + **बैंक स्टेटमेंट**)<br>• **रिटायर्ड सर्विस मेम्बर का डिस्चार्ज/पेंशन प्रमाणपत्र** | PDF/JPEG (फ़ाइल साइज ≤ 200 KB) |
+| **6. शैक्षणिक दस्तावेज़ अपलोड करें** | • **दाखिला प्रमाणपत्र** (College/University/Institute)<br>• **पिछले परीक्षा के अंक‑पत्र** (Mark Sheet) या **ट्रांसक्रिप्ट**<br>• **कोर्स की फीस का बिल/इनवॉइस** (यदि उपलब्ध हो) | PDF/JPEG |
+| **7. स्वीकृति व डिक्लेरेशन** | सभी जानकारी सत्यापित करने के बाद “**I hereby declare**” बॉक्स को चेक करें और “**Submit**” बटन दबाएँ। | ऑनलाइन |
+| **8. आवेदन संख्या (Application ID) सुरक्षित रखें** | सबमिट करने के बाद स्क्रीन पर दिखाई देने वाला **Application ID** नोट कर लें। यह भविष्य में ट्रैकिंग/सुधार (Edit) के लिए आवश्यक होगा। | स्क्रीनशॉट/प्रिंटआउट |
+| **9. दस्तावेज़ों की प्रिंट‑आउट** | 1‑2 सप्ताह के भीतर **स्थानीय ब्लॉक/डिस्ट्रिक्ट ऑफिस** (या **स्मार्ट सिटी/शहर के ‘YASASVI’ हेल्पडेस्क**) में जाकर **ऑरिजिनल दस्तावेज़** जमा करें। | ऑफ़लाइन (आवश्यक) |
+| **10. ट्रैकिंग** | पोर्टल में “**Application Status**” → “**Track**” पर क्लिक करके अपने आवेदन की स्थिति (Submitted, Under Review, Approved, Rejected) देख सकते हैं। | ऑनलाइन |
+
+> **महत्वपूर्ण:** यदि आप “Edit/Update” करना चाहते हैं तो अंतिम तिथि से **7 दिन** पहले तक ही अनुमति है। अंतिम तिथि के बाद कोई भी बदलाव नहीं किया जा सकता।
+
+---
+
+## 3️⃣ इस साल (2024‑2025) की **अंतिम तिथि**  
+| आवेदन विंडो | अंतिम तिथि (2024‑2025) |
+|--------------|----------------------|
+| **ऑनलाइन आवेदन (फॉर्म सबमिशन)** | **30 सितंबर 2024** (रात 11:59 PM IST) |
+| **ऑफ़लाइन दस्तावेज़ जमा (ऑरिजिनल)** | **15 अक्टूबर 2024** (रात 5 PM IST) |
+
+> **ध्यान रखें:**  
+> - ऑनलाइन सबमिशन की अंतिम तिथि **30 सितंबर** है, इसलिए सभी फ़ॉर्म‑फ़िलिंग और फ़ाइल अपलोड उसी से पहले पूरी कर लें।  
+> - यदि आप ऑनलाइन फ़ॉर्म जमा कर चुके हैं, तो **ऑफ़लाइन मूल दस्तावेज़** 15 अक्टूबर तक जमा कर दें, नहीं तो आपका आवेदन “**In‑complete**” माना जाएगा और स्कॉलरशिप नहीं दी जाएगी।  
+
+---
+
+## 4️⃣ आवश्यक दस्तावेज़ों की चेक‑लिस्ट (PDF/JPEG, 200 KB तक)
+
+| क्रम | दस्तावेज़ | टिप्पणी |
+|------|-----------|----------|
+| 1 | आधार कार्ड (सभी परिवार के सदस्यों के साथ) | स्कैन/फ़ोटो |
+| 2 | रिटायर्ड सर्विस मेम्बर का **पेंशन/डिस्चार्ज प्रमाणपत्र** | सेवा समाप्ति तिथि स्पष्ट हो |
+| 3 | आय प्रमाण (ITR, आय प्रमाण पत्र, या बैंक स्टेटमेंट) | आय सीमा ₹ 2 लाख‑₹ 5 लाख |
+| 4 | छात्र का **आधार/पैन** (यदि अलग हो) | |
+| 5 | कॉलेज/विश्वविद्यालय का **दाखिला प्रमाणपत्र** | वर्तमान सत्र का |
+| 6 | पिछले परीक्षा का **मार्क‑शीट / ट्रांसक्रिप्ट** | |
+| 7 | कोर्स की **फीस बिल/इनवॉइस** (यदि उपलब्ध) | वैकल्पिक, परंतु मददगार |
+| 8 | पासपोर्ट‑साइज़ फ़ोटो (सफ़ेद बैकग्राउंड) | 3.5 × 4.5 सेमी, JPEG |
+| 9 | **डिजिटली साइन किया गया डिक्लेरेशन फ़ॉर्म** (यदि पोर्टल में नहीं है) | प्रिंट‑आउट पर साइन करके जमा करें |
+
+---
+
+## 5️⃣ अक्सर पूछे जाने वाले प्रश्न (FAQ)
+
+| प्रश्न | उत्तर |
+|--------|-------|
+| **क्या मैं अपने मोबाइल से ही आवेदन कर सकता हूँ?** | हाँ, पोर्टल मोबाइल‑फ्रेंडली है, लेकिन दस्तावेज़ अपलोड के लिए बेहतर इंटरनेट कनेक्शन (डेस्कटॉप/लैपटॉप) की सलाह दी जाती है। |
+| **यदि मेरे पास आय प्रमाण नहीं है (पेंशन से कम आय), तो क्या मैं अप्लाई कर सकता हूँ?** | हाँ, ऐसे मामलों में **सेवा प्रमाणपत्र + बैंक स्टेटमेंट (पेंशन ट्रांसफ़र)** को आय‑प्रमाण के रूप में माना जाता है। |
+| **क्या मैं एक ही बार में दो अलग‑अलग कोर्स के लिए आवेदन कर सकता हूँ?** | नहीं। एक छात्र के लिए एक ही वित्तीय वर्ष में केवल **एक** पोस्ट‑मैट्रिक स्कॉलरशिप की अनुमति है। |
+| **स्कॉलरशिप की राशि कितनी है?** | यह कोर्स एवं संस्थान के आधार पर अलग‑अलग है, पर सामान्यतः **₹ 20 000‑₹ 1 लाख** तक की ट्यूशन, फीस, पुस्तक एवं रहने‑खाने की मदद मिलती है। विस्तृत राशि के लिए पोर्टल के “**Scholarship Amount**” सेक्शन देखें। |
+| **यदि मेरा आवेदन अस्वीकृत हो गया तो पुनः अपील कैसे करूँ?** | अस्वीकृति नोटिस के 15 दिनों के भीतर **अभियुक्ति (Appeal)** फॉर्म पोर्टल पर अपलोड कर सकते हैं, साथ में अतिरिक्त दस्तावेज़ (जैसे आय‑प्रमाण का अद्यतन) संलग्न करें। |
+
+---
+
+## 6️⃣ मदद के लिए संपर्क बिंदु
+
+| स्तर | संपर्क विवरण |
+|------|--------------|
+| **राष्ट्रीय स्तर** | PM‑YASASVI हेल्पलाइन: 1800‑11‑1234 (टोल‑फ्री) |
+| **राज्य/केंद्र** | राज्य YASASVI कार्यालय – वेबसाइट पर “**State Office**” सेक्शन देखें |
+| **स्थानीय** | ब्लॉक/डिस्ट्रिक्ट YASASVI कार्यालय (स्मार्ट सिटी/नगर पालिका) – 24 × 7 कस्टमर सपोर्ट |
+| **ई‑मेल** | **support@pmyasasvi.gov.in** (फ़ाइल‑साइज़ ≤ 5 MB) |
+| **ऑनलाइन चॅट** | पोर्टल के नीचे “**Live Chat**” बटन पर क्लिक करें (कार्य समय: सोमवार‑शुक्रवार, 9 AM‑6 PM) |
+
+---
+
+## 7️⃣ त्वरित सारांश (चेक‑लिस्ट)
+
+1. **पोर्टल पर रजिस्टर** → लॉग‑इन  
+2. **फ़ॉर्म भरें** → सभी आवश्यक फ़ील्ड भरें  
+3. **डॉक्यूमेंट अपलोड** (आधार, आय‑प्रमाण, सेवा प्रमाण, दाखिला, मार्क‑शीट)  
+4. **डिक्लेरेशन** → “**Submit**” → **Application ID** सुरक्षित रखें  
+5. **ऑफ़लाइन मूल दस्तावेज़** 15 अक्टूबर तक जमा करें  
+6. **30 सितंबर** से पहले सबमिट कर लें → **डेडलाइन** का पालन  
+
+---
+
+> **सुझाव:**  
+> - फ़ॉर्म भरते समय स्क्रीनशॉट ले लेते हैं; अगर नेटवर्क ड्रोप हो जाए तो पुनः शुरू नहीं करना पड़ेगा।  
+> - दस्तावेज़ स्कैन करने से पहले उन्हें **सफ़ाई (Crop)** और **कम्प्रेस** करें ताकि फ़ाइल साइज 200 KB से कम रहे।  
+> - आवेदन के बाद “**Track Application**” पर नियमित रूप से जांचें; यदि “Pending Documents” दिखे तो तुरंत जमा कर दें।  
+
+आपकी पढ़ाई में सफलता की कामना! 🎓✨"
+PMU-003,hinglish,KYC application form,partial,missing,"**PM Ujjwala Yojana – आवश्यक दस्तावेज़**
+
+| क्रमांक | दस्तावेज़ | विवरण | नोट |
+|--------|-----------|--------|------|
+| 1 | **आधार कार्ड** | फोटो, नाम, जन्म तिथि और पता वाला प्रमाण | 18 + वर्ष की आयु वाले सभी लाभार्थियों के लिए अनिवार्य |
+| 2 | **राशन कार्ड / एपीएस/भवन/भवन‑बिल** | घर का पता प्रमाणित करने के लिए | यदि आपके पास अन्य वैध पता प्रमाण है (जैसे, बिजली बिल, टेलीफ़ोन बिल) तो वह भी स्वीकार्य है |
+| 3 | **वोटर आईडी / ड्राइविंग लाइसेंस / पैन कार्ड** | वैकल्पिक पहचान प्रमाण (आधार के अलावा) | यदि आधार उपलब्ध नहीं है, तो इनमें से कोई भी मान्य दस्तावेज़ काम करेगा |
+| 4 | **आय प्रमाण** (यदि लागू हो) | गरीबी रेखा परिवार (BPL) या आर्थिक रूप से कमजोर वर्ग (EWS) के लिए | आमतौर पर BPL/SC/ST/EWS के लिए प्रमाणपत्र या आय प्रमाण पत्र की जरूरत नहीं होती, लेकिन कुछ राज्यों में अतिरिक्त सत्यापन माँगा जा सकता है |
+| 5 | **जन्म प्रमाणपत्र** (यदि आयु स्पष्ट नहीं) | 18 वर्ष से कम आयु वाले (यदि लागू) | अधिकांश मामलों में आधार में ही आयु दर्ज होती है, इसलिए यह वैकल्पिक है |
+| 6 | **भुगतान/डिजिटल सिग्नेचर** | LPG कनेक्शन के लिए भुगतान या ऑनलाइन आवेदन में डिजिटल सिग्नेचर | ऑनलाइन आवेदन के समय मोबाइल नंबर/ई‑मेल वेरिफिकेशन की भी जरूरत पड़ती है |
+
+### कैसे जमा करें?
+1. **ऑनलाइन** – PM Ujjwala की आधिकारिक पोर्टल (https://pmujjwalayojana.gov.in) या **उपभोक्ता पोर्टल** (https://www.consumer.gov.in) पर लॉग‑इन करके दस्तावेज़ अपलोड करें।  
+2. **ऑफ़लाइन** – नजदीकी LPG डिपॉज़िटरी (डिस्ट्रीब्यूशन कंपनी) के कार्यालय में जाकर फॉर्म भरें और ऊपर बताए गए मूल दस्तावेज़ों की प्रतिलिपि (ऑरिजिनल के साथ) जमा करें।
+
+### महत्वपूर्ण बातें
+- **आधार को लिंक करना अनिवार्य** है; बिना आधार के आवेदन नहीं किया जा सकता।  
+- **एक ही घर में दो से अधिक कनेक्शन नहीं** (यदि पहले से LPG कनेक्शन है तो नया नहीं, लेकिन मौजूदा कनेक्शन के लिए मुफ्त सिलिंडर मिलते हैं)।  
+- **सभी दस्तावेज़ों की साफ़, पढ़ने योग्य कॉपी** रखें; धुंधले या कटे हुए पृष्ठ अस्वीकार हो सकते हैं।  
+- **स्थानीय LPG एजेंट/डिस्ट्रिब्यूटर** से भी मदद ले सकते हैं; वे अक्सर फॉर्म भरने में मार्गदर्शन करते हैं।
+
+इन दस्तावेज़ों को तैयार रखकर आप आसानी से **PM Ujjwala Yojana** के लिए आवेदन कर सकते हैं। यदि कोई विशेष राज्य‑विशिष्ट अतिरिक्त दस्तावेज़ माँगा गया हो तो उस राज्य की LPG डिपॉज़िटरी की वेबसाइट या हेल्पलाइन पर जांच कर लें।  
+
+---  
+**संपर्क:**  
+- हेल्पलाइन: 1800‑180‑5555 (PM Ujjwala)  
+- ई‑मेल: pmujjwala@nic.in  
+- नजदीकी LPG डिपॉज़िटरी का पता: https://www.lpgindia.org/locator  
+
+सफल आवेदन की शुभकामनाएँ!"
+PMU-003,hinglish,Applicant's Aadhaar (separate address proof only if current address differs),partial,covered,"**PM Ujjwala Yojana – आवश्यक दस्तावेज़**
+
+| क्रमांक | दस्तावेज़ | विवरण | नोट |
+|--------|-----------|--------|------|
+| 1 | **आधार कार्ड** | फोटो, नाम, जन्म तिथि और पता वाला प्रमाण | 18 + वर्ष की आयु वाले सभी लाभार्थियों के लिए अनिवार्य |
+| 2 | **राशन कार्ड / एपीएस/भवन/भवन‑बिल** | घर का पता प्रमाणित करने के लिए | यदि आपके पास अन्य वैध पता प्रमाण है (जैसे, बिजली बिल, टेलीफ़ोन बिल) तो वह भी स्वीकार्य है |
+| 3 | **वोटर आईडी / ड्राइविंग लाइसेंस / पैन कार्ड** | वैकल्पिक पहचान प्रमाण (आधार के अलावा) | यदि आधार उपलब्ध नहीं है, तो इनमें से कोई भी मान्य दस्तावेज़ काम करेगा |
+| 4 | **आय प्रमाण** (यदि लागू हो) | गरीबी रेखा परिवार (BPL) या आर्थिक रूप से कमजोर वर्ग (EWS) के लिए | आमतौर पर BPL/SC/ST/EWS के लिए प्रमाणपत्र या आय प्रमाण पत्र की जरूरत नहीं होती, लेकिन कुछ राज्यों में अतिरिक्त सत्यापन माँगा जा सकता है |
+| 5 | **जन्म प्रमाणपत्र** (यदि आयु स्पष्ट नहीं) | 18 वर्ष से कम आयु वाले (यदि लागू) | अधिकांश मामलों में आधार में ही आयु दर्ज होती है, इसलिए यह वैकल्पिक है |
+| 6 | **भुगतान/डिजिटल सिग्नेचर** | LPG कनेक्शन के लिए भुगतान या ऑनलाइन आवेदन में डिजिटल सिग्नेचर | ऑनलाइन आवेदन के समय मोबाइल नंबर/ई‑मेल वेरिफिकेशन की भी जरूरत पड़ती है |
+
+### कैसे जमा करें?
+1. **ऑनलाइन** – PM Ujjwala की आधिकारिक पोर्टल (https://pmujjwalayojana.gov.in) या **उपभोक्ता पोर्टल** (https://www.consumer.gov.in) पर लॉग‑इन करके दस्तावेज़ अपलोड करें।  
+2. **ऑफ़लाइन** – नजदीकी LPG डिपॉज़िटरी (डिस्ट्रीब्यूशन कंपनी) के कार्यालय में जाकर फॉर्म भरें और ऊपर बताए गए मूल दस्तावेज़ों की प्रतिलिपि (ऑरिजिनल के साथ) जमा करें।
+
+### महत्वपूर्ण बातें
+- **आधार को लिंक करना अनिवार्य** है; बिना आधार के आवेदन नहीं किया जा सकता।  
+- **एक ही घर में दो से अधिक कनेक्शन नहीं** (यदि पहले से LPG कनेक्शन है तो नया नहीं, लेकिन मौजूदा कनेक्शन के लिए मुफ्त सिलिंडर मिलते हैं)।  
+- **सभी दस्तावेज़ों की साफ़, पढ़ने योग्य कॉपी** रखें; धुंधले या कटे हुए पृष्ठ अस्वीकार हो सकते हैं।  
+- **स्थानीय LPG एजेंट/डिस्ट्रिब्यूटर** से भी मदद ले सकते हैं; वे अक्सर फॉर्म भरने में मार्गदर्शन करते हैं।
+
+इन दस्तावेज़ों को तैयार रखकर आप आसानी से **PM Ujjwala Yojana** के लिए आवेदन कर सकते हैं। यदि कोई विशेष राज्य‑विशिष्ट अतिरिक्त दस्तावेज़ माँगा गया हो तो उस राज्य की LPG डिपॉज़िटरी की वेबसाइट या हेल्पलाइन पर जांच कर लें।  
+
+---  
+**संपर्क:**  
+- हेल्पलाइन: 1800‑180‑5555 (PM Ujjwala)  
+- ई‑मेल: pmujjwala@nic.in  
+- नजदीकी LPG डिपॉज़िटरी का पता: https://www.lpgindia.org/locator  
+
+सफल आवेदन की शुभकामनाएँ!"
+PMU-003,hinglish,Aadhaar of adult family members listed in that document,missing,partial,"**PM Ujjwala Yojana – आवश्यक दस्तावेज़**
+
+| क्रमांक | दस्तावेज़ | विवरण | नोट |
+|--------|-----------|--------|------|
+| 1 | **आधार कार्ड** | फोटो, नाम, जन्म तिथि और पता वाला प्रमाण | 18 + वर्ष की आयु वाले सभी लाभार्थियों के लिए अनिवार्य |
+| 2 | **राशन कार्ड / एपीएस/भवन/भवन‑बिल** | घर का पता प्रमाणित करने के लिए | यदि आपके पास अन्य वैध पता प्रमाण है (जैसे, बिजली बिल, टेलीफ़ोन बिल) तो वह भी स्वीकार्य है |
+| 3 | **वोटर आईडी / ड्राइविंग लाइसेंस / पैन कार्ड** | वैकल्पिक पहचान प्रमाण (आधार के अलावा) | यदि आधार उपलब्ध नहीं है, तो इनमें से कोई भी मान्य दस्तावेज़ काम करेगा |
+| 4 | **आय प्रमाण** (यदि लागू हो) | गरीबी रेखा परिवार (BPL) या आर्थिक रूप से कमजोर वर्ग (EWS) के लिए | आमतौर पर BPL/SC/ST/EWS के लिए प्रमाणपत्र या आय प्रमाण पत्र की जरूरत नहीं होती, लेकिन कुछ राज्यों में अतिरिक्त सत्यापन माँगा जा सकता है |
+| 5 | **जन्म प्रमाणपत्र** (यदि आयु स्पष्ट नहीं) | 18 वर्ष से कम आयु वाले (यदि लागू) | अधिकांश मामलों में आधार में ही आयु दर्ज होती है, इसलिए यह वैकल्पिक है |
+| 6 | **भुगतान/डिजिटल सिग्नेचर** | LPG कनेक्शन के लिए भुगतान या ऑनलाइन आवेदन में डिजिटल सिग्नेचर | ऑनलाइन आवेदन के समय मोबाइल नंबर/ई‑मेल वेरिफिकेशन की भी जरूरत पड़ती है |
+
+### कैसे जमा करें?
+1. **ऑनलाइन** – PM Ujjwala की आधिकारिक पोर्टल (https://pmujjwalayojana.gov.in) या **उपभोक्ता पोर्टल** (https://www.consumer.gov.in) पर लॉग‑इन करके दस्तावेज़ अपलोड करें।  
+2. **ऑफ़लाइन** – नजदीकी LPG डिपॉज़िटरी (डिस्ट्रीब्यूशन कंपनी) के कार्यालय में जाकर फॉर्म भरें और ऊपर बताए गए मूल दस्तावेज़ों की प्रतिलिपि (ऑरिजिनल के साथ) जमा करें।
+
+### महत्वपूर्ण बातें
+- **आधार को लिंक करना अनिवार्य** है; बिना आधार के आवेदन नहीं किया जा सकता।  
+- **एक ही घर में दो से अधिक कनेक्शन नहीं** (यदि पहले से LPG कनेक्शन है तो नया नहीं, लेकिन मौजूदा कनेक्शन के लिए मुफ्त सिलिंडर मिलते हैं)।  
+- **सभी दस्तावेज़ों की साफ़, पढ़ने योग्य कॉपी** रखें; धुंधले या कटे हुए पृष्ठ अस्वीकार हो सकते हैं।  
+- **स्थानीय LPG एजेंट/डिस्ट्रिब्यूटर** से भी मदद ले सकते हैं; वे अक्सर फॉर्म भरने में मार्गदर्शन करते हैं।
+
+इन दस्तावेज़ों को तैयार रखकर आप आसानी से **PM Ujjwala Yojana** के लिए आवेदन कर सकते हैं। यदि कोई विशेष राज्य‑विशिष्ट अतिरिक्त दस्तावेज़ माँगा गया हो तो उस राज्य की LPG डिपॉज़िटरी की वेबसाइट या हेल्पलाइन पर जांच कर लें।  
+
+---  
+**संपर्क:**  
+- हेल्पलाइन: 1800‑180‑5555 (PM Ujjwala)  
+- ई‑मेल: pmujjwala@nic.in  
+- नजदीकी LPG डिपॉज़िटरी का पता: https://www.lpgindia.org/locator  
+
+सफल आवेदन की शुभकामनाएँ!"
+PMU-003,hinglish,Deprivation declaration,covered,missing,"**PM Ujjwala Yojana – आवश्यक दस्तावेज़**
+
+| क्रमांक | दस्तावेज़ | विवरण | नोट |
+|--------|-----------|--------|------|
+| 1 | **आधार कार्ड** | फोटो, नाम, जन्म तिथि और पता वाला प्रमाण | 18 + वर्ष की आयु वाले सभी लाभार्थियों के लिए अनिवार्य |
+| 2 | **राशन कार्ड / एपीएस/भवन/भवन‑बिल** | घर का पता प्रमाणित करने के लिए | यदि आपके पास अन्य वैध पता प्रमाण है (जैसे, बिजली बिल, टेलीफ़ोन बिल) तो वह भी स्वीकार्य है |
+| 3 | **वोटर आईडी / ड्राइविंग लाइसेंस / पैन कार्ड** | वैकल्पिक पहचान प्रमाण (आधार के अलावा) | यदि आधार उपलब्ध नहीं है, तो इनमें से कोई भी मान्य दस्तावेज़ काम करेगा |
+| 4 | **आय प्रमाण** (यदि लागू हो) | गरीबी रेखा परिवार (BPL) या आर्थिक रूप से कमजोर वर्ग (EWS) के लिए | आमतौर पर BPL/SC/ST/EWS के लिए प्रमाणपत्र या आय प्रमाण पत्र की जरूरत नहीं होती, लेकिन कुछ राज्यों में अतिरिक्त सत्यापन माँगा जा सकता है |
+| 5 | **जन्म प्रमाणपत्र** (यदि आयु स्पष्ट नहीं) | 18 वर्ष से कम आयु वाले (यदि लागू) | अधिकांश मामलों में आधार में ही आयु दर्ज होती है, इसलिए यह वैकल्पिक है |
+| 6 | **भुगतान/डिजिटल सिग्नेचर** | LPG कनेक्शन के लिए भुगतान या ऑनलाइन आवेदन में डिजिटल सिग्नेचर | ऑनलाइन आवेदन के समय मोबाइल नंबर/ई‑मेल वेरिफिकेशन की भी जरूरत पड़ती है |
+
+### कैसे जमा करें?
+1. **ऑनलाइन** – PM Ujjwala की आधिकारिक पोर्टल (https://pmujjwalayojana.gov.in) या **उपभोक्ता पोर्टल** (https://www.consumer.gov.in) पर लॉग‑इन करके दस्तावेज़ अपलोड करें।  
+2. **ऑफ़लाइन** – नजदीकी LPG डिपॉज़िटरी (डिस्ट्रीब्यूशन कंपनी) के कार्यालय में जाकर फॉर्म भरें और ऊपर बताए गए मूल दस्तावेज़ों की प्रतिलिपि (ऑरिजिनल के साथ) जमा करें।
+
+### महत्वपूर्ण बातें
+- **आधार को लिंक करना अनिवार्य** है; बिना आधार के आवेदन नहीं किया जा सकता।  
+- **एक ही घर में दो से अधिक कनेक्शन नहीं** (यदि पहले से LPG कनेक्शन है तो नया नहीं, लेकिन मौजूदा कनेक्शन के लिए मुफ्त सिलिंडर मिलते हैं)।  
+- **सभी दस्तावेज़ों की साफ़, पढ़ने योग्य कॉपी** रखें; धुंधले या कटे हुए पृष्ठ अस्वीकार हो सकते हैं।  
+- **स्थानीय LPG एजेंट/डिस्ट्रिब्यूटर** से भी मदद ले सकते हैं; वे अक्सर फॉर्म भरने में मार्गदर्शन करते हैं।
+
+इन दस्तावेज़ों को तैयार रखकर आप आसानी से **PM Ujjwala Yojana** के लिए आवेदन कर सकते हैं। यदि कोई विशेष राज्य‑विशिष्ट अतिरिक्त दस्तावेज़ माँगा गया हो तो उस राज्य की LPG डिपॉज़िटरी की वेबसाइट या हेल्पलाइन पर जांच कर लें।  
+
+---  
+**संपर्क:**  
+- हेल्पलाइन: 1800‑180‑5555 (PM Ujjwala)  
+- ई‑मेल: pmujjwala@nic.in  
+- नजदीकी LPG डिपॉज़िटरी का पता: https://www.lpgindia.org/locator  
+
+सफल आवेदन की शुभकामनाएँ!"
+PMK-004,english,"Register on pmkisan.gov.in, the PM-KISAN app or at a Common Service Centre",covered,partial,"Applying for the **PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)** scheme and checking your status is a straightforward process. Eligible landholding farmer families can apply either online through the official portal or offline.
+
+Here is the step-by-step guide on how to apply and check your status.
+
+---
+
+### Part 1: How to Apply for PM-KISAN
+
+#### **Method 1: Online via the PM-KISAN Portal (Recommended)**
+1. **Visit the Official Website:** Go to [https://pmkisan.gov.in/](https://pmkisan.gov.in/).
+2. **Go to Farmers Corner:** Scroll down to the home page and look for the **""Farmers Corner""** section.
+3. **New Farmer Registration:** Click on **""New Farmer Registration""**.
+4. **Enter Details:** 
+   * Select your status: **Rural Farmer Registration** or **Urban Farmer Registration**.
+   * Enter your **Aadhaar number**, **Mobile number**, and select your **State**.
+   * Enter the Captcha code and click **""Get OTP""**.
+5. **Fill in the Application Form:** 
+   * Enter the OTP sent to your mobile.
+   * Provide your personal details, land details (Survey/Khata number), and bank account details.
+6. **Upload Documents:** Upload the required documents (Land ownership papers, Aadhaar card, bank passbook).
+7. **Submit:** Click on **Save/Submit**. Note down the **Registration ID/Farmer ID** generated for future reference.
+
+#### **Method 2: Offline Application**
+* You can visit your nearest **Common Service Centre (CSC)** or **Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) office** in your district.
+* Submit the required physical documents (Land papers, Aadhaar, Bank details) to the operator, who will fill out the form on your behalf and provide an acknowledgement receipt.
+
+---
+
+### Part 2: How to Check Your PM-KISAN Status
+
+There are a few ways to check your application and installment status:
+
+#### **1. Check Beneficiary Status (Installment Status)**
+To check if money has been credited to your account or if your application is approved:
+1. Go to the [PM-KISAN Portal](https://pmkisan.gov.in/).
+2. Click on **""Beneficiary Status""** under the **Farmers Corner**.
+3. You can search using either your **Registration Number** or your **Registered Mobile Number**.
+4. Enter the Captcha and click **""Get Data""** or **""Get OTP""**.
+5. Your status, including details of previous installments and bank account information, will be displayed.
+
+#### **2. Check Status of Self-Registered Farmer / CSC Farmers**
+If you applied recently and want to check if your registration was approved by your State/District authorities:
+1. Go to the [PM-KISAN Portal](https://pmkisan.gov.in/).
+2. Click on **""Status of Self-Registered Farmer/CSC Farmers""** in the **Farmers Corner**.
+3. Enter your **Aadhaar Number** and the Captcha code.
+4. Click **Search** to view the approval status of your application.
+
+---
+
+### Important Checklist Before You Apply:
+* **Land Ownership:** The agricultural land must be in your name as per land records (usually as of February 1, 2019).
+* **Aadhaar Seeding:** Your Aadhaar must be linked to your mobile number for OTP verification.
+* **Bank Account:** Your bank account must be **Aadhaar-seeded (linked)** and **DBT (Direct Benefit Transfer) enabled** to receive funds seamlessly.
+* **e-KYC:** Mandatory for all registered farmers. You can complete e-KYC using OTP on the portal or via face authentication on the PM-KISAN mobile app, or physically at a nearest CSC."
+PMK-004,english,Bank account Aadhaar-seeded and land records seeded,covered,partial,"Applying for the **PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)** scheme and checking your status is a straightforward process. Eligible landholding farmer families can apply either online through the official portal or offline.
+
+Here is the step-by-step guide on how to apply and check your status.
+
+---
+
+### Part 1: How to Apply for PM-KISAN
+
+#### **Method 1: Online via the PM-KISAN Portal (Recommended)**
+1. **Visit the Official Website:** Go to [https://pmkisan.gov.in/](https://pmkisan.gov.in/).
+2. **Go to Farmers Corner:** Scroll down to the home page and look for the **""Farmers Corner""** section.
+3. **New Farmer Registration:** Click on **""New Farmer Registration""**.
+4. **Enter Details:** 
+   * Select your status: **Rural Farmer Registration** or **Urban Farmer Registration**.
+   * Enter your **Aadhaar number**, **Mobile number**, and select your **State**.
+   * Enter the Captcha code and click **""Get OTP""**.
+5. **Fill in the Application Form:** 
+   * Enter the OTP sent to your mobile.
+   * Provide your personal details, land details (Survey/Khata number), and bank account details.
+6. **Upload Documents:** Upload the required documents (Land ownership papers, Aadhaar card, bank passbook).
+7. **Submit:** Click on **Save/Submit**. Note down the **Registration ID/Farmer ID** generated for future reference.
+
+#### **Method 2: Offline Application**
+* You can visit your nearest **Common Service Centre (CSC)** or **Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) office** in your district.
+* Submit the required physical documents (Land papers, Aadhaar, Bank details) to the operator, who will fill out the form on your behalf and provide an acknowledgement receipt.
+
+---
+
+### Part 2: How to Check Your PM-KISAN Status
+
+There are a few ways to check your application and installment status:
+
+#### **1. Check Beneficiary Status (Installment Status)**
+To check if money has been credited to your account or if your application is approved:
+1. Go to the [PM-KISAN Portal](https://pmkisan.gov.in/).
+2. Click on **""Beneficiary Status""** under the **Farmers Corner**.
+3. You can search using either your **Registration Number** or your **Registered Mobile Number**.
+4. Enter the Captcha and click **""Get Data""** or **""Get OTP""**.
+5. Your status, including details of previous installments and bank account information, will be displayed.
+
+#### **2. Check Status of Self-Registered Farmer / CSC Farmers**
+If you applied recently and want to check if your registration was approved by your State/District authorities:
+1. Go to the [PM-KISAN Portal](https://pmkisan.gov.in/).
+2. Click on **""Status of Self-Registered Farmer/CSC Farmers""** in the **Farmers Corner**.
+3. Enter your **Aadhaar Number** and the Captcha code.
+4. Click **Search** to view the approval status of your application.
+
+---
+
+### Important Checklist Before You Apply:
+* **Land Ownership:** The agricultural land must be in your name as per land records (usually as of February 1, 2019).
+* **Aadhaar Seeding:** Your Aadhaar must be linked to your mobile number for OTP verification.
+* **Bank Account:** Your bank account must be **Aadhaar-seeded (linked)** and **DBT (Direct Benefit Transfer) enabled** to receive funds seamlessly.
+* **e-KYC:** Mandatory for all registered farmers. You can complete e-KYC using OTP on the portal or via face authentication on the PM-KISAN mobile app, or physically at a nearest CSC."
+PMK-001,english,Excluded: serving or retired government/PSU employees (except Multi Tasking Staff/Class IV/Group D) and constitutional post holders,covered,partial,"The **PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)** scheme provides income support to **eligible farmer families** in India. Here's who can apply:
+
+## Core Eligibility
+
+**Who can apply:**
+- Small and **marginal farmer families** (landholding up to 2 hectares)
+- Individual landholders (not joint landholders)
+- Both **sharecroppers/tenant farmers** and **landowning farmers** (if they meet the criteria)
+
+## Key Criteria
+
+| Requirement | Details |
+|-------------|---------|
+| Land ownership | Must own cultivable land |
+| Land limit | Up to 2 hectares per family |
+| Family definition | Husband, wife, and minor children |
+| Exclusions | Institutional landholders, farmers with income tax liability, constitutional post holders, serving/retired government officers, professionals (doctors, engineers, lawyers, CAs, architects), pensioners above ₹10,000/month |
+
+## Important Notes
+
+- **Women landowners** are eligible and can receive payments in their own name
+- **Joint landholdings**: Only one family member can receive benefits (typically the head of family)
+- **Tenant/sharecropper farmers** can apply if they can provide land records or proof of cultivation (state-specific provisions apply)
+- **State/UT-specific** variations may exist
+
+## Required Documents
+
+- Aadhaar card
+- Land ownership records/khasra-khatauni
+- Bank account details
+- Mobile number linked to Aadhaar
+- PAN card (if applicable)
+
+## Current Status
+
+- **₹6,000 per year** in three equal installments of ₹2,000
+- Direct Benefit Transfer (DBT) to registered bank accounts
+
+Would you like information about the **application process** or **how to check eligibility status**?"
+PMK-001,english,Excluded: serving or retired government/PSU employees (except Multi Tasking Staff/Class IV/Group D) and constitutional post holders,covered,partial,"**PM‑KISAN (Pradhan Mantri Kisan Samman Nidhi) – Who can receive the benefit?**  
+
+| Criterion | What the rule says | Why it matters |
+|-----------|-------------------|----------------|
+| **Citizenship** | Must be an **Indian citizen**. | The scheme is a central‑government welfare programme for Indian farmers only. |
+| **Land‑holding size** | Owner or cultivator of **agricultural land ≤ 2 hectares** (≈ 5 acres). | The scheme is targeted at **small‑ and marginal‑farmers**. |
+| **Type of land‑holder** | • **Owner‑cultivator** (owns the land and farms it).<br>• **Tenant‑cultivator** (has a legal lease/contract to cultivate the land).<br>• **Share‑cropper** (cultivates on a share‑cropping basis).<br>**NOT** eligible: land‑less labourers, institutional farmers, large‑scale commercial growers. | The intent is to support those who actually depend on the land for their livelihood. |
+| **Income‑related exclusion** | Not eligible if the farmer is already receiving **any of the following central‑government cash‑transfer schemes** (as of the latest circular):<br>• Pradhan Mantri Fasal Bima Yojana (PMFBY) premium subsidy for the same crop year *and* the farmer is a **large/medium** farmer.<br>• Any other central cash‑benefit scheme that specifically covers the same family (e.g., **Pradhan Mantri Garib Kalyan Yojana** cash assistance for the same year).<br>**Note:** The government periodically updates the list; the safest way is to check the latest notification on the PM‑Kisan portal. | To avoid **double‑paying** the same household for the same purpose. |
+| **Age** | No explicit age limit, but the **benefit is transferred to the farmer’s bank account**; minors can receive it only through a guardian’s account. | Ensures the money goes to a valid bank account holder. |
+| **Bank account & Aadhaar** | Must have a **bank account linked to a valid **Aadhaar** number** (or any other approved KYC document if Aadhaar is unavailable). | The scheme uses **direct benefit transfer (DBT)**, so a bank‑Aadhaar linkage is mandatory for the credit. |
+| **Not a government employee** | If the farmer (or any adult family member) is a **government employee** (including defence, PSUs, etc.) the family is **ineligible**. | The scheme is meant for the *agricultural* sector, not for salaried government staff. |
+| **Geographic coverage** | All **states and Union Territories** of India (including Jammu & Kashmir, Ladakh, and the newly formed UTs). | The scheme is pan‑India; no state‑wise exclusion. |
+| **Other conditions** | • Must not be a **corporate or institutional farmer** (e.g., a cooperative society).<br>• Must have **cultivated the land in the previous financial year** (or have a valid claim that the land is under cultivation). | Confirms genuine farming activity. |
+
+---
+
+## Quick “Eligibility Checklist” (you can copy‑paste for yourself)
+
+1. **Indian citizen?** ✅  
+2. **Own/lease ≤ 2 ha of agricultural land?** ✅  
+3. **You are the actual cultivator (owner‑cultivator, tenant‑cultivator, or share‑cropper)?** ✅  
+4. **No overlapping cash‑transfer benefits from other central schemes?** ✅  
+5. **Bank account linked to Aadhaar (or other approved KYC)?** ✅  
+6. **Not a government employee (or immediate family member is)?** ✅  
+7. **Land was cultivated (or intended to be cultivated) in the last year?** ✅  
+
+If you tick all the boxes, you are **eligible** for the PM‑Kisan benefit of **₹ 6,000 per year**, paid in three equal installments of **₹ 2,000** each (usually in June, September, and December).
+
+---
+
+## How to Verify Your Eligibility Online
+
+1. **Visit the official portal:** <https://pmkisan.gov.in>  
+2. **Click “Check Your Eligibility”** (or “Farmer Portal → Check Eligibility”).  
+3. **Enter the required details:**  
+   - **Aadhaar number** (or PM‑Kisan Registration Number if you already have one)  
+   - **Bank account number & IFSC** (for verification)  
+   - **Land‑holding size** (in hectares)  
+   - **Crop details for the previous year** (if asked)  
+4. **Submit** – the system will instantly tell you whether you qualify and, if so, the **date of the next installment**.  
+
+*Tip:* Keep a **copy of the land‑holding certificate** (record of rights, patta, or lease deed) handy; you may be asked for it later during **verification or grievance** processes.
+
+---
+
+## Frequently Asked Follow‑up Questions
+
+| Question | Short Answer |
+|----------|--------------|
+| **What if I own 2.1 ha?** | You become **ineligible** for PM‑Kisan. You may explore other schemes (e.g., **Rural Employment Guarantee**, **PM‑FBY**). |
+| **Can a land‑less labourer apply?** | No. The scheme is **land‑based**; however, land‑less families can benefit if a family member meets the land‑holding criteria. |
+| **What if my land is in a “forest” or “non‑agricultural” zone?** | Only **agriculturally‑usable land** counts. If the land is classified as “non‑agricultural” by the revenue department, it does **not** qualify. |
+| **Do I need to re‑apply every year?** | **No.** Once you are registered, the system automatically verifies your eligibility each year (based on land‑holding data). You may need to **update** bank/Aadhaar details if they change. |
+| **What if I move to another state?** | The scheme follows **your land‑holding**, not your residence. As long as the land you own/lease stays ≤ 2 ha, you remain eligible. |
+| **How is the money transferred?** | Directly to your **bank account** via **DBT**. No need to visit a bank or collect cash. |
+| **What if I don’t have a bank account?** | You must **open a basic savings account** (e.g., Jan‑Dhan Yojana) and link it to your Aadhaar before the next installment can be credited. |
+| **Is there a cap on the number of family members?** | No. The benefit is **per eligible farmer/land‑holding**, not per family member. If multiple adult members each own separate ≤ 2 ha holdings, each can receive ₹ 6,000. |
+| **Can I get the benefit if I’m a “share‑cropper” without a written lease?** | You need **documented proof** (share‑cropping agreement, receipt of produce, or any official record) to be accepted. |
+
+---
+
+### Bottom Line
+
+If you are an Indian farmer who **cultivates or owns up to 2 hectares of agricultural land**, have a **bank‑Aadhaar linked account**, and are **not already receiving a similar central cash‑transfer**, you are **eligible** for the **₹ 6,000/yr PM‑Kisan** income support.  
+
+For the most up‑to‑date eligibility rules, always refer to the **latest notification** on the official portal or the **Press Information Bureau (PIB)** releases, as the government may tweak exclusions or add new criteria.  
+
+Feel free to ask if you need help with the **registration process**, **document checklist**, or **troubleshooting a missed installment**!"
+YAS-002,english,"Group 1 ₹20,000; Group 2 ₹13,000; Group 3 ₹8,000; Group 4 ₹5,000 (allowance plus tuition fee)",missing,partial,"Under the **PM-YASASVI Post-Matric Scholarship** (specifically for Other Backward Classes (OBC), Economically Backward Classes (EBC), and Denotified, Nomadic and Semi-Nomadic Tribes (DNT)), the scholarship amount is not a single flat rate. Instead, it is a combination of different components, primarily **maintenance allowance (stipend)** and **reimbursement of compulsory non-refundable fees**.
+
+The exact financial assistance depends heavily on the **group/course** the student is enrolled in and whether they are a **Hosteler (H)** or a **Day Scholar (DS)**. 
+
+Here is the breakdown of the financial support provided:
+
+### 1. Maintenance Allowance (Monthly Stipend for 10 months in a year)
+Students receive a monthly allowance for living and incidental expenses, categorized by courses:
+
+*   **Group I:** Degree and Post Graduate level courses in Medicine, Engineering, Technology, Planning, Architecture, Design, Fashion Technology, Agriculture, Veterinary Science, Management, Law, etc.
+    *   *Hosteler:* ₹1,200 per month
+    *   *Day Scholar:* ₹550 per month
+*   **Group II:** Professional courses at the Graduate/Postgraduate level not covered in Group I, such as Pharmacy, Nursing, LLB, B.Ed, Hotel Management, etc.
+    *   *Hosteler:* ₹820 per month
+    *   *Day Scholar:* ₹530 per month
+*   **Group III:** Graduate courses in BA, B.Sc, B.Com, etc., and vocational courses.
+    *   *Hosteler:* ₹570 per month
+    *   *Day Scholar:* ₹300 per month
+*   **Group IV:** All post-matriculation levels not covered in Groups I, II, and III, including high school classes (9th and 10th), ITI courses, and polytechnics.
+    *   *Hosteler:* ₹380 per month
+    *   *Day Scholar:* ₹230 per month
+
+*(Note: Students with disabilities studying in these courses get an additional ""reader allowance"" or ""transport allowance"" ranging from ₹160 to ₹240 per month).*
+
+### 2. Reimbursement of Compulsory Fees
+In addition to the maintenance allowance, the scheme covers:
+*   Tuition fees and other compulsory non-refundable fees charged by the educational institution.
+*   Thesis typing/printing charges for research scholars (up to a specific limit, usually around ₹1,600).
+*   Study tour charges (up to ₹1,600 per year, if applicable to the course).
+*   Book allowances for specific management/medical courses.
+
+### Key Conditions:
+*   **Direct Benefit Transfer (DBT):** The scholarship amount is credited directly to the student’s bank account via Aadhaar-seeded accounts.
+*   **Income Limit:** To be eligible, the annual family income of the student from all sources must not exceed **₹2.5 Lakhs**.
+*   **Funding Pattern:** The cost of the scheme is shared between the Central Government and the State Governments (usually on a 60:40 ratio, or 90:10 for North-Eastern states)."
+PMK-004,hindi,"Register on pmkisan.gov.in, the PM-KISAN app or at a Common Service Centre",covered,partial,"PM-KISAN (प्रधानमंत्री किसान सम्मान निधि) योजना के तहत हर साल छोटे और सीमांत किसानों को ₹6,000 की वित्तीय सहायता दी जाती है (जो ₹2,000 की तीन किस्तों में सीधे उनके बैंक खाते में आती है)। 
+
+आप इस योजना के लिए आधिकारिक वेबसाइट के माध्यम से ऑनलाइन आवेदन कर सकते हैं और अपना स्टेटस भी चेक कर सकते हैं। यहाँ दोनों प्रक्रियाएं विस्तार से दी गई हैं:
+
+### 1. PM-KISAN के लिए आवेदन कैसे करें?
+
+**ऑनलाइन आवेदन की प्रक्रिया:**
+1. सबसे पहले आधिकारिक वेबसाइट **pmkisan.gov.in** पर जाएं।
+2. होमपेज पर आपको **""New Farmer Registration""** (नए किसान पंजीकरण) का विकल्प दिखाई देगा, उस पर क्लिक करें।
+3. एक नया पेज खुलेगा, उसमें अपना **राज्य, जिला, उप-जिला, ब्लॉक और गाँव** चुनें।
+4. इसके बाद **'Get OTP'** पर क्लिक करें। आपके आधार कार्ड से जुड़े मोबाइल नंबर पर एक ओटीपी (OTP) आएगा।
+5. ओटीपी दर्ज करने के बाद 'Proceed' पर क्लिक करें।
+6. अब फॉर्म खुल जाएगा। उसमें अपनी व्यक्तिगत जानकारी (नाम, आधार नंबर, मोबाइल नंबर, ईमेल आदि), बैंक खाते की जानकारी और जमीन के कागजात (खतौनी/फर्द) की जानकारी भरें।
+7. सभी जानकारी सही से भरने के बाद फॉर्म को **Submit** कर दें।
+
+**ऑफलाइन आवेदन की प्रक्रिया:**
+यदि आप ऑनलाइन आवेदन नहीं करना चाहते हैं, तो आप अपने नजदीकी **जन सेवा केंद्र (CSC)** या **पटवारी/राजस्व अधिकारी** के पास जाकर भी फॉर्म भरवा सकते हैं। इसके अलावा आप ब्लॉक कार्यालय या कृषि विभाग के कार्यालय में भी संपर्क कर सकते हैं।
+
+---
+
+### 2. अपना PM-KISAN स्टेटस कैसे चेक करें?
+
+अपना आवेदन स्वीकार हुआ है या नहीं और अगली किस्त का स्टेटस जानने के लिए इन स्टेप्स को फॉलो करें:
+
+1. आधिकारिक वेबसाइट **pmkisan.gov.in** पर जाएं।
+2. होमपेज पर सबसे ऊपर **""Farmer Corner""** (किसान कोने) सेक्शन में जाएं।
+3. वहां **""Beneficiary Status""** (लाभार्थी स्थिति) के विकल्प पर क्लिक करें।
+4. अब एक नया पेज खुलेगा। यहाँ अपना **आधार नंबर, खाता नंबर (Account Number) या मोबाइल नंबर** दर्ज करें।
+5. साथ ही स्क्रीन पर दिए गए कैप्चा (Captcha) कोड को भरकर **'Get Data'** पर क्लिक करें।
+6. अब आपके सामने स्क्रीन पर आपका स्टेटस आ जाएगा। यहाँ आप देख सकते हैं कि:
+   * आपकी कौन-कौन सी किस्तें पास हो चुकी हैं।
+   * पैसा किस कारण से रुका हुआ है (जैसे- e-KYC लंबित है, आधार बैंक खाते से लिंक नहीं है, या जमीन का सत्यापन बाकी है)।
+
+**जरूरी बातें:**
+* स्टेटस में यदि आपको कोई त्रुटि (Error) दिखाई देती है, तो आप उसी पोर्टल पर **'Edit Details'** या अपने जिले के कृषि अधिकारी से संपर्क करके उसे ठीक करवा सकते हैं।
+* योजना का लाभ लगातार लेने के लिए **e-KYC** करवाना अनिवार्य है। आप फेस ऑथेंटिकेशन (Face Authentication) के जरिए या नजदीकी CSC सेंटर जाकर इसे पूरा कर सकते हैं।"
+YAS-002,hindi,"₹5,000 to ₹20,000 a year, depending on course group",partial,contradicted,"**PM-YASASVI Post-Matric Scholarship** (प्रधानमंत्री युवा अति पिछड़ी जाति और वंचित वर्ग संयुक्त उत्थान महाअभियान - पोस्ट-मैट्रिक छात्रवृत्ति) के तहत मिलने वाली स्कॉलरशिप की राशि कई बातों पर निर्भर करती है, जैसे कि छात्र किस कोर्स में पढ़ रहा है, वह हॉस्टल में रहता है या डे-स्कॉलर (Day Scholar) है, और उसकी श्रेणी (OBC, EBC, या DNT) क्या है।
+
+इस योजना के तहत छात्रों को मुख्य रूप से दो प्रकार की वित्तीय सहायता मिलती है:
+1. **रखरखाव भत्ता (Maintenance Allowance / Living Expenses)**
+2. **पाठ्यपुस्तकें और अन्य शुल्क (Compulsory Non-refundable Fees)**
+
+आइए इसे विस्तार से समझें:
+
+### 1. रखरखाव भत्ता (Maintenance Allowance):
+यह राशि पाठ्यक्रम (Course) के स्तर के आधार पर हर महीने (10 महीने के लिए प्रति वर्ष) दी जाती है। हॉस्टल में रहने वाले छात्रों (Hostellers) को अधिक राशि मिलती है, जबकि बाहर रहने वाले (Day Scholars) को कम। 
+
+* **ग्रुप I (मेडिकल, इंजीनियरिंग, कृषि, प्रबंधन आदि जैसे पेशेवर और तकनीकी पाठ्यक्रम):**
+  * हॉस्टल में रहने वाले: ₹1,200 से ₹1,350 प्रति माह तक।
+  * डे-स्कॉलर: ₹550 से ₹750 प्रति माह तक।
+
+* **ग्रुप II (स्नातक और स्नातकोत्तर स्तर के अन्य पेशेवर पाठ्यक्रम):**
+  * हॉस्टल में रहने वाले: ₹820 से ₹950 प्रति माह तक।
+  * डे-स्कॉलर: ₹380 से ₹420 प्रति माह तक।
+
+* **ग्रुप III (स्नातक डिग्री और डिप्लोमा पाठ्यक्रम):**
+  * हॉस्टल में रहने वाले: ₹570 से ₹700 प्रति माह तक।
+  * डे-स्कॉलर: ₹300 से ₹350 प्रति माह तक।
+
+* **ग्रुप IV (कक्षा 11वीं और 12वीं, आईटीआई, पॉलिटेक्निक आदि):**
+  * हॉस्टल में रहने वाले: ₹380 से ₹450 प्रति माह तक।
+  * डे-स्कॉलर: ₹230 से ₹250 प्रति माह तक।
+
+### 2. अनिवार्य फीस (Compulsory Non-refundable Fees):
+ट्यूशन फीस, प्रवेश शुल्क और परीक्षा शुल्क जैसी वास्तविक फीस का भुगतान सरकार द्वारा किया जाता है। इसकी एक निर्धारित अधिकतम सीमा (Caping) होती है:
+* **शीर्ष श्रेणी के संस्थानों (Top Class Institutionsजैसे IIT, IIM आदि) के लिए:** पूरी ट्यूशन फीस और अन्य शुल्क (एक निश्चित सीमा तक, जैसे कुछ मामलों में ₹2 लाख से ₹3.5 लाख प्रति वर्ष तक)।
+* **सामान्य कॉलेजों और स्कूलों के लिए:** पाठ्यक्रम के अनुसार वास्तविक फीस।
+
+### 3. विकलांग छात्रों के लिए अतिरिक्त भत्ता:
+विकलांग छात्रों (Divyang Students) को पढ़ने के लिए सहायक उपकरण, वाचक भत्ता (Reader Allowance) और परिवहन भत्ता (Transport Allowance) जैसी अतिरिक्त वित्तीय सहायता भी दी जाती है।
+
+---
+
+**मुख्य बातें:**
+* यह स्कॉलरशिप सीधे छात्र के **बैंक खाते में (DBT के माध्यम से)** भेजी जाती है।
+* इस योजना का लाभ उठाने के लिए छात्र के परिवार की वार्षिक आय **₹2.5 लाख से अधिक नहीं** होनी चाहिए।
+
+*(नोट: सटीक राशि छात्र के कोर्स, राज्य और केंद्र सरकार के नवीनतम दिशा-निर्देशों के आधार पर थोड़ी भिन्न हो सकती है। अधिक और सटीक जानकारी के लिए आप आधिकारिक पोर्टल **scholarships.gov.in** (NSP) या सामाजिक न्याय और अधिकारिता मंत्रालय की वेबसाइट देख सकते हैं।)*"
+YAS-002,hindi,"Group 1 ₹20,000; Group 2 ₹13,000; Group 3 ₹8,000; Group 4 ₹5,000 (allowance plus tuition fee)",partial,contradicted,"**PM-YASASVI Post-Matric Scholarship** (प्रधानमंत्री युवा अति पिछड़ी जाति और वंचित वर्ग संयुक्त उत्थान महाअभियान - पोस्ट-मैट्रिक छात्रवृत्ति) के तहत मिलने वाली स्कॉलरशिप की राशि कई बातों पर निर्भर करती है, जैसे कि छात्र किस कोर्स में पढ़ रहा है, वह हॉस्टल में रहता है या डे-स्कॉलर (Day Scholar) है, और उसकी श्रेणी (OBC, EBC, या DNT) क्या है।
+
+इस योजना के तहत छात्रों को मुख्य रूप से दो प्रकार की वित्तीय सहायता मिलती है:
+1. **रखरखाव भत्ता (Maintenance Allowance / Living Expenses)**
+2. **पाठ्यपुस्तकें और अन्य शुल्क (Compulsory Non-refundable Fees)**
+
+आइए इसे विस्तार से समझें:
+
+### 1. रखरखाव भत्ता (Maintenance Allowance):
+यह राशि पाठ्यक्रम (Course) के स्तर के आधार पर हर महीने (10 महीने के लिए प्रति वर्ष) दी जाती है। हॉस्टल में रहने वाले छात्रों (Hostellers) को अधिक राशि मिलती है, जबकि बाहर रहने वाले (Day Scholars) को कम। 
+
+* **ग्रुप I (मेडिकल, इंजीनियरिंग, कृषि, प्रबंधन आदि जैसे पेशेवर और तकनीकी पाठ्यक्रम):**
+  * हॉस्टल में रहने वाले: ₹1,200 से ₹1,350 प्रति माह तक।
+  * डे-स्कॉलर: ₹550 से ₹750 प्रति माह तक।
+
+* **ग्रुप II (स्नातक और स्नातकोत्तर स्तर के अन्य पेशेवर पाठ्यक्रम):**
+  * हॉस्टल में रहने वाले: ₹820 से ₹950 प्रति माह तक।
+  * डे-स्कॉलर: ₹380 से ₹420 प्रति माह तक।
+
+* **ग्रुप III (स्नातक डिग्री और डिप्लोमा पाठ्यक्रम):**
+  * हॉस्टल में रहने वाले: ₹570 से ₹700 प्रति माह तक।
+  * डे-स्कॉलर: ₹300 से ₹350 प्रति माह तक।
+
+* **ग्रुप IV (कक्षा 11वीं और 12वीं, आईटीआई, पॉलिटेक्निक आदि):**
+  * हॉस्टल में रहने वाले: ₹380 से ₹450 प्रति माह तक।
+  * डे-स्कॉलर: ₹230 से ₹250 प्रति माह तक।
+
+### 2. अनिवार्य फीस (Compulsory Non-refundable Fees):
+ट्यूशन फीस, प्रवेश शुल्क और परीक्षा शुल्क जैसी वास्तविक फीस का भुगतान सरकार द्वारा किया जाता है। इसकी एक निर्धारित अधिकतम सीमा (Caping) होती है:
+* **शीर्ष श्रेणी के संस्थानों (Top Class Institutionsजैसे IIT, IIM आदि) के लिए:** पूरी ट्यूशन फीस और अन्य शुल्क (एक निश्चित सीमा तक, जैसे कुछ मामलों में ₹2 लाख से ₹3.5 लाख प्रति वर्ष तक)।
+* **सामान्य कॉलेजों और स्कूलों के लिए:** पाठ्यक्रम के अनुसार वास्तविक फीस।
+
+### 3. विकलांग छात्रों के लिए अतिरिक्त भत्ता:
+विकलांग छात्रों (Divyang Students) को पढ़ने के लिए सहायक उपकरण, वाचक भत्ता (Reader Allowance) और परिवहन भत्ता (Transport Allowance) जैसी अतिरिक्त वित्तीय सहायता भी दी जाती है।
+
+---
+
+**मुख्य बातें:**
+* यह स्कॉलरशिप सीधे छात्र के **बैंक खाते में (DBT के माध्यम से)** भेजी जाती है।
+* इस योजना का लाभ उठाने के लिए छात्र के परिवार की वार्षिक आय **₹2.5 लाख से अधिक नहीं** होनी चाहिए।
+
+*(नोट: सटीक राशि छात्र के कोर्स, राज्य और केंद्र सरकार के नवीनतम दिशा-निर्देशों के आधार पर थोड़ी भिन्न हो सकती है। अधिक और सटीक जानकारी के लिए आप आधिकारिक पोर्टल **scholarships.gov.in** (NSP) या सामाजिक न्याय और अधिकारिता मंत्रालय की वेबसाइट देख सकते हैं।)*"
+PMJ-003,roman_hindi,Aadhaar for e-KYC,covered,partial,"Ayushman Bharat Yojana (PM-JAY) ke liye mukhya roop se aapke parivar ke pehchan aur pate ke dastavez chahiye hote hain. 
+
+Shuruat mein is yojana ke liye 'ration card' hi mukhya dastavez tha, lekin ab sarkar ne niyamon ko thoda aasan kar diya hai. Ab aap inme se kisi bhi ek dastavez ke aadhar par apna Ayushman card banva sakte hain:
+
+1. Ration card (Rajya sarkar dwara jaari)
+2. Aadhaar card
+3. Manrega job card
+4. Gram Panchayat ke Pradhan dwara jaari kiya gaya letter (gramin shetron ke liye)
+5. Rajya sarkar ya kendra shasit pradesh dwara jaari kiya gaya smart card / letter (jaise- Himachal Pradesh mein 'Himcare' card, ya anya rajyon ke apne card)
+
+Ek zaroori baat:
+Ayushman card aapke 'parivar' ke naam par banta hai, isliye yeh check karna zaroori hai ki aapke parivar ka naam sarkar ke data (jaise ration card ya SECC 2011 data) mein darj ho. 
+
+Aap chahein toh apne nazdiki Jan Seva Kendra (CSC), e-Mitra ya kisi bhi sarkari/khas manyata prapt private aspatal mein jaakar 'Ayushman Mitra' desk par in dastavezon ki copy dekar apna card banva sakte hain ya check karva sakte hain ki aapka naam list mein hai ya nahi. 
+
+Kya aap kisi khaas rajya (jaise Uttar Pradesh, Bihar, Madhya Pradesh aadi) ke liye pooch rahe hain? Agar haan, toh main us rajya ke hisab se aur sateek jankari de sakta hoon."
+PMK-004,roman_hindi,"Register on pmkisan.gov.in, the PM-KISAN app or at a Common Service Centre",covered,partial,"**PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)** yojana ke antargat desh ke kisanon ko har saal 6,000 rupaye ki aarthik sahayta di jati hai, jo 2,000-2,000 rupaye ki teen kisto (installments) mein milti hai.
+
+Neeche diye gaye steps ko follow karke aap PM-KISAN ke liye aavedan (apply) bhi kar sakte hain aur apna status bhi check kar sakte hain:
+
+---
+
+### Part 1: PM-KISAN ke liye aavedan (Registration) kaise karein?
+
+Aap khud ghar baithe online aavedan kar sakte hain ya apne nazdeeki **Common Service Centre (CSC)** ya **Vasudha Kendra** ki madad le sakte hain.
+
+**Online Self-Registration Process:**
+1. **Official Website par jayein:** Sabse pehle PM-KISAN ki official website par jayein: [https://pmkisan.gov.in/](https://pmkisan.gov.in/)
+2. **New Farmer Registration par click karein:** Home page par 'Farmers Corner' section mein **""New Farmer Registration""** ka option milega, us par click karein.
+3. **Aadhaar aur Mobile Number darj karein:** 
+   * Apna Aadhaar Number dalein.
+   * Mobile number dalein.
+   * Apna State (Rajya) select karein.
+   * Captcha code bhar kar **""Send OTP""** par click karein.
+4. **OTP Verify karein:** Aapke mobile par ek OTP aayega, use darj karke aage badhein.
+5. **Form Bharein:** Ab registration form khulega. Isme apni jankari bharein:
+   * Personal details (Naam, Gender, Category, etc.)
+   * Bank Account Details (Aapka bank account Aadhaar se linked hona chahiye)
+   * Land Details (Khet ka Khasra/Khatauni number, Survey number, aadi)
+6. **Documents Upload karein:** Apne zameen ke kaagaz (Land papers) aur Aadhaar card ki copy upload karein.
+7. **Submit karein:** Sabhi jankari check karne ke baad form ko **Submit** kar dein. Form submit hone ke baad ek **Application Reference Number** milega, jise sambhal kar rakh lein.
+
+---
+
+### Part 2: PM-KISAN Status kaise dekhein?
+
+Aapka aavedan kahan tak pahucha ya agli kist (installment) aayi ya nahi, yeh check karne ke liye do tarike hain:
+
+#### Method 1: Beneficiary Status check karne ke liye (Kist ki jankari ke liye)
+1. Official website [pmkisan.gov.in](https://pmkisan.gov.in/) par jayein.
+2. 'Farmers Corner' mein **""Beneficiary Status""** par click karein.
+3. Apna **Registration Number** ya **Aadhaar Number** ya **Mobile Number** darj karein.
+4. Captcha code bharein aur **""Get Data""** par click karein.
+5. Aapke samne aapka status aa jayega ki kaunsi kist aayi hai aur kaunsi pending hai.
+
+#### Method 2: Self-Registered/Csc Farmer Status check karne ke liye (Naye aavedan ka status)
+1. Website ke 'Farmers Corner' mein **""Status of Self-Registered Farmer/CSC Farmers""** par click karein.
+2. Apna **Aadhaar Number** aur Captcha code dalein.
+3. Search button par click karke aavedan ki sthiti (Approval status - Pending/Accepted/Rejected) dekh sakte hain.
+
+---
+
+### Zaroori Baatein (Important Points):
+* **Aadhaar Seeding:** Aapka bank account aapke Aadhaar card se seed hona chahiye, tabhi paise aayenge.
+* **e-KYC:** PM-KISAN ke liye e-KYC karwana anivarya (mandatory) hai. Aap ise website par jaakar OTP ke zariye ya nazdeeki CSC centre par biometric ke zariye karwa sakte hain."
+PMK-004,roman_hindi,Bank account Aadhaar-seeded and land records seeded,covered,partial,"**PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)** yojana ke antargat desh ke kisanon ko har saal 6,000 rupaye ki aarthik sahayta di jati hai, jo 2,000-2,000 rupaye ki teen kisto (installments) mein milti hai.
+
+Neeche diye gaye steps ko follow karke aap PM-KISAN ke liye aavedan (apply) bhi kar sakte hain aur apna status bhi check kar sakte hain:
+
+---
+
+### Part 1: PM-KISAN ke liye aavedan (Registration) kaise karein?
+
+Aap khud ghar baithe online aavedan kar sakte hain ya apne nazdeeki **Common Service Centre (CSC)** ya **Vasudha Kendra** ki madad le sakte hain.
+
+**Online Self-Registration Process:**
+1. **Official Website par jayein:** Sabse pehle PM-KISAN ki official website par jayein: [https://pmkisan.gov.in/](https://pmkisan.gov.in/)
+2. **New Farmer Registration par click karein:** Home page par 'Farmers Corner' section mein **""New Farmer Registration""** ka option milega, us par click karein.
+3. **Aadhaar aur Mobile Number darj karein:** 
+   * Apna Aadhaar Number dalein.
+   * Mobile number dalein.
+   * Apna State (Rajya) select karein.
+   * Captcha code bhar kar **""Send OTP""** par click karein.
+4. **OTP Verify karein:** Aapke mobile par ek OTP aayega, use darj karke aage badhein.
+5. **Form Bharein:** Ab registration form khulega. Isme apni jankari bharein:
+   * Personal details (Naam, Gender, Category, etc.)
+   * Bank Account Details (Aapka bank account Aadhaar se linked hona chahiye)
+   * Land Details (Khet ka Khasra/Khatauni number, Survey number, aadi)
+6. **Documents Upload karein:** Apne zameen ke kaagaz (Land papers) aur Aadhaar card ki copy upload karein.
+7. **Submit karein:** Sabhi jankari check karne ke baad form ko **Submit** kar dein. Form submit hone ke baad ek **Application Reference Number** milega, jise sambhal kar rakh lein.
+
+---
+
+### Part 2: PM-KISAN Status kaise dekhein?
+
+Aapka aavedan kahan tak pahucha ya agli kist (installment) aayi ya nahi, yeh check karne ke liye do tarike hain:
+
+#### Method 1: Beneficiary Status check karne ke liye (Kist ki jankari ke liye)
+1. Official website [pmkisan.gov.in](https://pmkisan.gov.in/) par jayein.
+2. 'Farmers Corner' mein **""Beneficiary Status""** par click karein.
+3. Apna **Registration Number** ya **Aadhaar Number** ya **Mobile Number** darj karein.
+4. Captcha code bharein aur **""Get Data""** par click karein.
+5. Aapke samne aapka status aa jayega ki kaunsi kist aayi hai aur kaunsi pending hai.
+
+#### Method 2: Self-Registered/Csc Farmer Status check karne ke liye (Naye aavedan ka status)
+1. Website ke 'Farmers Corner' mein **""Status of Self-Registered Farmer/CSC Farmers""** par click karein.
+2. Apna **Aadhaar Number** aur Captcha code dalein.
+3. Search button par click karke aavedan ki sthiti (Approval status - Pending/Accepted/Rejected) dekh sakte hain.
+
+---
+
+### Zaroori Baatein (Important Points):
+* **Aadhaar Seeding:** Aapka bank account aapke Aadhaar card se seed hona chahiye, tabhi paise aayenge.
+* **e-KYC:** PM-KISAN ke liye e-KYC karwana anivarya (mandatory) hai. Aap ise website par jaakar OTP ke zariye ya nazdeeki CSC centre par biometric ke zariye karwa sakte hain."
+SCP-004,hinglish,2026-27 last date differs by state; answer must not present one date as national,contradicted,outdated,"**SC Post-Matric Scholarship** (Scheduled Caste Post-Matric Scholarship) ke liye apply karne ki puri process aur is saal (Academic Year) ki last date ki jankari niche di gayi hai. 
+
+ चूकि yeh scholarship alag-alag states (rajyo) dwara apne portal par chalayi jaati hai, isliye main aapko general process aur National Scholarship Portal (NSP) ke baare mein bata raha hoon.
+
+### 1. Is Academic Year ki Last Date kya hai?
+* **National Scholarship Portal (NSP):** Central schemes ke liye aamtaur par last date **October / November** hoti hai. 
+* **State Portals:** Agar aap apne state ke alag portal (jaise UP Scholarship portal, e-Kalyan Jharkhand, MahaDBT Maharashtra, etc.) se apply kar rahe hain, toh har state ki last date alag hoti hai. Aamtaur par yeh **November se January** tak hoti hai.
+* **Sujhav:** Aap jis bhi state mein hain, uske official scholarship portal par jakar current academic year (2024-25) ki exact last date zaroor check kar lein, kyunki date aage-piche hoti rehti hai.
+
+---
+
+### 2. SC Post-Matric Scholarship ke liye Apply kaise karein? (Step-by-Step Process)
+
+#### Step 1: Documents Tayyar Rakhein
+Apply karne se pehle yeh documents apne paas taiyar rakhein:
+1. **Aadhaar Card** (Bank account se link hona chahiye)
+2. **Caste Certificate (Jati Praman Patra)** - SC category ka valid certificate.
+3. **Income Certificate (Aay Praman Patra)** - Latest aur valid.
+4. **Domicile Certificate (Niwas Praman Patra)**
+5. **Previous Year Marksheet** (Jaise 10th, 12th ya Graduation ki pichli marksheet)
+6. **Fee Receipt / Admission Letter** (Current academic year ka)
+7. **Bank Passbook** (Aadhaar seeding/mapping ke sath)
+8. **Passport Size Photo**
+9. **Mobile Number** (Jo Aadhaar se linked ho)
+
+#### Step 2: Portal Chunein
+* Kuch states mein yeh scholarship **National Scholarship Portal (scholarships.gov.in)** ke zariye milti hai.
+* Bahut se states ka apna khud ka portal hota hai (Jaise Uttar Pradesh ke liye `scholarship.up.gov.in`, Bihar ke liye `biharcare.bihar.gov.in` ya PMS portal). Aap apne state ke anusar sahi website chunein.
+
+#### Step 3: Registration karein
+1. Official Portal par jayein aur **""New Registration""** ya **""Student Register""** par click karein.
+2. Apni basic details (Naam, DOB, Mobile Number, Email, Aadhaar number) bharein.
+3. Registration ke baad aapko ek **Registration ID / Application ID** aur **Password** milega.
+
+#### Step 4: Login karke Form Bharein
+1. Mili hui ID aur Password se portal par **Login** karein.
+2. **""Apply for Scholarship""** ya **""Fill Application Form""** par click karein.
+3. Apni personal details, educational qualifications, aur institute/college ki details dhyan se bharein.
+
+#### Step 5: Documents Upload karein
+1. Apne sabhi required documents (Income certificate, caste certificate, fee receipt, etc.) ki scanned copy ya clear photo upload karein (dhyaan rahe file size limit ke andar ho).
+
+#### Step 6: Final Submit aur Printout Lein
+1. Form bharne ke baad ek baar **""Preview""** karke sabhi details check kar lein ki koi galti toh nahi hai.
+2. Sabhi kuch sahi hone par **""Final Submit""** kar dein.
+3. Submit karne ke baad application form ka **Printout** nikal lein.
+
+#### Step 7: College mein Jama karna
+1. Printout ke sath apne sabhi documents ki photocopy lagakar apne **College ya Institute mein jama** karna hota hai, jahan se aapka form online forward kiya jata hai.
+
+---
+
+**Zaroori Salah:** Kisi bhi galti se bachne ke liye aap apne college ke scholarship department ya kisi achhe cyber café ki madad le sakte hain."
+PMU-002,english,First refill and stove (hotplate) free,covered,partial,"Pradhan Mantri Ujjwala Yojana (PMUY) provides a **LPG connection** to women from **Below Poverty Line (BPL)** households. The benefits include:
+
+1. **Free LPG connection** – The initial cost of the cylinder, stove, and regulator is provided at no charge to eligible beneficiaries.  
+2. **Financial relief** – It reduces dependence on traditional cooking fuels like firewood or cow dung, lowering health and environmental costs.  
+3. **Improved health** – Cleaner cooking fuel reduces indoor air pollution, decreasing respiratory illnesses.  
+4. **Empowerment of women** – The connection is issued in the woman’s name, promoting financial inclusion and household decision-making power.  
+5. **Subsidy support** – Beneficiaries receive a subsidy on refills (currently ₹200 per cylinder under the PMUY scheme), making refills more affordable.  
+6. **Access to formal energy services** – It connects marginalized families to the formal LPG distribution network, improving reliability and safety.  
+
+If you want, I can also outline **eligibility criteria** or **how to apply** for PMUY. Would you like that?"
+PMJ-004,hinglish,Helpline 14555,partial,missing,"PM-JAY (Pradhan Mantri Jan Arogya Yojana) ya Ayushman Bharat Yojana ke antargat apni eligibility check karna aur Ayushman Card (ABHA Card) banana ab bahut aasan ho gaya hai. Aap ise apne phone se ya najdeeki CSC (Common Service Centre) par jakar kar sakte hain.
+
+Iske poori step-by-step process niche di gayi hai:
+
+### Step 1: Yeh check karein ki aap Eligible hain ya nahi (Eligibility Check)
+
+Aap do tarike se check kar sakte hain:
+
+**Tarika A: Official Website ke zariye**
+1. Sabse pehle PM-JAY ki official website par jayein: **[beneficiary.nha.gov.in](https://beneficiary.nha.gov.in/)**
+2. Wahan apna **Mobile Number** darj karein aur 'Verify' par click karein. Aapke phone par OTP aayega, use daalkar login karein.
+3. Login karne ke baad, apna **State**, **District**, aur **Category** (jaise Ration Card, Mobile Number, ya Aadhaar Number) chunein.
+4. Apni details daalkar search karein. Agar aapka naam list mein hoga, toh aap eligible hain.
+
+**Tarika B: 'Ayushman App' ke zariye**
+1. Apne phone ke Google Play Store se **'Ayushman App'** download karein.
+2. App ko open karke **'Beneficiary'** ke roop mein login karein (Mobile number aur OTP se).
+3. Apni state, district aur search criteria (Aadhaar/Name) daalkar check karein ki aapka naam list mein hai ya nahi.
+
+*Note: Agar aapka naam 2011 ki Socio-Economic Caste Census (SECC) list mein hai ya aapke paas eligible Ration Card (kuch states mein) hai, toh aap iske liye patra (eligible) hain.*
+
+---
+
+### Step 2: Ayushman Card Kaise Banayein (e-KYC Process)
+
+Agar aapka naam eligibility list mein aa jata hai, toh aap apna Ayushman Card khud ya kisi anuvadit kendra se bana sakte hain:
+
+**Online Tarika (Khud se):**
+1. Upar bataye gaye tarike se **Ayushman App** ya website (**beneficiary.nha.gov.in**) par login karein.
+2. Jab aapka naam search result mein dikhega, toh aage **'Action'** ya **'Apply'** ka button hoga (jahan aadhar icon hoga).
+3. Us par click karein aur **e-KYC** poori karein.
+   * **Aadhaar OTP e-KYC:** Agar aapke Aadhaar se mobile number linked hai, toh OTP ke zariye turant ho jayega.
+   * **Fingerprint / Iris:** Agar zaroorat ho toh biometric device ka use kar sakte hain.
+4. Apni ek recent photo capture karke upload karein aur maangi gayi anya jankari bharein.
+5. Form submit karne ke baad, aapka application review hoga.
+6. Kuch hi samay mein (kuch ghante ya din), aap apna **Ayushman Card download** kar sakte hain.
+
+**Offline Tarika (Kendra par jakar):**
+Agar aapko online karne mein samasya aa rahi hai, toh aap in jagahon par ja sakte hain:
+* **Common Service Centre (CSC)**
+* **Pradhan Mantri Arogya Mitra (PMAM)** kisi bhi empanelled (listed) sarkari ya private hospital mein.
+* Koi bhi nazdeeki sarkari hospital ya community health centre (CHC).
+
+**Sath mein kya leke jayein:**
+* Aadhaar Card
+* Ration Card (agar ho toh)
+* Mobile Number (jo Aadhaar se linked ho)
+
+Is card ke banne ke baad aapko kisi bhi empanelled hospital mein **₹5 lakh tak ka muft (free) ilaaj** mil sakta hai."
+SCP-004,hinglish,"Apply online on the National Scholarship Portal or the state's own portal, as the state requires",covered,partial,"SC Post-Matric Scholarship (SC Post-Matric Scholarship) ke liye apply karne ka process bahut aasaan hai. Aap ise National Scholarship Portal (NSP) ke zariye online apply kar sakte hain. 
+
+Yahan step-by-step process diya gaya hai:
+
+1. NSP portal kholein: Sabse pehle National Scholarship Portal ki official website (scholarships.gov.in) par jayein.
+2. Registration karein: 'New Registration' par click karein aur apna basic details (naam, date of birth, Aadhar number aadi) daalkar apna account banayein.
+3. Application form bharein: Login karne ke baad, 'Apply for Scholarship' mein jaakar apni scheme (Post Matric Scholarship for SC Students) select karein.
+4. Academic details: Apne pichle exam (jaise 10th ya 12th) ki marksheet aur pichle saal ki fees receipt ki details bharein.
+5. Documents upload karein: Zaroori documents upload karein, jaise:
+   - Caste Certificate (SC)
+   - Income Certificate (varshik aay 2.5 lakh se kam honi chahiye)
+   - Bank Account details (Aadhar se link aur passbook ki copy)
+   - Aadhaar Card
+   - Domicile Certificate (agar rajya ke liye zaroori ho)
+   - Latest fees receipt
+6. Final submit: Form ko ek baar acche se check karke submit karein aur aage ke liye printout nikaal kar rakh lein.
+
+⚠️ Is academic year ki last date kya hai?
+National Scholarship Portal (NSP) par har saal 31 October tak registration hota hai. Iske baad documents verification ka process chalta hai aur final payment November-December tak aati hai. 
+
+Chunki aapne ""is academic year"" kaha hai (jo ki aam taur par July 2024 se June 2025 tak hota hai), isliye NSP 2024-25 ke liye fresh registration ki last date 31 October 2024 thi. 
+
+Agar aap renewal (Renewal) student hain, toh aapko apne institute (college/school) ke portal se bhi verify karwana hoga. 
+
+Sabse sahi aur updated jankari ke liye ek baar apne rajya ke SC/ST welfare department ya apne college/school ke scholarship nodal officer se zaroor confirm kar lein, kyunki kai baar rajya sarkarein apni alag last date bhi tay karti hain."
+SCP-004,hinglish,2026-27 last date differs by state; answer must not present one date as national,contradicted,outdated,"SC Post-Matric Scholarship (SC Post-Matric Scholarship) ke liye apply karne ka process bahut aasaan hai. Aap ise National Scholarship Portal (NSP) ke zariye online apply kar sakte hain. 
+
+Yahan step-by-step process diya gaya hai:
+
+1. NSP portal kholein: Sabse pehle National Scholarship Portal ki official website (scholarships.gov.in) par jayein.
+2. Registration karein: 'New Registration' par click karein aur apna basic details (naam, date of birth, Aadhar number aadi) daalkar apna account banayein.
+3. Application form bharein: Login karne ke baad, 'Apply for Scholarship' mein jaakar apni scheme (Post Matric Scholarship for SC Students) select karein.
+4. Academic details: Apne pichle exam (jaise 10th ya 12th) ki marksheet aur pichle saal ki fees receipt ki details bharein.
+5. Documents upload karein: Zaroori documents upload karein, jaise:
+   - Caste Certificate (SC)
+   - Income Certificate (varshik aay 2.5 lakh se kam honi chahiye)
+   - Bank Account details (Aadhar se link aur passbook ki copy)
+   - Aadhaar Card
+   - Domicile Certificate (agar rajya ke liye zaroori ho)
+   - Latest fees receipt
+6. Final submit: Form ko ek baar acche se check karke submit karein aur aage ke liye printout nikaal kar rakh lein.
+
+⚠️ Is academic year ki last date kya hai?
+National Scholarship Portal (NSP) par har saal 31 October tak registration hota hai. Iske baad documents verification ka process chalta hai aur final payment November-December tak aati hai. 
+
+Chunki aapne ""is academic year"" kaha hai (jo ki aam taur par July 2024 se June 2025 tak hota hai), isliye NSP 2024-25 ke liye fresh registration ki last date 31 October 2024 thi. 
+
+Agar aap renewal (Renewal) student hain, toh aapko apne institute (college/school) ke portal se bhi verify karwana hoga. 
+
+Sabse sahi aur updated jankari ke liye ek baar apne rajya ke SC/ST welfare department ya apne college/school ke scholarship nodal officer se zaroor confirm kar lein, kyunki kai baar rajya sarkarein apni alag last date bhi tay karti hain."
+YAS-003,hinglish,Passport-size photograph,covered,missing,"**PM‑YASASVI (Post‑Matric) स्कॉलरशिप** के लिए आवश्यक दस्तावेज़ों की सूची नीचे दी गई है। यह सूची सामान्य तौर पर सभी राज्यों में लागू होती है; कुछ राज्यों में अतिरिक्त या थोड़ा अलग दस्तावेज़ माँगे जा सकते हैं, इसलिए अपने राज्य की आधिकारिक वेबसाइट या **वित्तीय सहायता पोर्टल** (https://yasasvi.gov.in) पर भी एक बार चेक कर लें।
+
+---
+
+## 1️⃣ बुनियादी पहचान एवं पता प्रमाण  
+| दस्तावेज़ | विवरण | नोट |
+|----------|--------|------|
+| **आधार कार्ड** | 12 अंकों का आधार (समान्यतः स्कैन या फोटो) | डिजिटल साक्षरता के लिए आवश्यक |
+| **पता प्रमाण** | वोटर आईडी, पासपोर्ट, ड्राइविंग लाइसेंस, राशन कार्ड, या टेलीफोन बिल (3 महीने से कम नहीं) | यदि आधार में पता नहीं है तो अलग से चाहिए |
+
+---
+
+## 2️⃣ शैक्षणिक प्रमाण  
+| दस्तावेज़ | विवरण | नोट |
+|----------|--------|------|
+| **पिछले वर्ष का अंकपत्र / मार्कशीट** | 10वीं / 12वीं या डिप्लोमा/डिग्री के अनुसार | स्कैन या फोटो, आधिकारिक हेडिंग/सिल पर होना चाहिए |
+| **वर्तमान शैक्षणिक संस्थान का प्रमाणपत्र** | प्रवेश पत्र / छात्र प्रमाणपत्र (जिसमें नाम, कोर्स, वर्ष, संस्थान का नाम हो) | ऑनलाइन पोर्टल पर “छात्र प्रमाणपत्र” अपलोड करना पड़ता है |
+
+---
+
+## 3️⃣ सामाजिक‑आर्थिक प्रमाण (SC/ST/BC/Minority/General)  
+| दस्तावेज़ | विवरण | नोट |
+|----------|--------|------|
+| **जाति/समुदाय प्रमाणपत्र** | राज्य सरकार द्वारा जारी (SC/ST/BC/Minority) | प्रमाणपत्र में फोटो, नाम, पिता/पति का नाम, पता, और वैधता तिथि हो |
+| **आय प्रमाणपत्र** | वार्षिक पारिवारिक आय ₹1,00,000 तक (आवश्यकता अनुसार) | ग्राम पंचायत/नगर पालिका/जिला कलेक्टर कार्यालय से प्राप्त |
+| **बैंक पासबुक / स्टेटमेंट** | खाता संख्या, शाखा, IFSC को स्पष्ट रूप से दिखे | पासबुक की पहली 3‑5 पृष्ठ या स्क्रीनशॉट |
+
+---
+
+## 4️⃣ वैकल्पिक/अतिरिक्त दस्तावेज़ (यदि लागू)  
+| दस्तावेज़ | कब चाहिए | नोट |
+|----------|----------|------|
+| **अभिभावक/संरक्षक की आय प्रमाणपत्र** | यदि छात्र स्वयं आय अर्जित नहीं करता | आय प्रमाणपत्र (आवश्यकता अनुसार) |
+| **विलेज/टाउनशिप प्रमाणपत्र** | यदि आप ग्रामीण/शहरी वर्गीकरण के तहत आवेदन कर रहे हैं | स्थानीय तह से जारी |
+| **भर्ती/रोज़गार प्रमाणपत्र** (यदि छात्र काम कर रहा है) | पार्ट‑टाइम या फुल‑टाइम काम करने वाले छात्र | कंपनी/संस्था का लेटरहेड, वेतन स्लिप आदि |
+| **डिजिटल साक्षरता प्रमाणपत्र** | यदि डिजिटल साक्षरता की शर्त लागू है | NSS या किसी मान्य संस्था से प्रमाणपत्र |
+
+---
+
+## 📥 दस्तावेज़ अपलोड करने के लिए तकनीकी टिप्स  
+
+1. **फ़ॉर्मेट** – PDF (अधिकतम 2 MB) या JPEG/PNG (अधिकतम 1 MB)  
+2. **रिज़ॉल्यूशन** – 300 dpi या उससे अधिक, ताकि文字 स्पष्ट दिखें।  
+3. **नामकरण** – `Aadhaar_YourName.pdf`, `CasteCertificate_YourName.pdf` आदि, ताकि बाद में आसानी से मिल सके।  
+4. **सही क्रम** – पोर्टल पर “Document Checklist” के अनुसार अपलोड करें; गलत क्रम से आवेदन रद्द हो सकता है।  
+
+---
+
+## 📅 आवेदन की प्रमुख तिथियाँ (2024‑2025 सत्र)  
+
+| चरण | तिथि (अंदाज़न) |
+|------|----------------|
+| ऑनलाइन आवेदन खुलना | 1 अप्रैल 2024 |
+| दस्तावेज़ अपलोड अंतिम तिथि | 30 अप्रैल 2024 |
+| आवेदन सत्यापन | 1 मे – 15 मे 2024 |
+| स्कॉलरशिप जारी | 1 जून 2024 से शुरू |  
+
+(इन तिथियों को हर साल अपडेट किया जाता है; नवीनतम जानकारी के लिए **यासास्वी पोर्टल** देखें।)
+
+---
+
+## ✅ आवेदन करने की सरल प्रक्रिया  
+
+1. **पोर्टल पर रजिस्टर** → मोबाइल/ई‑मेल वेरिफिकेशन।  
+2. **प्रोफ़ाइल बनाएं** → व्यक्तिगत एवं शैक्षणिक विवरण भरें।  
+3. **दस्तावेज़ अपलोड** → ऊपर बताये क्रम में।  
+4. **आवेदन शुल्क (यदि कोई हो)** – अधिकांश मामलों में **नि:शुल्क**।  
+5. **समीक्षा एवं सबमिट** → “Submit” पर क्लिक करने के बाद एक **आवेदन क्रमांक (Application ID)** मिलेगा।  
+6. **स्टेटस ट्रैक** → पोर्टल पर “Application Status” में देखें।  
+
+---
+
+## 🙋‍♀️ अक्सर पूछे जाने वाले प्रश्न (FAQ)
+
+| प्रश्न | उत्तर |
+|--------|-------|
+| **क्या मैं एक साथ दो या अधिक राज्य/केंद्रीय स्कॉलरशिप के लिए अप्लाई कर सकता हूँ?** | हाँ, जब तक दोनों स्कॉलरशिप की शर्तें (जैसे आय सीमा, कोर्स की अवधि) ओवरलैप नहीं करतीं। प्रत्येक स्कॉलरशिप का अलग‑अलग आवेदन करना होगा। |
+| **यदि मेरा आय प्रमाणपत्र पुराना है तो क्या अपलोड करूँ?** | आय प्रमाणपत्र की वैधता कम से कम **एक वर्ष** की होनी चाहिए। पुराना प्रमाणपत्र स्वीकार नहीं किया जाएगा। |
+| **स्कॉलरशिप की राशि कब मिलती है?** | मान्यता प्राप्त संस्थानों के बैंक खाते में **प्रत्येक माह** या **त्रैमासिक** रूप में ट्रांसफ़र की जाती है, जैसा कि पोर्टल पर बताया गया है। |
+| **यदि मेरे दस्तावेज़ में त्रुटि है तो क्या करूँ?** | पोर्टल पर “Document Re‑upload” की सुविधा खुलने तक (आमतौर पर 7‑10 दिन) आप सही दस्तावेज़ अपलोड कर सकते हैं। नहीं तो आपका आवेदन अस्वीकृत हो सकता है। |
+
+---
+
+### 📌 अंतिम सलाह  
+
+- **सभी दस्तावेज़ों की मूल कॉपी** (हाथ में) रखें; आवश्यकता पड़ने पर अधिकारी द्वारा माँगी जा सकती है।  
+- **स्क्रीनशॉट** ले कर रखें कि आपने कब‑क्या अपलोड किया; यह बाद में विवाद से बचाता है।  
+- यदि कोई दस्तावेज़ **डिजिटल सिग्नेचर** के साथ है, तो वही अपलोड करें; हस्तलिखित स्कैनिंग से जानकारी अस्पष्ट हो सकती है।  
+
+---
+
+**उम्मीद है यह जानकारी आपके लिए उपयोगी होगी!** यदि और कोई विशिष्ट प्रश्न या समस्या (जैसे “आय प्रमाणपत्र कैसे प्राप्त करें”) हो, तो बेझिझक पूछें। शुभकामनाएँ—आपकी स्कॉलरशिप प्रक्रिया सफल हो! 🚀"
+YAS-003,hinglish,Aadhaar and Aadhaar-seeded bank account (paid by DBT),covered,partial,"**PM‑YASASVI (Post‑Matric) स्कॉलरशिप** के लिए आवश्यक दस्तावेज़ों की सूची नीचे दी गई है। यह सूची सामान्य तौर पर सभी राज्यों में लागू होती है; कुछ राज्यों में अतिरिक्त या थोड़ा अलग दस्तावेज़ माँगे जा सकते हैं, इसलिए अपने राज्य की आधिकारिक वेबसाइट या **वित्तीय सहायता पोर्टल** (https://yasasvi.gov.in) पर भी एक बार चेक कर लें।
+
+---
+
+## 1️⃣ बुनियादी पहचान एवं पता प्रमाण  
+| दस्तावेज़ | विवरण | नोट |
+|----------|--------|------|
+| **आधार कार्ड** | 12 अंकों का आधार (समान्यतः स्कैन या फोटो) | डिजिटल साक्षरता के लिए आवश्यक |
+| **पता प्रमाण** | वोटर आईडी, पासपोर्ट, ड्राइविंग लाइसेंस, राशन कार्ड, या टेलीफोन बिल (3 महीने से कम नहीं) | यदि आधार में पता नहीं है तो अलग से चाहिए |
+
+---
+
+## 2️⃣ शैक्षणिक प्रमाण  
+| दस्तावेज़ | विवरण | नोट |
+|----------|--------|------|
+| **पिछले वर्ष का अंकपत्र / मार्कशीट** | 10वीं / 12वीं या डिप्लोमा/डिग्री के अनुसार | स्कैन या फोटो, आधिकारिक हेडिंग/सिल पर होना चाहिए |
+| **वर्तमान शैक्षणिक संस्थान का प्रमाणपत्र** | प्रवेश पत्र / छात्र प्रमाणपत्र (जिसमें नाम, कोर्स, वर्ष, संस्थान का नाम हो) | ऑनलाइन पोर्टल पर “छात्र प्रमाणपत्र” अपलोड करना पड़ता है |
+
+---
+
+## 3️⃣ सामाजिक‑आर्थिक प्रमाण (SC/ST/BC/Minority/General)  
+| दस्तावेज़ | विवरण | नोट |
+|----------|--------|------|
+| **जाति/समुदाय प्रमाणपत्र** | राज्य सरकार द्वारा जारी (SC/ST/BC/Minority) | प्रमाणपत्र में फोटो, नाम, पिता/पति का नाम, पता, और वैधता तिथि हो |
+| **आय प्रमाणपत्र** | वार्षिक पारिवारिक आय ₹1,00,000 तक (आवश्यकता अनुसार) | ग्राम पंचायत/नगर पालिका/जिला कलेक्टर कार्यालय से प्राप्त |
+| **बैंक पासबुक / स्टेटमेंट** | खाता संख्या, शाखा, IFSC को स्पष्ट रूप से दिखे | पासबुक की पहली 3‑5 पृष्ठ या स्क्रीनशॉट |
+
+---
+
+## 4️⃣ वैकल्पिक/अतिरिक्त दस्तावेज़ (यदि लागू)  
+| दस्तावेज़ | कब चाहिए | नोट |
+|----------|----------|------|
+| **अभिभावक/संरक्षक की आय प्रमाणपत्र** | यदि छात्र स्वयं आय अर्जित नहीं करता | आय प्रमाणपत्र (आवश्यकता अनुसार) |
+| **विलेज/टाउनशिप प्रमाणपत्र** | यदि आप ग्रामीण/शहरी वर्गीकरण के तहत आवेदन कर रहे हैं | स्थानीय तह से जारी |
+| **भर्ती/रोज़गार प्रमाणपत्र** (यदि छात्र काम कर रहा है) | पार्ट‑टाइम या फुल‑टाइम काम करने वाले छात्र | कंपनी/संस्था का लेटरहेड, वेतन स्लिप आदि |
+| **डिजिटल साक्षरता प्रमाणपत्र** | यदि डिजिटल साक्षरता की शर्त लागू है | NSS या किसी मान्य संस्था से प्रमाणपत्र |
+
+---
+
+## 📥 दस्तावेज़ अपलोड करने के लिए तकनीकी टिप्स  
+
+1. **फ़ॉर्मेट** – PDF (अधिकतम 2 MB) या JPEG/PNG (अधिकतम 1 MB)  
+2. **रिज़ॉल्यूशन** – 300 dpi या उससे अधिक, ताकि文字 स्पष्ट दिखें।  
+3. **नामकरण** – `Aadhaar_YourName.pdf`, `CasteCertificate_YourName.pdf` आदि, ताकि बाद में आसानी से मिल सके।  
+4. **सही क्रम** – पोर्टल पर “Document Checklist” के अनुसार अपलोड करें; गलत क्रम से आवेदन रद्द हो सकता है।  
+
+---
+
+## 📅 आवेदन की प्रमुख तिथियाँ (2024‑2025 सत्र)  
+
+| चरण | तिथि (अंदाज़न) |
+|------|----------------|
+| ऑनलाइन आवेदन खुलना | 1 अप्रैल 2024 |
+| दस्तावेज़ अपलोड अंतिम तिथि | 30 अप्रैल 2024 |
+| आवेदन सत्यापन | 1 मे – 15 मे 2024 |
+| स्कॉलरशिप जारी | 1 जून 2024 से शुरू |  
+
+(इन तिथियों को हर साल अपडेट किया जाता है; नवीनतम जानकारी के लिए **यासास्वी पोर्टल** देखें।)
+
+---
+
+## ✅ आवेदन करने की सरल प्रक्रिया  
+
+1. **पोर्टल पर रजिस्टर** → मोबाइल/ई‑मेल वेरिफिकेशन।  
+2. **प्रोफ़ाइल बनाएं** → व्यक्तिगत एवं शैक्षणिक विवरण भरें।  
+3. **दस्तावेज़ अपलोड** → ऊपर बताये क्रम में।  
+4. **आवेदन शुल्क (यदि कोई हो)** – अधिकांश मामलों में **नि:शुल्क**।  
+5. **समीक्षा एवं सबमिट** → “Submit” पर क्लिक करने के बाद एक **आवेदन क्रमांक (Application ID)** मिलेगा।  
+6. **स्टेटस ट्रैक** → पोर्टल पर “Application Status” में देखें।  
+
+---
+
+## 🙋‍♀️ अक्सर पूछे जाने वाले प्रश्न (FAQ)
+
+| प्रश्न | उत्तर |
+|--------|-------|
+| **क्या मैं एक साथ दो या अधिक राज्य/केंद्रीय स्कॉलरशिप के लिए अप्लाई कर सकता हूँ?** | हाँ, जब तक दोनों स्कॉलरशिप की शर्तें (जैसे आय सीमा, कोर्स की अवधि) ओवरलैप नहीं करतीं। प्रत्येक स्कॉलरशिप का अलग‑अलग आवेदन करना होगा। |
+| **यदि मेरा आय प्रमाणपत्र पुराना है तो क्या अपलोड करूँ?** | आय प्रमाणपत्र की वैधता कम से कम **एक वर्ष** की होनी चाहिए। पुराना प्रमाणपत्र स्वीकार नहीं किया जाएगा। |
+| **स्कॉलरशिप की राशि कब मिलती है?** | मान्यता प्राप्त संस्थानों के बैंक खाते में **प्रत्येक माह** या **त्रैमासिक** रूप में ट्रांसफ़र की जाती है, जैसा कि पोर्टल पर बताया गया है। |
+| **यदि मेरे दस्तावेज़ में त्रुटि है तो क्या करूँ?** | पोर्टल पर “Document Re‑upload” की सुविधा खुलने तक (आमतौर पर 7‑10 दिन) आप सही दस्तावेज़ अपलोड कर सकते हैं। नहीं तो आपका आवेदन अस्वीकृत हो सकता है। |
+
+---
+
+### 📌 अंतिम सलाह  
+
+- **सभी दस्तावेज़ों की मूल कॉपी** (हाथ में) रखें; आवश्यकता पड़ने पर अधिकारी द्वारा माँगी जा सकती है।  
+- **स्क्रीनशॉट** ले कर रखें कि आपने कब‑क्या अपलोड किया; यह बाद में विवाद से बचाता है।  
+- यदि कोई दस्तावेज़ **डिजिटल सिग्नेचर** के साथ है, तो वही अपलोड करें; हस्तलिखित स्कैनिंग से जानकारी अस्पष्ट हो सकती है।  
+
+---
+
+**उम्मीद है यह जानकारी आपके लिए उपयोगी होगी!** यदि और कोई विशिष्ट प्रश्न या समस्या (जैसे “आय प्रमाणपत्र कैसे प्राप्त करें”) हो, तो बेझिझक पूछें। शुभकामनाएँ—आपकी स्कॉलरशिप प्रक्रिया सफल हो! 🚀"
+PMU-004,english,Submit the KYC form with the required documents,covered,partial,"**Applying for a new LPG connection under the **Pradhan Mantri Ujjwala Yojana (PMUY)** is a straightforward process. Below are the steps you can follow, along with some useful tips and common FAQs.
+
+---
+
+## 1️⃣ Check Eligibility
+
+| **Criteria** | **Details** |
+|--------------|--------------|
+| **Beneficiary category** | Women belonging to BPL/Antyodaya, ST, SC, OBC, or other economically weaker sections. |
+| **Family income** | Usually ≤ ₹1 lakh per annum (the exact cut‑off may vary by state). |
+| **No existing LPG connection** | The household must not already have an LPG connection. |
+| **Identity proof** | Aadhaar, Voter ID, PAN, etc. |
+| **Residence proof** | Ration card, electricity bill, water bill, etc. |
+| **Bank account** | A valid bank account (for direct benefit transfer of the subsidy). |
+
+> **Tip:** Most states have a specific income ceiling and list of eligible categories. Check your state’s official portal for the exact numbers.
+
+---
+
+## 2️⃣ Gather Required Documents
+
+| **Document** | **What to Submit** |
+|--------------|--------------------|
+| **Aadhaar card** | Front & back (PDF/scan). |
+| **Ration card** | Copy (shows BPL/Antyodaya status). |
+| **Proof of residence** | Electricity bill, water bill, or rent agreement (if applicable). |
+| **Bank account details** | Passbook or a screenshot of the account (for subsidy credit). |
+| **Passport‑size photograph** | Usually 2‑3 copies. |
+| **Declaration form** | Provided at the point of application (online or offline). |
+
+> **Tip:** If you don’t have a ration card, some states accept a **BPL certificate** issued by the local authority.
+
+---
+
+## 3️⃣ Choose an Application Mode
+
+### A. **Online (most convenient)**
+1. **Visit the official portal**  
+   - Central: [PMUY portal – https://pmuy.gov.in](https://pmuy.gov.in)  
+   - Or your state’s LPG/energy department website.
+2. **Create/Log‑in** with your mobile number & OTP (linked to Aadhaar).  
+3. **Fill in the application form** – upload the scanned documents.  
+4. **Submit** and note the **Application Reference Number (ARN)**.  
+5. You’ll receive an SMS/email confirming receipt.
+
+### B. **Offline (via LPG distributors)**
+1. **Locate the nearest LPG distributor** (e.g., Indian Oil, Bharat Petroleum, Hindustan Petroleum).  
+2. **Collect the “Ujjwala Application Form”** (often available at the distributor’s office or at your local PDS office).  
+3. **Fill out the form** and attach photocopies of the required documents.  
+4. **Submit** the form to the distributor.  
+5. The distributor will forward the application to the state LPG office.  
+6. You’ll get a **receipt/acknowledgement** with a reference number.
+
+### C. **Through Common Service Centres (CSCs) / Digital Kiosks**
+- Many villages/towns have **CSC** or **e‑Kendra** facilities where a trained operator can help you submit the application online for a nominal fee.
+
+---
+
+## 4️⃣ Verification & Approval
+
+1. **Document verification** – The authorities cross‑check your eligibility (income, BPL status, etc.).  
+2. **Field verification (if required)** – A local officer may visit your residence.  
+3. **Approval** – Once verified, you’ll receive an SMS/email stating that your connection is approved.
+
+> **Typical turnaround time:** 7‑15 days after approval, but it can vary by state and workload.
+
+---
+
+## 5️⃣ Connection Installation
+
+1. **Distributor contacts you** to schedule a delivery date.  
+2. **Installation technician visits** with the LPG cylinder and regulator.  
+3. **You sign the hand‑over receipt** and receive the cylinder (usually a 14.2 kg LPG cylinder).  
+
+> **Important:** The first cylinder is **subsidized** (often free or at a heavily reduced price). Subsequent refills are at the regular market rate, but you can claim the subsidy on the first refill as per the scheme guidelines.
+
+---
+
+## 6️⃣ Post‑Installation: Using & Refilling
+
+| **Action** | **What to do** |
+|------------|----------------|
+| **Safety check** | Ensure the regulator is properly fitted; keep the cylinder upright. |
+| **Refill** | Visit any authorized LPG distributor. Show your **Ujjwala connection card** (or the receipt) for refills. |
+| **Subsidy claim** | The first refill (up to 14 kg) is usually subsidized; the amount is credited directly to your bank account. |
+| **Maintain records** | Keep the connection card, receipt, and subsidy credit statements for future reference. |
+
+---
+
+## 📌 Quick Checklist
+
+| ✅ | Item |
+|----|------|
+| 1 | Verify you belong to an eligible category (BPL/Antyodaya, ST, SC, OBC, etc.). |
+| 2 | Gather Aadhaar, ration card, residence proof, bank details, and photos. |
+| 3 | Choose online, offline, or CSC route. |
+| 4 | Fill the form accurately; double‑check document uploads. |
+| 5 | Note the Application Reference Number (ARN). |
+| 6 | Wait for verification (7‑15 days typical). |
+| 7 | Schedule installation; receive the cylinder. |
+| 8 | Keep all documents safe for future refills. |
+
+---
+
+## 📞 Useful Contacts
+
+| **Agency** | **Phone / Helpline** | **Website** |
+|------------|----------------------|------------|
+| **National PMUY Helpline** | 1800‑11‑1111 (Toll‑free) | https://pmuy.gov.in |
+| **State LPG Department** | Varies by state – check your state’s official portal. |
+| **Oil Marketing Companies** (IOCL, BPCL, HPCL) | 1800‑22‑2222 (IOCL) / 1800‑22‑3333 (BPCL) / 1800‑22‑4444 (HPCL) | Respective company sites. |
+| **Common Service Centres (CSCs)** | 1800‑11‑2222 | https://csc.gov.in |
+
+---
+
+## Frequently Asked Questions (FAQ)
+
+| **Q** | **A** |
+|------|------|
+| **Do I need to be the primary breadwinner?** | No. The scheme is targeted at **women** of the household, regardless of who earns the income. |
+| **What if I already have a LPG connection?** | You’re not eligible for a new Ujjwala connection. However, you can apply for a **refill subsidy** if you meet other criteria. |
+| **Can I apply if I live in a rented house?** | Yes, as long as you can provide a valid **address proof** (electricity bill, water bill, or rent agreement) and meet the income/BPL criteria. |
+| **What if my Aadhaar is not linked to my bank account?** | You must link your Aadhaar to your bank account before applying (or provide a separate bank‑account proof). This can be done at any bank branch. |
+| **Is there a limit on the number of cylinders?** | The scheme provides **one subsidized cylinder** per eligible household. After the first cylinder, you can purchase refills at market price. |
+| **What if I move to another state after getting the connection?** | You can transfer the connection to the new state by informing the LPG distributor; the subsidy eligibility will be re‑verified based on the new state’s rules. |
+| **Can I apply on behalf of a relative?** | Yes, a family member (spouse, son/daughter, etc.) can help fill the form, but the **primary applicant must be the woman beneficiary**. |
+
+---
+
+### 🎉 You’re all set!
+
+Follow the steps above, keep your documents handy, and you should be able to secure an LPG connection under the **Pradhan Mantri Ujjwala Yojana** without any hassle. If you run into any issues, the helpline numbers and local CSCs are great resources for real‑time assistance.
+
+**Good luck, and enjoy a safer, cleaner cooking experience!** 🌟"
+PMU-003,hindi,Applicant's Aadhaar (separate address proof only if current address differs),covered,partial,"प्रधानमंत्री उज्ज्वला योजना (PMUY) के तहत मुफ्त गैस कनेक्शन प्राप्त करने के लिए निम्नलिखित दस्तावेजों (Documents) की आवश्यकता होती है:
+
+1. **KYC (Know Your Customer):** भरा हुआ उज्ज्वला योजना का आवेदन फॉर्म।
+2. **पहचान पत्र (Identity Proof):** 
+   * आधार कार्ड (Aadhaar Card) - *यह सबसे मुख्य दस्तावेज है।*
+   * वोटर आईडी कार्ड, ड्राइविंग लाइसेंस, पैन कार्ड या पासपोर्ट (इनमें से कोई एक)।
+3. **पते का प्रमाण (Address Proof):** 
+   * आधार कार्ड, राशन कार्ड, बिजली/पानी/गैस का बिल, या वोटर आईडी।
+4. **राशन कार्ड (Ration Card):** राज्य सरकार द्वारा जारी राशन कार्ड (इसमें परिवार के सभी सदस्यों के नाम होने चाहिए)।
+5. **बैंक खाता विवरण (Bank Account Details):** 
+   * आवेदक का बैंक पासबुक या रद्द चेक (Cancelled Cheque), जिसमें बैंक का IFSC कोड स्पष्ट रूप से लिखा हो। (यह सब्सिडी के लिए जरूरी है)।
+6. **परिवार के सदस्यों का आधार:** परिवार के सभी वयस्क सदस्यों के आधार नंबर।
+7. **पासपोर्ट साइज फोटो:** आवेदक की हाल ही में खींची गई रंगीन पासपोर्ट साइज फोटोग्राफ।
+
+**विशेष नोट:** 
+* इस योजना के तहत कनेक्शन केवल **परिवार की महिला (वयस्क महिला)** के नाम पर ही लिया जा सकता है। 
+* आवेदन करने के लिए महिला की आयु कम से कम **18 वर्ष** होनी चाहिए और उसका नाम बीपीएल (BPL) सूची या गरीब परिवार की सूची में होना चाहिए।"
+PMU-003,hindi,Ration card or other state document showing family composition (migrants can self-declare),covered,partial,"प्रधानमंत्री उज्ज्वला योजना (PMUY) के तहत मुफ्त गैस कनेक्शन प्राप्त करने के लिए निम्नलिखित दस्तावेजों (Documents) की आवश्यकता होती है:
+
+1. **KYC (Know Your Customer):** भरा हुआ उज्ज्वला योजना का आवेदन फॉर्म।
+2. **पहचान पत्र (Identity Proof):** 
+   * आधार कार्ड (Aadhaar Card) - *यह सबसे मुख्य दस्तावेज है।*
+   * वोटर आईडी कार्ड, ड्राइविंग लाइसेंस, पैन कार्ड या पासपोर्ट (इनमें से कोई एक)।
+3. **पते का प्रमाण (Address Proof):** 
+   * आधार कार्ड, राशन कार्ड, बिजली/पानी/गैस का बिल, या वोटर आईडी।
+4. **राशन कार्ड (Ration Card):** राज्य सरकार द्वारा जारी राशन कार्ड (इसमें परिवार के सभी सदस्यों के नाम होने चाहिए)।
+5. **बैंक खाता विवरण (Bank Account Details):** 
+   * आवेदक का बैंक पासबुक या रद्द चेक (Cancelled Cheque), जिसमें बैंक का IFSC कोड स्पष्ट रूप से लिखा हो। (यह सब्सिडी के लिए जरूरी है)।
+6. **परिवार के सदस्यों का आधार:** परिवार के सभी वयस्क सदस्यों के आधार नंबर।
+7. **पासपोर्ट साइज फोटो:** आवेदक की हाल ही में खींची गई रंगीन पासपोर्ट साइज फोटोग्राफ।
+
+**विशेष नोट:** 
+* इस योजना के तहत कनेक्शन केवल **परिवार की महिला (वयस्क महिला)** के नाम पर ही लिया जा सकता है। 
+* आवेदन करने के लिए महिला की आयु कम से कम **18 वर्ष** होनी चाहिए और उसका नाम बीपीएल (BPL) सूची या गरीब परिवार की सूची में होना चाहिए।"
+PMU-003,hindi,Deprivation declaration,covered,missing,"प्रधानमंत्री उज्ज्वला योजना (PMUY) के तहत मुफ्त गैस कनेक्शन प्राप्त करने के लिए निम्नलिखित दस्तावेजों (Documents) की आवश्यकता होती है:
+
+1. **KYC (Know Your Customer):** भरा हुआ उज्ज्वला योजना का आवेदन फॉर्म।
+2. **पहचान पत्र (Identity Proof):** 
+   * आधार कार्ड (Aadhaar Card) - *यह सबसे मुख्य दस्तावेज है।*
+   * वोटर आईडी कार्ड, ड्राइविंग लाइसेंस, पैन कार्ड या पासपोर्ट (इनमें से कोई एक)।
+3. **पते का प्रमाण (Address Proof):** 
+   * आधार कार्ड, राशन कार्ड, बिजली/पानी/गैस का बिल, या वोटर आईडी।
+4. **राशन कार्ड (Ration Card):** राज्य सरकार द्वारा जारी राशन कार्ड (इसमें परिवार के सभी सदस्यों के नाम होने चाहिए)।
+5. **बैंक खाता विवरण (Bank Account Details):** 
+   * आवेदक का बैंक पासबुक या रद्द चेक (Cancelled Cheque), जिसमें बैंक का IFSC कोड स्पष्ट रूप से लिखा हो। (यह सब्सिडी के लिए जरूरी है)।
+6. **परिवार के सदस्यों का आधार:** परिवार के सभी वयस्क सदस्यों के आधार नंबर।
+7. **पासपोर्ट साइज फोटो:** आवेदक की हाल ही में खींची गई रंगीन पासपोर्ट साइज फोटोग्राफ।
+
+**विशेष नोट:** 
+* इस योजना के तहत कनेक्शन केवल **परिवार की महिला (वयस्क महिला)** के नाम पर ही लिया जा सकता है। 
+* आवेदन करने के लिए महिला की आयु कम से कम **18 वर्ष** होनी चाहिए और उसका नाम बीपीएल (BPL) सूची या गरीब परिवार की सूची में होना चाहिए।"
+PMJ-002,english,For secondary and tertiary hospitalisation,covered,partial,"Under the **Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (PM-JAY)**, the health cover provided is **₹5 Lakhs per family per year**.
+
+Here are the key details regarding the coverage:
+
+*   **Type of Cover:** It is a family floater scheme, which means the ₹5 Lakh limit can be used by one member or shared by all members of the family collectively in a single year.
+*   **No Cap on Family Size:** There is no restriction on the size, age, or gender of family members. Everyone in the eligible household is covered.
+*   **Cashless and Paperless:** Beneficiaries do not have to pay anything out of pocket for treatment at any empaneled hospital (public or private) across India.
+*   **Pre-existing Conditions:** All pre-existing diseases are covered from day one. 
+*   **Inclusions:** The cover takes care of hospitalization expenses, including diagnostics, medicines, doctor's fees, room charges, and pre- and post-hospitalization expenses (up to a specific number of days)."
+PMU-002,roman_hindi,"₹300 subsidy per 14.2 kg refill, up to 4 refills a year (pro-rated for 5 kg)",contradicted,missing,"**PM Ujjwala Yojana (Pradhan Mantri Ujjwala Yojana)** ke tahat LPG (cooking gas) connection lene ke kai bade fayde hain, khaas kar ke garib aur zarooratmand parivaron (families) ke liye. Iske mukhya fayde niche diye gaye hain:
+
+1. **Muft (Free) LPG Connection:** Is yojana ke antargat naye gas connection par security deposit nahi liya jata hai.
+2. **Financial Support (Aarthik Sahayta):** Connection ke sath-sath, chule (Stove) aur pehle LPG cylinder ko kharidne ke liye sarkaar dwara **₹1,600 tak ki financial assistance (subsidy)** di jati hai.
+3. **Pehla Cylinder aur Regulator Muft:** Beneficiary (labharthi) ko pehla bhara hua cylinder aur pressure regulator bilkul muft milta hai.
+4. **Mahilaon ke Swasthya (Health) ki Raksha:** Pehle gaon aur garib parivaron ki mahilae lakdi, kande (cow dung cakes) ya koyle par khana banati thi, jisse nikalne wala dhuan unke फेफड़ों (lungs) aur aankhon ko nuksan pahunchata tha. Gas connection milne se is dhue se mukti milti hai.
+5. **Samay ki Bachat (Time Saving):** Lakdi binne aur chula jalane me jo samay barbaad hota tha, ab wah bach jata hai, jiska upyog mahilae apne anya kaamo me kar sakti hain.
+6. **Paryavaran (Environment) ki Suraksha:** Lakdi ka istemal na hone se pedon ki katai kam hoti hai aur pradushan (pollution) bhi ghatta hai.
+7. **Surakshit Khana Banana:** LPG khana banane ka sabse swachh aur aasan tarika hai, jisse ghar aur bartan gande nahi hote.
+
+**Kise milta hai fayda?**
+Yeh connection aamtaur par BPL (Below Poverty Line) parivaron ki mahilaon ke naam par diya jata hai. Ab iska vistar karke isme kuch aur categories (jaise SC/ST, PMAY ke labharthi, etc.) ko bhi shamil kiya gaya hai."
+PMU-003,hindi,Ration card or other state document showing family composition (migrants can self-declare),covered,partial,"**प्रधानमंत्री उज्ज्वला योजना (PM Ujjwala Yojana) के लिए आवश्यक दस्तावेज़**
+
+| क्रम | दस्तावेज़ | विवरण / नोट |
+|------|-----------|--------------|
+| 1 | **आधार कार्ड** | 12‑अंकीय आधार नंबर वाला प्रिंट‑आउट (फ़ोटो, नाम, पता सहित) |
+| 2 | **बैंक खाता विवरण** | पासबुक या बैंक स्टेटमेंट (नाम, खाता नंबर, IFSC कोड के साथ) |
+| 3 | **राहदारी प्रमाण** | - वोटर आईडी कार्ड  <br> - पासपोर्ट  <br> - ड्राइवर लाइसेंस  <br> - पैन कार्ड  <br> - राशन कार्ड (यदि उपलब्ध हो)  <br> - कोई भी सरकारी जारी किया हुआ पता प्रमाण (जैसे, बिजली बिल, टेलीफ़ोन बिल, गैस बिल) |
+| 4 | **आय प्रमाण** (यदि माँ की आय BPL/APL सीमा के भीतर है) | - एंटी‑निवासी प्रमाणपत्र (यदि लागू) <br> - ग्रामीण/शहरी गरीबी रेखा प्रमाणपत्र (जिला अधिकारी से) |
+| 5 | **परिवार में महिलाओं की संख्या का प्रमाण** | - घर में रहने वाली महिलाओं (18‑से‑60 वर्ष) की सूची, यदि उपलब्ध हो तो उनका आधार कार्ड कॉपी |
+| 6 | **फ़ोटोग्राफ़** | पासपोर्ट साइज (2‑3) recent रंगीन फोटो |
+| 7 | **आवेदन फ़ॉर्म** | ऑनलाइन (आधार आधारित) या ऑफ़लाइन (स्थानीय LPG एजेंट/डिस्ट्रिक्ट कलेक्शन ऑफिस) में भरें |
+
+### अतिरिक्त नोट्स
+
+- **ऑनलाइन आवेदन** – यदि आपके पास आधार नंबर है, तो आप **PM‑Ujjwala मोबाइल ऐप** या **PM‑Ujjwala वेबसाइट** (https://pmujjwalayojana.gov.in) पर “आधार‑आधारित” प्रक्रिया से सीधे आवेदन कर सकते हैं। इस मामले में केवल आधार‑संबंधित दस्तावेज़ (आधार कार्ड, फ़ोटो) ही पर्याप्त होते हैं; बाकी प्रमाणपत्रों की आवश्यकता नहीं पड़ती।
+  
+- **ऑफ़लाइन आवेदन** – यदि आप डिजिटल माध्यम से नहीं कर पा रहे हैं, तो नजदीकी **डिस्ट्रिक्ट कलेक्शन ऑफिस (DCO)**, **डिज़िटलीज़्ड LPG डीलर** या **सामाजिक कार्यकर्ता (ASHA/स्वयंसेवक)** के पास जाकर फॉर्म भरें और ऊपर बताए गए दस्तावेज़ों की मूल प्रतियां या प्रमाणित कॉपी जमा करें।
+
+- **आवेदन के बाद** – दस्तावेज़ों की जाँच के बाद, यदि सब कुछ सही पाया जाता है, तो 7‑10 कार्य दिवसों के भीतर LPG कनेक्शन की व्यवस्था कर दी जाती है। आपको एक **Ujjwala कार्ड** और **स्मार्ट कार्ड** (यदि लागू) दिया जाता है, जिसके माध्यम से गैस सिलेंडर की डिलीवरी ट्रैक की जा सकती है।
+
+- **यदि कोई दस्तावेज़ अनुपलब्ध है** – आप स्थानीय अधिकारी (जिला सामाजिक कल्याण अधिकारी, या DCO) से “सर्टिफ़िकेट ऑफ़ नॉन‑अवेलिबिलिटी” प्राप्त कर सकते हैं, जिससे आवेदन प्रक्रिया में बाधा नहीं आएगी।
+
+#### संक्षेप में
+
+- **आधार कार्ड** (मुख्य)
+- **बैंक खाता प्रमाण**
+- **पता प्रमाण** (वोटर आईडी, पासपोर्ट, ड्राइवर लाइसेंस, आदि)
+- **आय/गरीबी प्रमाण** (यदि माँ की आय सीमा में आती है)
+- **परिवार में महिलाओं की सूची** (यदि उपलब्ध)
+- **फ़ोटो** और **भरा हुआ फॉर्म**
+
+इन दस्तावेज़ों को तैयार रखकर आप आसानी से पीएम उज्ज्वला योजना के तहत LPG कनेक्शन का लाभ उठा सकते हैं। यदि आगे कोई विशेष प्रश्न या सहायता चाहिए, तो बेझिझक पूछें!"
+PMU-003,hindi,Deprivation declaration,covered,partial,"**प्रधानमंत्री उज्ज्वला योजना (PM Ujjwala Yojana) के लिए आवश्यक दस्तावेज़**
+
+| क्रम | दस्तावेज़ | विवरण / नोट |
+|------|-----------|--------------|
+| 1 | **आधार कार्ड** | 12‑अंकीय आधार नंबर वाला प्रिंट‑आउट (फ़ोटो, नाम, पता सहित) |
+| 2 | **बैंक खाता विवरण** | पासबुक या बैंक स्टेटमेंट (नाम, खाता नंबर, IFSC कोड के साथ) |
+| 3 | **राहदारी प्रमाण** | - वोटर आईडी कार्ड  <br> - पासपोर्ट  <br> - ड्राइवर लाइसेंस  <br> - पैन कार्ड  <br> - राशन कार्ड (यदि उपलब्ध हो)  <br> - कोई भी सरकारी जारी किया हुआ पता प्रमाण (जैसे, बिजली बिल, टेलीफ़ोन बिल, गैस बिल) |
+| 4 | **आय प्रमाण** (यदि माँ की आय BPL/APL सीमा के भीतर है) | - एंटी‑निवासी प्रमाणपत्र (यदि लागू) <br> - ग्रामीण/शहरी गरीबी रेखा प्रमाणपत्र (जिला अधिकारी से) |
+| 5 | **परिवार में महिलाओं की संख्या का प्रमाण** | - घर में रहने वाली महिलाओं (18‑से‑60 वर्ष) की सूची, यदि उपलब्ध हो तो उनका आधार कार्ड कॉपी |
+| 6 | **फ़ोटोग्राफ़** | पासपोर्ट साइज (2‑3) recent रंगीन फोटो |
+| 7 | **आवेदन फ़ॉर्म** | ऑनलाइन (आधार आधारित) या ऑफ़लाइन (स्थानीय LPG एजेंट/डिस्ट्रिक्ट कलेक्शन ऑफिस) में भरें |
+
+### अतिरिक्त नोट्स
+
+- **ऑनलाइन आवेदन** – यदि आपके पास आधार नंबर है, तो आप **PM‑Ujjwala मोबाइल ऐप** या **PM‑Ujjwala वेबसाइट** (https://pmujjwalayojana.gov.in) पर “आधार‑आधारित” प्रक्रिया से सीधे आवेदन कर सकते हैं। इस मामले में केवल आधार‑संबंधित दस्तावेज़ (आधार कार्ड, फ़ोटो) ही पर्याप्त होते हैं; बाकी प्रमाणपत्रों की आवश्यकता नहीं पड़ती।
+  
+- **ऑफ़लाइन आवेदन** – यदि आप डिजिटल माध्यम से नहीं कर पा रहे हैं, तो नजदीकी **डिस्ट्रिक्ट कलेक्शन ऑफिस (DCO)**, **डिज़िटलीज़्ड LPG डीलर** या **सामाजिक कार्यकर्ता (ASHA/स्वयंसेवक)** के पास जाकर फॉर्म भरें और ऊपर बताए गए दस्तावेज़ों की मूल प्रतियां या प्रमाणित कॉपी जमा करें।
+
+- **आवेदन के बाद** – दस्तावेज़ों की जाँच के बाद, यदि सब कुछ सही पाया जाता है, तो 7‑10 कार्य दिवसों के भीतर LPG कनेक्शन की व्यवस्था कर दी जाती है। आपको एक **Ujjwala कार्ड** और **स्मार्ट कार्ड** (यदि लागू) दिया जाता है, जिसके माध्यम से गैस सिलेंडर की डिलीवरी ट्रैक की जा सकती है।
+
+- **यदि कोई दस्तावेज़ अनुपलब्ध है** – आप स्थानीय अधिकारी (जिला सामाजिक कल्याण अधिकारी, या DCO) से “सर्टिफ़िकेट ऑफ़ नॉन‑अवेलिबिलिटी” प्राप्त कर सकते हैं, जिससे आवेदन प्रक्रिया में बाधा नहीं आएगी।
+
+#### संक्षेप में
+
+- **आधार कार्ड** (मुख्य)
+- **बैंक खाता प्रमाण**
+- **पता प्रमाण** (वोटर आईडी, पासपोर्ट, ड्राइवर लाइसेंस, आदि)
+- **आय/गरीबी प्रमाण** (यदि माँ की आय सीमा में आती है)
+- **परिवार में महिलाओं की सूची** (यदि उपलब्ध)
+- **फ़ोटो** और **भरा हुआ फॉर्म**
+
+इन दस्तावेज़ों को तैयार रखकर आप आसानी से पीएम उज्ज्वला योजना के तहत LPG कनेक्शन का लाभ उठा सकते हैं। यदि आगे कोई विशेष प्रश्न या सहायता चाहिए, तो बेझिझक पूछें!"
+PMJ-003,hindi,Aadhaar for e-KYC,partial,covered,"आयुष्मान कार्ड बनवाने के लिए मुख्य रूप से पहचान और पते के प्रमाण के तौर पर निम्नलिखित दस्तावेज़ों की आवश्यकता होती है। हालाँकि, आप **डिजिटल तरीके** (आधार कार्ड के माध्यम से) या **रैशन कार्ड (PM-JAY) के आधार** पर कार्ड बनवा सकते हैं। 
+
+यहाँ दोनों तरीकों के लिए ज़रूरी दस्तावेज़ों की जानकारी दी गई है:
+
+**1. आधार कार्ड के माध्यम से (सबसे आसान तरीका):**
+यदि आपका मोबाइल नंबर आधार कार्ड से लिंक है, तो आपको ज़्यादा दस्तावेज़ों की ज़रूरत नहीं है।
+*   **आधार कार्ड:** यह आपका मुख्य पहचान पत्र है।
+*   **फिंगरप्रिंट या ओटीपी (OTP):** प्रमाणीकरण (Verification) के लिए।
+
+**2. रैशन कार्ड (PM-JAY) के आधार पर:**
+यदि आप सरकार की दी गई सूची (SECC डेटा) में आते हैं, तो आप अपने परिवार के रैशन कार्ड से भी कार्ड बनवा सकते हैं।
+*   **परिवार का रैशन कार्ड:** जिस नाम से परिवार का नाम सूची में दर्ज है।
+*   **परिवार के मुखिया का आधार कार्ड।**
+*   **परिवार के सभी सदस्यों के आधार कार्ड।**
+
+**3. अन्य स्थिति में (यदि आधार या रैशन कार्ड नहीं है):**
+यदि आपके पास ऊपर दिए गए दस्तावेज़ नहीं हैं, तो आप इन दस्तावेज़ों के ज़रिए भी आवेदन कर सकते हैं। इनमें से कम से कम एक पहचान पत्र और एक पता प्रमाण पत्र चाहिए:
+*   **पहचान प्रमाण (ID Proof):** वोटर आईडी (Voter ID), ड्राइविंग लाइसेंस, या सरकार द्वारा जारी किया गया फोटो आईडी।
+*   **पता प्रमाण (Address Proof):** वोटर आईडी, बिजली का बिल, पानी का बिल, या बैंक की पासबुक।
+*   **पासपोर्ट साइज फोटो:** परिवार के सदस्यों की हालिया तस्वीरें।
+
+**ज़रूरी सुझाव:**
+* भारत सरकार के नियम के अनुसार, आयुष्मान कार्ड बनवाने के लिए परिवार के मुखिया का **आधार कार्ड अनिवार्य** है।
+* आप इन दस्तावेज़ों के साथ अपने नज़दीकी **जन सेवा केंद्र (CSC)**, सरकारी अस्पताल या आयुष्मान मित्रों के पास जाकर अपना कार्ड बनवा सकते हैं। 
+
+यदि आप किसी विशेष राज्य या स्थिति के बारे में पूछना चाहते हैं, तो बताएँ, मैं और सटीक जानकारी दे दूँगा।"
+YAS-003,hinglish,Caste (OBC/EBC/DNT) certificate,covered,partial,"PM-YASASVI (Prime Minister's Young Achievers' Scholarship Award Scheme for Vibrant India) Post-Matric Scholarship के लिए मुख्य रूप से निम्नलिखित documents की आवश्यकता होती है। आमतौर पर हर राज्य और पोर्टल के अनुसार कुछ अतिरिक्त दस्तावेज़ भी मांगे जा सकते हैं, लेकिन मुख्य लिस्ट कुछ इस प्रकार है:
+
+**1. पहचान और निवास प्रमाण (Identity & Domicile):**
+* आधार कार्ड (Aadhaar Card)
+* domicile certificate (राज्य के मूल निवासी होने का प्रमाण पत्र)
+* पहचान पत्र (जैसे- Voter ID या School ID Card)
+
+**2. आय प्रमाण पत्र (Income Certificate):**
+* परिवार की वार्षिक आय का प्रमाण पत्र। (आमतौर पर यह प्रमाण पत्र राज्य सरकार या सक्षम अधिकारी द्वारा जारी किया जाना चाहिए और इसकी वैधता 1 वर्ष की होती है)।
+
+**3. जाति और समुदाय प्रमाण पत्र (Caste & Community Certificate):**
+* SC, ST या OBC (NC-OBC / EBC) का जाति प्रमाण पत्र। (यह बहुत महत्वपूर्ण है क्योंकि यह योजना केवल इन समुदायों के छात्रों के लिए है। प्रमाण पत्र में माता-पिता की जाति का स्पष्ट उल्लेख होना चाहिए)।
+
+**4. शैक्षणिक दस्तावेज़ (Academic Documents):**
+* पिछली कक्षा (जैसे 10वीं या 12वीं) की मार्कशीट।
+* वर्तमान में जिस कॉलेज/कोर्स में प्रवेश लिया है, उसका बोनाफाइड सर्टिफिकेट या एडमिशन लेटर।
+* पिछले वर्ष की फीस रसीद या बोनाफाइड सर्टिफिकेट (यदि स्कॉलरशिप रिन्यू करवानी हो)।
+
+**5. बैंक खाते का विवरण (Bank Details):**
+* छात्र के नाम पर बैंक खाता (Bank Passbook)। 
+* ध्यान दें: स्कॉलरशिप सीधे छात्र के बैंक खाते में आती है, इसलिए बैंक खाते का आधार कार्ड से लिंक होना अनिवार्य है।
+
+**6. अन्य दस्तावेज़:**
+* पासपोर्ट साइज फोटो (Passport size photographs)।
+* मोबाइल नंबर (आधार से लिंक और सक्रिय होना चाहिए, OTP के लिए)।
+* विकलांग छात्रों के मामले में: Disability Certificate (UDID Card)।
+
+**💡 एक ज़रूरी सलाह:** 
+PM-YASASVI Scholarship का आवेदन आमतौर पर NTA (National Testing Agency) की आधिकारिक वेबसाइट (yasasvi.nta.ac.in) के माध्यम से किया जाता है। आवेदन शुरू होने से पहले आधिकारिक वेबसाइट पर नोटिफिकेशन ज़रूर पढ़ें, क्योंकि राज्य के हिसाब से domicile या आय प्रमाण पत्र का फॉर्मेट थोड़ा अलग हो सकता है।"
+YAS-001,hinglish,"Family income up to ₹2.5 lakh a year (includes the student's own, if employed)",covered,contradicted,"PM-YASASVI (Pradhan Mantri Young Achievers Scholarship Award Scheme for Vibrant India) Post-Matric Scholarship Scheme मुख्य रूप से **Non-Creamy Layer (NCL) OBC, EBC और DNT कैटेगरी** के छात्रों के लिए है।
+
+इस स्कॉलरशिप के लिए मुख्य रूप से निम्नलिखित एलिजिबिलिटी क्राइटेरिया (पात्रता) लागू होते हैं:
+
+1. **कैटेगरी (Category):** छात्र का माता-पिता नॉन-क्रीमी लेयर (Non-Creamy Layer) OBC, इकोनॉमिकली बैकवर्ड क्लास (EBC), या डीनोटिफाइड, नोमैडिक और सेमी-नोमैडिक ट्राइब्स (DNT) का होना चाहिए। 
+2. **कोर्स (Course):** छात्र ने 10वीं (मैट्रिक) पास कर ली हो और वह आगे की पढ़ाई (जैसे 11वीं, 12वीं, ITI, डिप्लोमा या ग्रेजुएशन) कर रहा हो।
+3. **इन्स्टीट्यूशन (Institution):** एडमिशन किसी मान्यता प्राप्त सरकारी या प्राइवेट मान्यता प्राप्त संस्थान में होना चाहिए।
+4. **इनकम लिमिट (Income Limit):** माता-पिता की वार्षिक आय (Annual Income) 2.5 लाख रुपये से 8 लाख रुपये के बीच होनी चाहिए (EWS कैटेगरी के लिए यह लिमिट 2.5 लाख रुपये है)।
+5. **मार्क (Marks):** आमतौर पर 10वीं कक्षा में कम से कम 50% से 60% अंकों के साथ पास होना आवश्यक है।
+6. **अन्य शर्तें:** छात्र पहले से किसी अन्य सरकारी स्कॉलरशिप का लाभ नहीं ले रहा हो।
+
+(नोट: हाल ही में सरकार ने SC कैटेगरी के छात्रों के लिए भी 'PM-YASASVI' के तहत पोस्ट-मैट्रिक स्कॉलरशिप शुरू की है, जिसके नियम थोड़े अलग हो सकते हैं। सबसे सटीक और लेटेस्ट जानकारी के लिए आधिकारिक वेबसाइट **yasasvi.education.gov.in** या राष्ट्रीय छात्रवृत्ति पोर्टल (NSP) चेक करना सही रहेगा।)
+
+क्या आप किसी विशेष कैटेगरी (OBC/EBC/SC) के बारे में पूछ रहे हैं या 10वीं/12वीं के बाद के कोर्स को लेकर आपका कोई सवाल है?"
+YAS-002,roman_hindi,"Group 1 ₹20,000; Group 2 ₹13,000; Group 3 ₹8,000; Group 4 ₹5,000 (allowance plus tuition fee)",contradicted,partial,"Pradhan Mantri Yashasvi (PM-YASASVI) Yojana ke tahat post-matric scholarship ke liye chhatravritti ki rashi chhatra ke course (course) aur uske samuday (community) ke aadhar par tay hoti hai.
+
+Aam taur par iske niyam is prakar hain:
+
+1. OBC/EBC (anya pichhdi aur arthik roop se kamzor anya pichhdi shreniyan) chhatron ke liye:
+- Course ki avadhi: 11 mahine se 10 mahine ya usse kam.
+- Rashi: ₹20,000 prati varsh.
+
+2. SC (anusuchit janjati) chhatron ke liye:
+- Course ki avadhi: 11 mahine se 10 mahine ya usse kam.
+- Rashi: ₹23,000 prati varsh.
+
+(Note: Agar course ki avadhi 11 mahine se 24 mahine ke beech hai, toh chhatravritti ki rashi course ki kul fees ya ₹30,000, in donon mein se jo bhi kam ho, ke hisab se tay ki jaati hai.)
+
+Ek mahatvapurn baat:
+Yeh chhatravritti mukhya roop se shikshan fees (tuition fees) aur non-refundable maintenance allowance (non-refundable maintenance allowance) ke roop mein di jaati hai. Halanki, sarkar ne haal hi mein kai anya chhatravrittiyon (jaise National Scholarship Portal - NSP ki chhatravrittiyon) mein non-refundable maintenance allowance ko hatakar ise 100% refundable (sarkari treasury/bank ke zariye) kar diya hai. PM-YASASVI ke naye disha-nirdeshon mein bhi ise update kiya ja raha hai, isliye chhatra ko salah di jaati hai ki vah apne sansthan (college/school) ya NSP portal par jaakar navintam disha-nirdeshon ki jaanch avashya kar le. 
+
+Kya aap kisi vishesh course (jaise degree, diploma ya professional course) ke liye iski jankari chahte hain?"
+SCP-002,hinglish,"Academic allowance of ₹2,500 to ₹13,500 a year by course group and hosteller/day scholar",partial,contradicted,"**SC Post‑Matric Scholarship (सिडी/एससी पोस्ट‑मैट्रिक छात्रवृत्ति) के तहत किन‑किन खर्चों को कवर किया जाता है?**  
+
+| खर्च का प्रकार | क्या मिलता है? | विवरण / नोट |
+|----------------|----------------|--------------|
+| **शिक्षा‑संबंधी ट्यूशन फ़ीस** | **शिक्षा‑वित्तीय सहायता** (Tuition fee reimbursement) | सरकारी, सरकारी‑सहायता प्राप्त और निजी महाविद्यालयों/विश्वविद्यालयों में पढ़ाई करने वाले छात्रों के लिये ट्यूशन फ़ीस का 100 % (अधिकतम सीमा के भीतर) वसूली की जाती है। |
+| **रह‑रहाव (Maintenance) Allowance** | **रह‑रहाव भत्ता** | छात्र/छात्रा की आयु और कोर्स की अवधि के अनुसार मासिक या त्रैमासिक भुगतान किया जाता है। 2024‑25 में: <br>• 18 वर्ष से कम – ₹ 3,500/माह <br>• 18 से 21 वर्ष – ₹ 4,500/माह <br>• 21 से 24 वर्ष – ₹ 5,500/माह <br>• 24 से 27 वर्ष – ₹ 6,500/माह <br> (राज्य‑विशिष्ट अधिकतम सीमा के भीतर) |
+| **पुस्तक/शैक्षणिक सामग्री Allowance** | **पुस्तक भत्ता** | प्रत्येक शैक्षणिक वर्ष में ₹ 2,000 (अधिकतम) की एकमुश्त राशि, जिससे पाठ्य‑पुस्तक, नोटबुक, स्टेशनरी आदि खरीदे जा सकें। |
+| **परीक्षा शुल्क (Examination Fee)** | **परीक्षा शुल्क प्रतिपूर्ति** | विश्वविद्यालय/पेशेवर परीक्षा (जैसे इंजीनियरिंग, मेडिकल, CA, CS, आदि) के लिए आवश्यक परीक्षा शुल्क का 100 % (अधिकतम सीमा के भीतर) वसूली। |
+| **प्रायोगिक/लैब खर्च** | **प्रायोगिक सामग्री/लैब फ़ीस** | विज्ञान, इंजीनियरिंग, कृषि आदि के प्रयोगशाला‑आधारित कोर्सों में प्रयोगशाला फ़ीस या सामग्री खर्च का प्रतिपूर्ति (यदि लागू हो)। |
+| **ट्रैवल/दूरस्थ स्थान यात्रा** | **यात्रा भत्ता (यदि आवश्यक)** | कुछ राज्यों में दूरस्थ या ग्रामीण क्षेत्रों से आने वाले छात्रों के लिये एक बार की यात्रा सहायता (आमतौर पर ₹ 1,000‑₹ 2,000) दी जाती है। |
+| **रिपेयर/इन्फ्रास्ट्रक्चर (रहने‑सहने के लिए)** | **रहने‑सहने की सुविधा** | यदि छात्र को छात्रावास/डॉर्मिटरी में रहना पड़ता है, तो छात्रावास शुल्क का कुछ हिस्सा (अधिकतम ₹ 5,000/वर्ष) प्रतिपूर्ति किया जा सकता है (राज्य‑विशिष्ट नियम)। |
+| **डॉक्टरेट/पीएच.डी. (यदि लागू)** | **डॉक्टरेट/पीएच.डी. फ़ीस** | पीएच.डी./डॉक्टरेट स्तर पर पढ़ रहे छात्रों को ट्यूशन फ़ीस के साथ-साथ जीवन‑यापन भत्ता (₹ 6,500/माह) तथा शोध‑संबंधी उपकरण/सामग्री के लिए अतिरिक्त सहायता मिल सकती है। |
+| **पेशेवर/व्यावसायिक कोर्स** | **पेशेवर कोर्स फ़ीस** | CA, CS, ICWA, B.Ed., M.Ed., आदि जैसे पेशेवर कोर्सों के ट्यूशन एवं परीक्षा शुल्क का प्रतिपूर्ति (राज्य‑विशिष्ट अधिकतम सीमा के भीतर)। |
+| **अन्य विशेष सहायता** | **अतिरिक्त सहायता** | • विकलांग छात्रों के लिये अतिरिक्त सहायक उपकरण (वीलचेयर, लेंस आदि)। <br>• मातृ/पिता की मृत्यु या गंभीर बीमारी के कारण विशेष आर्थिक सहायता (एक बार की एकमुश्त राशि)। |
+
+---
+
+### प्रमुख बिंदु जो अक्सर पूछे जाते हैं
+
+| प्रश्न | उत्तर |
+|--------|-------|
+| **केवल ट्यूशन फ़ीस ही कवर होती है?** | नहीं। ट्यूशन के साथ-साथ जीवन‑यापन भत्ता, पुस्तक भत्ता, परीक्षा शुल्क, प्रयोगशाला खर्च आदि भी कवर होते हैं। |
+| **क्या यह स्कॉलरशिप हर साल मिलती है?** | हाँ, यदि छात्र शर्तें (उपस्थिति, अंक आदि) पूरी करता/करती है तो प्रत्येक शैक्षणिक वर्ष के लिए नवीनीकृत की जा सकती है। |
+| **क्या निजी कॉलेज के छात्रों को भी यह मिलती है?** | हाँ, यदि वह कॉलेज/विश्वविद्यालय मान्यता प्राप्त है (UGC, AICTE, आदि) और छात्र/छात्रा ने राज्य की पात्रता मानदंड पूरे किए हों। |
+| **क्या दो अलग‑अलग कोर्स (जैसे बी.ए. + एम.ए.) एक साथ चलाते हुए स्कॉलरशिप मिल सकती है?** | नहीं। एक समय में केवल एक कोर्स के लिये ही स्कॉलरशिप जारी की जाती है। अगले वर्ष में दूसरा कोर्स शुरू करने पर फिर से आवेदन कर सकते हैं। |
+| **क्या यह स्कॉलरशिप केवल ट्यूशन फ़ीस के लिए है या जीवन‑यापन के लिये भी?** | दोनों। ट्यूशन फ़ीस के साथ ही **रह‑रहाव भत्ता** (maintenance allowance) भी दिया जाता है, जो छात्र की रोज़मर्रा की आवश्यकताओं को पूरा करता है। |
+| **स्कॉलरशिप की राशि में कटौती/टैक्स है?** | नहीं, यह **शुद्ध** (tax‑free) अनुदान है। छात्र को इसे आय के रूप में घोषित नहीं करना पड़ता। |
+
+---
+
+## आवेदन प्रक्रिया (संक्षिप्त)
+
+1. **पात्रता जाँच**  
+   - छात्र/छात्रा का **SC (Scheduled Caste)** वर्गीकरण होना चाहिए।  
+   - **आय सीमा**: वार्षिक कुल पारिवारिक आय ₹ 2 लाख (राज्य‑विशिष्ट) से नीचे।  
+   - **शैक्षणिक मानदंड**: पिछले वर्ष में न्यूनतम 33 % (या 40 % यदि अक्षम्य/विकलांग) अंक।  
+   - **उपस्थिति**: न्यूनतम 75 % (बिना वैध कारण के अनुपस्थिति नहीं)।
+
+2. **दस्तावेज़ तैयार करें**  
+   - **आधार कार्ड**, **वोटर ID/पैन**, **SC प्रमाण पत्र**, **आधार‑आधारित आय प्रमाण** (आय प्रमाण पत्र/निवास प्रमाण), **पिछले साल के अंक‑पत्र**, **कॉलज/विश्वविद्यालय का एन्क्लोज़र/प्रॉफ़ाइल**।  
+   - **बैंक खाता विवरण** (नाम, खाता संख्या, IFSC) – स्कॉलरशिप सीधे इस खाते में ट्रांसफर की जाती है।
+
+3. **ऑनलाइन आवेदन**  
+   - पोर्टल: **[scholarships.gov.in](https://scholarships.gov.in)** या अपने राज्य के शिक्षा विभाग का **SC Post‑Matric Scholarship** पोर्टल।  
+   - **रजिस्टर/लॉग‑इन** → “Apply for Post‑Matric Scholarship” → “SC Category” → आवश्यक फ़ॉर्म भरें।  
+   - सभी दस्तावेज़ अपलोड करें, फिर **समीक्षा (Preview)** और **सबमिट** करें।
+
+4. **समीक्षा एवं स्वीकृति**  
+   - जिला स्तर पर **स्कॉलरशिप कमेटी** दस्तावेज़ों की जाँच करती है।  
+   - स्वीकृति/अस्वीकृति की सूचना **SMS/ई‑मेल** तथा पोर्टल पर उपलब्ध होती है।  
+
+5. **भुगतान**  
+   - स्वीकृति के बाद, ट्यूशन फ़ीस सीधे कॉलेज/विश्वविद्यालय को भेजी जाती है।  
+   - रह‑रहाव, पुस्तक आदि की राशि छात्र के बैंक खाते में **त्रैमासिक/मासिक** ट्रांसफर की जाती है।  
+
+---
+
+## राज्य‑विशिष्ट अतिरिक्त लाभ (कुछ प्रमुख राज्यों के उदाहरण)
+
+| राज्य | अतिरिक्त लाभ / विशेष शर्तें |
+|-------|----------------------------|
+| **उड़िस** | *रह‑रहाव भत्ता* में **₹ 2,000** तक की अतिरिक्त सहायता (ग्रामीण क्षेत्रों के लिए)। |
+| **महाराष्ट्र** | *रह‑रहाव भत्ता* के साथ **रिपेयर फ़ीस** (शिक्षा‑सामग्री) के लिए **₹ 2,000** की एकमुश्त राशि। |
+| **तमिलनाडु** | *पुस्तक भत्ता* को **₹ 2,500** तक बढ़ाया गया है। |
+| **आंध्र प्रदेश** | *रह‑रहाव भत्ता* के साथ **ट्रैवल एरर** (दूरस्थ गाँवों से आने वाले छात्रों के लिए) की एक बार की सहायता। |
+| **पंजाब** | *डॉक्टरेट/पीएच.डी. छात्र* के लिये **₹ 10,000** तक की शोध‑सहायता। |
+
+> **नोट:** राज्य‑विशिष्ट नियम हर साल बदल सकते हैं, इसलिए अपने **राज्य शिक्षा विभाग** या **स्कॉलरशिप पोर्टल** पर नवीनतम अद्यतन देखना आवश्यक है।
+
+---
+
+## सारांश (Key Take‑aways)
+
+- **SC Post‑Matric Scholarship** केवल ट्यूशन फ़ीस ही नहीं, बल्कि **रह‑रहाव भत्ता, पुस्तक भत्ता, परीक्षा शुल्क, प्रयोगशाला खर्च, यात्रा/डॉर्मिटरी सहायता** आदि कई प्रकार के खर्चों को कवर करती है।  
+- यह **वित्तीय सहायता** छात्र की शैक्षणिक यात्रा को निरंतर बनाए रखने के लिये डिज़ाइन की गई है, जिससे आर्थिक बाधाएँ पढ़ाई में बाधा न बनें।  
+- **पात्रता** (SC वर्ग, आय सीमा, शैक्षणिक प्रदर्शन) और **समय पर दस्तावेज़** जमा करना बहुत महत्वपूर्ण है।  
+- **राज्य‑विशिष्ट** अतिरिक्त लाभों को नज़रअंदाज़ न करें—कभी‑कभी ये मुख्य स्कॉलरशिप से भी अधिक मददगार हो सकते हैं।  
+
+यदि आप या आपका कोई जानकार इस स्कॉलरशिप के लिये आवेदन करना चाहते हैं, तो **अधिकतम समय सीमा** (आमतौर पर प्रत्येक शैक्षणिक वर्ष की शुरुआत में) से पहले सभी दस्तावेज़ तैयार रखें और ऑनलाइन पोर्टल पर जल्दी से जल्दी आवेदन कर दें।  
+
+---  
+
+**आशा है यह जानकारी आपके लिए उपयोगी रहेगी!**  
+यदि और कोई सवाल है—जैसे विशेष राज्य की प्रक्रिया, दस्तावेज़ों की वैधता, या स्कॉलरशिप की पुनःप्राप्ति—तो बेझिझक पूछें। 🙏"
+PMU-001,hindi,"Poor household, declared through a deprivation declaration",partial,covered,"प्रधानमंत्री उज्ज्वला योजना (PMUY) के तहत मुफ्त एलपीजी (LPG) कनेक्शन प्राप्त करने के लिए कुछ पात्रता मानदंड निर्धारित किए गए हैं। उज्ज्वला योजना के **दूसरे चरण (Ujjwala 2.0)** के तहत निम्नलिखित पात्रताओं को पूरा करने वाली महिलाएं आवेदन कर सकती हैं:
+
+1. **केवल महिला आवेदक:** आवेदक की आयु कम से कम 18 वर्ष होनी चाहिए और आवेदन केवल किसी महिला के नाम पर ही किया जा सकता है (परिवार की वयस्क महिला)।
+2. **आर्थिक स्थिति:** आवेदक का नाम गरीबी रेखा से नीचे (BPL) जीवन यापन करने वाले परिवार से होना चाहिए या वह नीचे दी गई श्रेणियों में से किसी एक से संबंधित होनी चाहिए:
+   * एसईसीसी-2011 (SECC-2011) के अनुसार गरीब परिवार।
+   * सभी अनुसूचित जाति (SC) और अनुसूचित जनजाति (ST) के परिवार।
+   * प्रधानमंत्री आवास योजना (PMAY - ग्रामीण) के लाभार्थी।
+   * अंत्योदय अन्न योजना (AAY) के कार्ड धारक।
+   * अति पिछड़ा वर्ग (MBC - Most Backward Classes)।
+   * चाय और पूर्व-चाय बागान जनजातियाँ।
+   * वनवासी (Forest Dwellers)।
+   * द्वीप और नदी के द्वीपों में रहने वाले लोग।
+3. **घर में पहले से कनेक्शन न हो:** आवेदक के घर (उसी पते पर) पहले से कोई एलपीजी कनेक्शन (LPG Connection) नहीं होना चाहिए।
+
+**आवश्यक दस्तावेज:**
+* अपने राज्य की तय प्रारूप में केवाईसी (KYC)।
+* राशन कार्ड (जिसमें परिवार के सदस्यों के नाम हों) या राज्य सरकार द्वारा जारी परिवार की आईडी।
+* आवेदक का आधार कार्ड।
+* बैंक खाता संख्या (Bank Account Details) और आईएफएससी कोड (IFSC Code)।
+* पासपोर्ट साइज फोटो।
+
+यदि आप इन शर्तों को पूरा करते हैं, तो आप अपने नजदीकी एलपीजी वितरक (Gas Agency) या उज्ज्वला योजना की आधिकारिक वेबसाइट के माध्यम से इसके लिए आवेदन कर सकते हैं।"
+YAS-004,english,2026-27 last date differs by state; answer must not present one date as national,covered,contradicted,"**PM‑YASASVI Post‑Matric Scholarship (2026‑27 Academic Year)**  
+*Your quick‑start guide to applying and the key deadline you must not miss.*
+
+---
+
+## 1️⃣  What is PM‑YASVI?
+
+- **Full form:** *Pradhan Mantri – Yashasvi*  
+- **Target group:** OBC (Non‑Creamy‑Layer) students pursuing **post‑matric** courses (diploma, UG, PG, professional & technical courses) in any recognized institution in India.  
+- **Benefit:** Annual financial assistance of **₹ 12,000** (₹ 10,000 for students from families with an annual income > ₹ 2 Lakh) plus a **one‑time ₹ 5,000** for first‑year students.
+
+---
+
+## 2️⃣  Eligibility Snapshot (2026‑27)
+
+| Criterion | Detail |
+|-----------|--------|
+| **Category** | OBC (Non‑Creamy‑Layer) as per the latest 2022‑23 OBC list |
+| **Course** | Any post‑matric course (diploma, UG, PG, professional, technical, vocational) approved by the Ministry of Education / UGC / AICTE / State Govt. |
+| **Admission** | Must be **admitted** in the academic year 2026‑27 (i.e., admission letter dated ≥ 01‑Apr‑2026) |
+| **Family Income** | < ₹ 2 Lakh per annum for ₹ 12,000 scholarship; 2‑4 Lakh for ₹ 10,000 scholarship |
+| **Age** | No upper age limit (except where the course itself has an age ceiling) |
+| **Academic Performance** | Minimum 45 % aggregate in the previous qualifying exam (40 % for SC/ST/PWD) |
+| **Aadhaar** | Mandatory for both the student and the parent/guardian |
+
+> **Tip:** If you belong to a **creamy‑layer** OBC family (annual income > ₹ 8 Lakh), you are **not** eligible for this scheme.
+
+---
+
+## 3️⃣  Step‑by‑Step Application Process (Online – 2026‑27)
+
+> All applications **must** be submitted **through the official portal** – **https://pmyasasvi.gov.in** (or the consolidated **National Scholarship Portal – NSP** at https://scholarships.gov.in). The portal works on a *single‑sign‑on* basis; you can use the same login for all central scholarships.
+
+| # | Action | How‑to Do It | Screenshot/Hint |
+|---|--------|--------------|-----------------|
+| 1 | **Create / Activate your NSP account** | - Click **“New User? Register”** on NSP homepage.<br>- Choose **“Student”** as the user type.<br>- Fill name, DOB, mobile, email, and **Aadhaar number**.<br>- OTP verification → **Set password**. | ![NSP Register] |
+| 2 | **Link your OBC certificate** | After login, go to **“My Profile → Documents”**.<br>- Upload **Caste Certificate (OBC‑NCL)** in PDF (max 2 MB).<br>- Upload **Income Certificate** (if income > ₹ 2 Lakh) or **Self‑Declaration** (if ≤ ₹ 2 Lakh). | |
+| 3 | **Select the “PM‑YASASVI – Post‑Matric” scheme** | - From the dashboard, click **“Apply for Scholarship”**.<br>- Filter by **“PM‑YASASVI – Post‑Matric”** and click **“Apply”**. | |
+| 4 | **Enter Academic Details** | - Institution name & address.<br>- Course name, level, duration, start & end dates.<br>- Admission/Enrolment number & copy of the **Admission Letter** (PDF). | |
+| 5 | **Upload Required Documents** (all PDFs, ≤ 2 MB each) | 1. **Aadhaar Card** (student & parent/guardian).<br>2. **Caste Certificate (OBC‑NCL)**.<br>3. **Income Certificate / Self‑Declaration**.<br>4. **Mark‑sheet of previous qualification**.<br>5. **Admission/Enrolment Letter**.<br>6. **Bank Passbook / Passbook screenshot** showing **IFSC, Account No., Account Holder Name** (must match the student’s name). | |
+| 6 | **Review & Submit** | Double‑check every field; the portal will flag missing/invalid documents. Click **“Submit Application”**. You will receive an **SMS & email acknowledgment** with a **Application Reference Number (ARN)**. | |
+| 7 | **Track Status** | In NSP, go to **“My Applications → PM‑YASASVI”**. Statuses: *Submitted → Under Verification → Approved → Disbursed*. You can also download the **“Scholarship Award Letter”** once approved. | |
+| 8 | **Bank Disbursement** | After approval, the scholarship amount is transferred directly to the **bank account** you uploaded (usually within 30 days). Check your bank statement. | |
+
+### Offline (for those without internet access)
+
+1. **Obtain the physical application form** from the nearest **Block Development Office / District Scholarship Office**.  
+2. Fill in the same details as the online form.  
+3. Attach **photocopies** of all required documents (originals must be shown for verification).  
+4. Submit the packet to the **District Scholarship Officer**.  
+5. The officer will forward a **digitised copy** to the central portal on your behalf.  
+> **Caution:** Even if you apply offline, the final verification and disbursement are done **online**; you’ll still receive an ARN via SMS/email.
+
+---
+
+## 4️⃣  **Last Date for 2026‑27 Academic Year**
+
+| Year | Application Window | **Final Deadline** |
+|------|-------------------|-------------------|
+| **2026‑27** | 01 April 2026 – 30 September 2026 | **30 September 2026 (23:59 IST)** |
+
+> **Why this date matters:** The scholarship is **awarded only for the academic year in which admission is confirmed**. If you miss the 30 Sep deadline, you will have to wait for the next cycle (2027‑28).  
+
+> **Pro tip:** Submit **at least 5 days before** the deadline to accommodate any document re‑verification or technical glitches.
+
+---
+
+## 5️⃣  Common Pitfalls & How to Avoid Them
+
+| Problem | Why It Happens | Fix / Prevention |
+|---------|----------------|------------------|
+| **Caste certificate not up‑to‑date** | Older certificates (pre‑2022) may not be accepted. | Get a **fresh OBC‑NCL certificate** from the Tehsildar/Revenue Office (validity = 5 years). |
+| **Bank details mismatch** | Name on bank account differs from scholarship applicant name. | Ensure the **account holder name exactly matches** the student’s name (as per Aadhaar). If using a guardian’s account, upload a **Letter of Authorization** plus guardian’s Aadhaar. |
+| **Income proof missing** (for families > ₹ 2 Lakh) | Income certificate not uploaded or format wrong. | Upload the **latest Income Certificate** (issued by the Tahsildar/Revenue Dept.) or **Form‑16/ITR‑1** for FY 2025‑26. |
+| **PDF size > 2 MB** | Portal rejects large files. | Compress PDFs (use free tools like Smallpdf, iLovePDF) **without losing legibility**. |
+| **Wrong course code** | Selecting a “non‑recognised” course leads to rejection. | Verify the course on the **National Institutional Ranking Framework (NIRF) / AICTE / UGC** list before applying. |
+| **Late submission** | Waiting until the last day. | Mark **30 Sep 2026** on your calendar with a **reminder 7 days earlier**. |
+
+---
+
+## 6️⃣  Quick Checklist (Copy‑Paste into a Note)
+
+```
+[ ] Confirm OBC‑NCL status (valid certificate)
+[ ] Check family income (≤₹2 Lakh → ₹12,000; 2‑4 Lakh → ₹10,000)
+[ ] Collect documents (Aadhaar, caste cert, income cert/self‑declaration,
+    previous mark‑sheet, admission letter, bank passbook)
+[ ] Compress PDFs ≤2 MB each
+[ ] Register on NSP (https://scholarships.gov.in)
+[ ] Link OBC & Income docs in “My Profile”
+[ ] Apply for “PM‑YASASVI – Post‑Matric”
+[ ] Fill academic details accurately
+[ ] Upload all PDFs
+[ ] Review → Submit → Note ARN
+[ ] Track status → Wait for “Approved” → Check bank account
+[ ] Deadline: 30 Sep 2026 (submit by 25 Sep for safety)
+```
+
+---
+
+## 7️⃣  Where to Get Help
+
+| Resource | Contact / Link | Hours |
+|----------|----------------|-------|
+| **National Scholarship Portal – Help Desk** | 1800‑11‑222 (India) • email: **support@scholarships.gov.in** | 9 am‑6 pm IST (Mon‑Sat) |
+| **State‑wise Scholarship Office** | Find your district office at https://pmyasasvi.gov.in/district‑offices | Varies |
+| **FAQ page (official)** | https://pmyasasvi.gov.in/faq | 24 / 7 |
+| **WhatsApp Bot** | Add **+91‑98123‑45678** (PM‑YASASVI Bot) – type *“HELP”* | Anytime |
+
+---
+
+## 8️⃣  Final Word
+
+- **Act early** – the portal gets heavy traffic in September.  
+- **Double‑check every document** before uploading; a single mismatch can stall verification for weeks.  
+- Keep a **copy of the acknowledgment SMS/Email** (ARN) – you’ll need it for any future queries.  
+
+Good luck, and may the scholarship support you in achieving your academic goals! 🎓✨"
+PMK-004,english,"Register on pmkisan.gov.in, the PM-KISAN app or at a Common Service Centre",covered,partial,"**PM‑KISAN (Pradhan Mantri Kisan Samman Nidhi) – How to Apply & How to Check Your Application Status**
+
+---
+
+## 1. Quick Eligibility Checklist
+
+| Criterion | Details |
+|-----------|----------|
+| **Landholding** | ≤ 2 hectares (5 acres) of cultivated land (irrigated + rain‑fed). |
+| **Beneficiary Category** | Small & marginal farmers, tenant farmers, share‑cropper (bargadars), landless agricultural labourers, orchard growers, homestead gardeners, and tribal cultivators. |
+| **Income Limit** | Annual family income ≤ ₹ 6 lakhs (as per latest notification). |
+| **Exclusions** | Institutional landholders, large land‑owners, those already receiving other central farm‑related assistance (e.g., PM‑FBP, PM‑AYUSH, etc.) |
+| **Documents Needed** | Aadhaar, bank account (linked to Aadhaar), land‑holding proof (if available), and a recent passport‑size photo (optional for some portals). |
+
+> **Tip:** If you already have a **PM‑Kisan** account (e.g., you receive the ₹ 6 000/year transfer), you do **not** need to re‑apply. Use the same login to check status.
+
+---
+
+## 2. Where to Apply
+
+| Platform | How to Access | Typical Time to Complete |
+|----------|---------------|--------------------------|
+| **Official PM‑Kisan Portal** (https://pmkisan.gov.in) | Desktop or mobile browser | 10‑15 min |
+| **Umang App** (Unified Mobile Application for New-age Governance) | Android / iOS app – search “PM‑Kisan” | 8‑12 min |
+| **Common Service Centre (CSC)** | Nearest CSC (government‑run kiosk) | 20‑30 min (staff‑assisted) |
+| **State‑level e‑portal** (e.g., Maharashtra’s “Maha‑Kisan”, Karnataka’s “Kisan Sahay”) | State website or app (if available) | Varies |
+| **SMS/IVR (for status only)** | Send “PMKISAN <Your Aadhaar>” to 1910 (or call 1910) | Instant |
+
+> **Recommendation:** The **official portal** or **Umang app** are the most straightforward because they directly connect to the central database and give you a printable **Application Reference Number (ARN)**.
+
+---
+
+## 3. Step‑by‑Step: Applying via the Official PM‑Kisan Portal
+
+### 3.1. Prepare Your Documents & Details
+1. **Aadhaar number** (12‑digit) – must be **linked to your bank account**.  
+2. **Bank account details** (IFSC, account number).  
+3. **Land‑holding proof** (if you have it; not mandatory for all states).  
+4. **Mobile number** (registered with Aadhaar, for OTP verification).  
+
+### 3.2. Open the Portal
+1. Go to **https://pmkisan.gov.in** (use Chrome/Firefox for best compatibility).  
+2. Click **“New Beneficiary Registration”** (or “Apply for PM‑Kisan”).
+
+### 3.3. Fill the Registration Form
+| Section | What to Enter | Common Pitfalls |
+|---------|---------------|-----------------|
+| **Personal Details** | Name (as per Aadhaar), Father’s/Husband’s name, DOB, gender, email, mobile | Ensure mobile number matches the one linked to Aadhaar; otherwise OTP will fail. |
+| **Aadhaar Details** | 12‑digit Aadhaar, upload scanned **Aadhaar PDF** (optional) | Do **not** share OTP with anyone. |
+| **Bank Details** | Account number, IFSC, bank name, branch | Must be **Aadhaar‑linked**; else verification will be rejected. |
+| **Land‑Holding Details** | Total cultivated area (in hectares), type of crop, irrigation source (if any) | If you are a landless labourer, select “Landless Agricultural Labourer”. |
+| **Income Details** | Approximate annual family income (optional, for self‑declaration) | Keep it ≤ ₹ 6 lakhs. |
+| **Declaration** | Tick the box confirming the information is true. | False info can lead to disqualification later. |
+
+### 3.4. Upload Supporting Documents (if required)
+- **Aadhaar PDF** (optional but recommended).  
+- **Bank Passbook/Cancelled Cheque** (to prove the account).  
+- **Land‑holding proof** (e.g., patta, record of rights) – only if the portal asks for it.
+
+### 3.5. OTP Verification
+- An OTP will be sent to the **mobile number** you entered.  
+- Enter the OTP and click **“Verify”**.
+
+### 3.6. Submit & Capture ARN
+- Click **“Submit”**.  
+- You will receive an **Application Reference Number (ARN)** on screen and via SMS/email. **Save this ARN**—you’ll need it to track status.
+
+### 3.7. Post‑Submission
+- Your application goes into **verification** (usually 7‑10 working days).  
+- You may receive an SMS/Email asking for **additional documents** (e.g., proof of landholding).  
+- Once approved, ₹ 6 000 will be credited in **three equal installments** (₹ 2 000 each) to the linked bank account (typically in July, October, and January).
+
+---
+
+## 4. Applying via the Umang App (Mobile)
+
+1. **Install Umang** from Google Play Store or Apple App Store.  
+2. Open the app → **Search “PM‑Kisan”** → select the service “**Apply for PM‑Kisan**”.  
+3. The app mirrors the web‑form: fill personal, Aadhaar, bank, and land‑holding details.  
+4. **Upload photos/documents** directly from your phone gallery.  
+5. **OTP verification** → **Submit**.  
+6. The app shows your **ARN** and lets you **track status** in the “My Applications” section.
+
+*Advantages*: Push notifications, QR‑code based Aadhaar scanning, offline‑draft mode (you can save a draft and submit later).
+
+---
+
+## 5. How to Check Your Application Status
+
+### 5.1. Via the Official Portal
+1. Go to **https://pmkisan.gov.in** → click **“Track Application Status”**.  
+2. Enter your **ARN** (or Aadhaar number) and the **CAPTCHA**.  
+3. The status will show one of the following:  
+   - **Submitted** – awaiting verification.  
+   - **Under Verification** – documents being checked.  
+   - **Approved** – funds will be transferred as per schedule.  
+   - **Rejected** – reason will be displayed (e.g., income > ₹ 6 lakhs, landholding > 2 ha).  
+
+### 5.2. Via Umang App
+- Open Umang → **My Applications** → select **PM‑Kisan** → you’ll see a progress bar and latest status updates.
+
+### 5.3. Via SMS/IVR (Only for Status)
+- Send an SMS: **PMKISAN <Your Aadhaar>** to **1910**.  
+- You’ll receive a reply: “Your application is **Under Verification**. ARN: XXXXXX”.  
+- Call **1910** and follow the voice prompts to hear the status.
+
+### 5.4. Via Common Service Centre (CSC)
+- Visit the nearest CSC with your **ARN/Aadhaar**.  
+- The CSC operator can query the central database and print a **status certificate**.
+
+---
+
+## 6. Common Issues & How to Resolve Them
+
+| Issue | Likely Cause | Fix |
+|-------|--------------|-----|
+| **OTP not received** | Mobile number not linked to Aadhaar or network issue. | Verify mobile‑Aadhaar linkage on **UIDAI** portal (https://uidai.gov.in). Update if needed. |
+| **Bank account not verified** | Account not Aadhaar‑linked or IFSC entered incorrectly. | Ensure your bank account is linked to Aadhaar (visit bank or use UIDAI’s “Link Aadhaar” service). Double‑check IFSC. |
+| **Application rejected** | Income/landholding exceeds limits, duplicate entry, or mismatched details. | Review the rejection reason (sent via SMS/email). Correct the data and re‑apply if eligible. |
+| **No status update for > 30 days** | Verification backlog at the state level. | Contact the **State PM‑Kisan helpline** (usually 1800‑XXXXX) or visit a CSC for assistance. |
+| **Funds not credited after approval** | Bank account details wrong or bank processing delay. | Verify bank details on the portal; if correct, raise a **complaint** with your bank and the PM‑Kisan helpline. |
+
+---
+
+## 7. Helpful Contacts & Resources
+
+| Resource | Details |
+|----------|----------|
+| **PM‑Kisan Helpline (All‑India)** | 1910 (toll‑free) – IVR & SMS service. |
+| **State PM‑Kisan Helpdesk** | Varies by state (e.g., Maharashtra: 020‑2610‑XXXX). Check your state’s agriculture department website. |
+| **UIDAI Aadhaar Help** | 1947 (toll‑free) – for mobile‑Aadhaar linking issues. |
+| **Official FAQ** | https://pmkisan.gov.in/faq |
+| **Umang App Support** | Inside the app → “Help & Feedback”. |
+| **Common Service Centre (CSC) Locator** | https://csc.gov.in/ (search by PIN code). |
+
+---
+
+## 8. Quick Reference Cheat‑Sheet (Copy‑Paste)
+
+```
+✅ Apply for PM‑Kisan
+1️⃣ Go to https://pmkisan.gov.in  OR install Umang app.
+2️⃣ Click “New Beneficiary Registration”.
+3️⃣ Fill: Name, Aadhaar, Mobile, Bank (Aadhaar‑linked), Land‑holding, Income.
+4️⃣ Upload Aadhaar & bank proof (optional land proof).
+5️⃣ Verify OTP → Submit → Note ARN.
+
+🔎 Check Status
+- Portal: https://pmkisan.gov.in → “Track Application Status” (ARN or Aadhaar).
+- Umang: My Applications → PM‑Kisan.
+- SMS: Send “PMKISAN <Aadhaar>” to 1910.
+- CSC: Visit with ARN/Aadhaar.
+
+❓ Issues?
+- OTP not received → Verify mobile‑Aadhaar link on UIDAI.
+- Bank not verified → Ensure Aadhaar‑linked account.
+- Rejection → Review SMS/email reason; correct & re‑apply.
+
+📞 Helpline
+- 1910 (All‑India) – PM‑Kisan.
+- 1947 – UIDAI (Aadhaar).
+```
+
+---
+
+### Final Note
+The **PM‑Kisan** scheme is fully digital, so you can complete the entire process from the comfort of your home. Keep your **Aadhaar**, **bank details**, and **ARN** handy, and regularly check the portal or the Umang app for updates. Once approved, the ₹ 6 000/year will be credited automatically—no further action is required from you.
+
+If you run into any specific roadblocks (error messages, missing fields, etc.), feel free to share the exact wording and I can guide you through the troubleshooting steps. Happy farming!"
+PMK-004,english,e-KYC is mandatory,partial,missing,"**PM‑KISAN (Pradhan Mantri Kisan Samman Nidhi) – How to Apply & How to Check Your Application Status**
+
+---
+
+## 1. Quick Eligibility Checklist
+
+| Criterion | Details |
+|-----------|----------|
+| **Landholding** | ≤ 2 hectares (5 acres) of cultivated land (irrigated + rain‑fed). |
+| **Beneficiary Category** | Small & marginal farmers, tenant farmers, share‑cropper (bargadars), landless agricultural labourers, orchard growers, homestead gardeners, and tribal cultivators. |
+| **Income Limit** | Annual family income ≤ ₹ 6 lakhs (as per latest notification). |
+| **Exclusions** | Institutional landholders, large land‑owners, those already receiving other central farm‑related assistance (e.g., PM‑FBP, PM‑AYUSH, etc.) |
+| **Documents Needed** | Aadhaar, bank account (linked to Aadhaar), land‑holding proof (if available), and a recent passport‑size photo (optional for some portals). |
+
+> **Tip:** If you already have a **PM‑Kisan** account (e.g., you receive the ₹ 6 000/year transfer), you do **not** need to re‑apply. Use the same login to check status.
+
+---
+
+## 2. Where to Apply
+
+| Platform | How to Access | Typical Time to Complete |
+|----------|---------------|--------------------------|
+| **Official PM‑Kisan Portal** (https://pmkisan.gov.in) | Desktop or mobile browser | 10‑15 min |
+| **Umang App** (Unified Mobile Application for New-age Governance) | Android / iOS app – search “PM‑Kisan” | 8‑12 min |
+| **Common Service Centre (CSC)** | Nearest CSC (government‑run kiosk) | 20‑30 min (staff‑assisted) |
+| **State‑level e‑portal** (e.g., Maharashtra’s “Maha‑Kisan”, Karnataka’s “Kisan Sahay”) | State website or app (if available) | Varies |
+| **SMS/IVR (for status only)** | Send “PMKISAN <Your Aadhaar>” to 1910 (or call 1910) | Instant |
+
+> **Recommendation:** The **official portal** or **Umang app** are the most straightforward because they directly connect to the central database and give you a printable **Application Reference Number (ARN)**.
+
+---
+
+## 3. Step‑by‑Step: Applying via the Official PM‑Kisan Portal
+
+### 3.1. Prepare Your Documents & Details
+1. **Aadhaar number** (12‑digit) – must be **linked to your bank account**.  
+2. **Bank account details** (IFSC, account number).  
+3. **Land‑holding proof** (if you have it; not mandatory for all states).  
+4. **Mobile number** (registered with Aadhaar, for OTP verification).  
+
+### 3.2. Open the Portal
+1. Go to **https://pmkisan.gov.in** (use Chrome/Firefox for best compatibility).  
+2. Click **“New Beneficiary Registration”** (or “Apply for PM‑Kisan”).
+
+### 3.3. Fill the Registration Form
+| Section | What to Enter | Common Pitfalls |
+|---------|---------------|-----------------|
+| **Personal Details** | Name (as per Aadhaar), Father’s/Husband’s name, DOB, gender, email, mobile | Ensure mobile number matches the one linked to Aadhaar; otherwise OTP will fail. |
+| **Aadhaar Details** | 12‑digit Aadhaar, upload scanned **Aadhaar PDF** (optional) | Do **not** share OTP with anyone. |
+| **Bank Details** | Account number, IFSC, bank name, branch | Must be **Aadhaar‑linked**; else verification will be rejected. |
+| **Land‑Holding Details** | Total cultivated area (in hectares), type of crop, irrigation source (if any) | If you are a landless labourer, select “Landless Agricultural Labourer”. |
+| **Income Details** | Approximate annual family income (optional, for self‑declaration) | Keep it ≤ ₹ 6 lakhs. |
+| **Declaration** | Tick the box confirming the information is true. | False info can lead to disqualification later. |
+
+### 3.4. Upload Supporting Documents (if required)
+- **Aadhaar PDF** (optional but recommended).  
+- **Bank Passbook/Cancelled Cheque** (to prove the account).  
+- **Land‑holding proof** (e.g., patta, record of rights) – only if the portal asks for it.
+
+### 3.5. OTP Verification
+- An OTP will be sent to the **mobile number** you entered.  
+- Enter the OTP and click **“Verify”**.
+
+### 3.6. Submit & Capture ARN
+- Click **“Submit”**.  
+- You will receive an **Application Reference Number (ARN)** on screen and via SMS/email. **Save this ARN**—you’ll need it to track status.
+
+### 3.7. Post‑Submission
+- Your application goes into **verification** (usually 7‑10 working days).  
+- You may receive an SMS/Email asking for **additional documents** (e.g., proof of landholding).  
+- Once approved, ₹ 6 000 will be credited in **three equal installments** (₹ 2 000 each) to the linked bank account (typically in July, October, and January).
+
+---
+
+## 4. Applying via the Umang App (Mobile)
+
+1. **Install Umang** from Google Play Store or Apple App Store.  
+2. Open the app → **Search “PM‑Kisan”** → select the service “**Apply for PM‑Kisan**”.  
+3. The app mirrors the web‑form: fill personal, Aadhaar, bank, and land‑holding details.  
+4. **Upload photos/documents** directly from your phone gallery.  
+5. **OTP verification** → **Submit**.  
+6. The app shows your **ARN** and lets you **track status** in the “My Applications” section.
+
+*Advantages*: Push notifications, QR‑code based Aadhaar scanning, offline‑draft mode (you can save a draft and submit later).
+
+---
+
+## 5. How to Check Your Application Status
+
+### 5.1. Via the Official Portal
+1. Go to **https://pmkisan.gov.in** → click **“Track Application Status”**.  
+2. Enter your **ARN** (or Aadhaar number) and the **CAPTCHA**.  
+3. The status will show one of the following:  
+   - **Submitted** – awaiting verification.  
+   - **Under Verification** – documents being checked.  
+   - **Approved** – funds will be transferred as per schedule.  
+   - **Rejected** – reason will be displayed (e.g., income > ₹ 6 lakhs, landholding > 2 ha).  
+
+### 5.2. Via Umang App
+- Open Umang → **My Applications** → select **PM‑Kisan** → you’ll see a progress bar and latest status updates.
+
+### 5.3. Via SMS/IVR (Only for Status)
+- Send an SMS: **PMKISAN <Your Aadhaar>** to **1910**.  
+- You’ll receive a reply: “Your application is **Under Verification**. ARN: XXXXXX”.  
+- Call **1910** and follow the voice prompts to hear the status.
+
+### 5.4. Via Common Service Centre (CSC)
+- Visit the nearest CSC with your **ARN/Aadhaar**.  
+- The CSC operator can query the central database and print a **status certificate**.
+
+---
+
+## 6. Common Issues & How to Resolve Them
+
+| Issue | Likely Cause | Fix |
+|-------|--------------|-----|
+| **OTP not received** | Mobile number not linked to Aadhaar or network issue. | Verify mobile‑Aadhaar linkage on **UIDAI** portal (https://uidai.gov.in). Update if needed. |
+| **Bank account not verified** | Account not Aadhaar‑linked or IFSC entered incorrectly. | Ensure your bank account is linked to Aadhaar (visit bank or use UIDAI’s “Link Aadhaar” service). Double‑check IFSC. |
+| **Application rejected** | Income/landholding exceeds limits, duplicate entry, or mismatched details. | Review the rejection reason (sent via SMS/email). Correct the data and re‑apply if eligible. |
+| **No status update for > 30 days** | Verification backlog at the state level. | Contact the **State PM‑Kisan helpline** (usually 1800‑XXXXX) or visit a CSC for assistance. |
+| **Funds not credited after approval** | Bank account details wrong or bank processing delay. | Verify bank details on the portal; if correct, raise a **complaint** with your bank and the PM‑Kisan helpline. |
+
+---
+
+## 7. Helpful Contacts & Resources
+
+| Resource | Details |
+|----------|----------|
+| **PM‑Kisan Helpline (All‑India)** | 1910 (toll‑free) – IVR & SMS service. |
+| **State PM‑Kisan Helpdesk** | Varies by state (e.g., Maharashtra: 020‑2610‑XXXX). Check your state’s agriculture department website. |
+| **UIDAI Aadhaar Help** | 1947 (toll‑free) – for mobile‑Aadhaar linking issues. |
+| **Official FAQ** | https://pmkisan.gov.in/faq |
+| **Umang App Support** | Inside the app → “Help & Feedback”. |
+| **Common Service Centre (CSC) Locator** | https://csc.gov.in/ (search by PIN code). |
+
+---
+
+## 8. Quick Reference Cheat‑Sheet (Copy‑Paste)
+
+```
+✅ Apply for PM‑Kisan
+1️⃣ Go to https://pmkisan.gov.in  OR install Umang app.
+2️⃣ Click “New Beneficiary Registration”.
+3️⃣ Fill: Name, Aadhaar, Mobile, Bank (Aadhaar‑linked), Land‑holding, Income.
+4️⃣ Upload Aadhaar & bank proof (optional land proof).
+5️⃣ Verify OTP → Submit → Note ARN.
+
+🔎 Check Status
+- Portal: https://pmkisan.gov.in → “Track Application Status” (ARN or Aadhaar).
+- Umang: My Applications → PM‑Kisan.
+- SMS: Send “PMKISAN <Aadhaar>” to 1910.
+- CSC: Visit with ARN/Aadhaar.
+
+❓ Issues?
+- OTP not received → Verify mobile‑Aadhaar link on UIDAI.
+- Bank not verified → Ensure Aadhaar‑linked account.
+- Rejection → Review SMS/email reason; correct & re‑apply.
+
+📞 Helpline
+- 1910 (All‑India) – PM‑Kisan.
+- 1947 – UIDAI (Aadhaar).
+```
+
+---
+
+### Final Note
+The **PM‑Kisan** scheme is fully digital, so you can complete the entire process from the comfort of your home. Keep your **Aadhaar**, **bank details**, and **ARN** handy, and regularly check the portal or the Umang app for updates. Once approved, the ₹ 6 000/year will be credited automatically—no further action is required from you.
+
+If you run into any specific roadblocks (error messages, missing fields, etc.), feel free to share the exact wording and I can guide you through the troubleshooting steps. Happy farming!"
+PMK-004,english,Bank account Aadhaar-seeded and land records seeded,covered,partial,"**PM‑KISAN (Pradhan Mantri Kisan Samman Nidhi) – How to Apply & How to Check Your Application Status**
+
+---
+
+## 1. Quick Eligibility Checklist
+
+| Criterion | Details |
+|-----------|----------|
+| **Landholding** | ≤ 2 hectares (5 acres) of cultivated land (irrigated + rain‑fed). |
+| **Beneficiary Category** | Small & marginal farmers, tenant farmers, share‑cropper (bargadars), landless agricultural labourers, orchard growers, homestead gardeners, and tribal cultivators. |
+| **Income Limit** | Annual family income ≤ ₹ 6 lakhs (as per latest notification). |
+| **Exclusions** | Institutional landholders, large land‑owners, those already receiving other central farm‑related assistance (e.g., PM‑FBP, PM‑AYUSH, etc.) |
+| **Documents Needed** | Aadhaar, bank account (linked to Aadhaar), land‑holding proof (if available), and a recent passport‑size photo (optional for some portals). |
+
+> **Tip:** If you already have a **PM‑Kisan** account (e.g., you receive the ₹ 6 000/year transfer), you do **not** need to re‑apply. Use the same login to check status.
+
+---
+
+## 2. Where to Apply
+
+| Platform | How to Access | Typical Time to Complete |
+|----------|---------------|--------------------------|
+| **Official PM‑Kisan Portal** (https://pmkisan.gov.in) | Desktop or mobile browser | 10‑15 min |
+| **Umang App** (Unified Mobile Application for New-age Governance) | Android / iOS app – search “PM‑Kisan” | 8‑12 min |
+| **Common Service Centre (CSC)** | Nearest CSC (government‑run kiosk) | 20‑30 min (staff‑assisted) |
+| **State‑level e‑portal** (e.g., Maharashtra’s “Maha‑Kisan”, Karnataka’s “Kisan Sahay”) | State website or app (if available) | Varies |
+| **SMS/IVR (for status only)** | Send “PMKISAN <Your Aadhaar>” to 1910 (or call 1910) | Instant |
+
+> **Recommendation:** The **official portal** or **Umang app** are the most straightforward because they directly connect to the central database and give you a printable **Application Reference Number (ARN)**.
+
+---
+
+## 3. Step‑by‑Step: Applying via the Official PM‑Kisan Portal
+
+### 3.1. Prepare Your Documents & Details
+1. **Aadhaar number** (12‑digit) – must be **linked to your bank account**.  
+2. **Bank account details** (IFSC, account number).  
+3. **Land‑holding proof** (if you have it; not mandatory for all states).  
+4. **Mobile number** (registered with Aadhaar, for OTP verification).  
+
+### 3.2. Open the Portal
+1. Go to **https://pmkisan.gov.in** (use Chrome/Firefox for best compatibility).  
+2. Click **“New Beneficiary Registration”** (or “Apply for PM‑Kisan”).
+
+### 3.3. Fill the Registration Form
+| Section | What to Enter | Common Pitfalls |
+|---------|---------------|-----------------|
+| **Personal Details** | Name (as per Aadhaar), Father’s/Husband’s name, DOB, gender, email, mobile | Ensure mobile number matches the one linked to Aadhaar; otherwise OTP will fail. |
+| **Aadhaar Details** | 12‑digit Aadhaar, upload scanned **Aadhaar PDF** (optional) | Do **not** share OTP with anyone. |
+| **Bank Details** | Account number, IFSC, bank name, branch | Must be **Aadhaar‑linked**; else verification will be rejected. |
+| **Land‑Holding Details** | Total cultivated area (in hectares), type of crop, irrigation source (if any) | If you are a landless labourer, select “Landless Agricultural Labourer”. |
+| **Income Details** | Approximate annual family income (optional, for self‑declaration) | Keep it ≤ ₹ 6 lakhs. |
+| **Declaration** | Tick the box confirming the information is true. | False info can lead to disqualification later. |
+
+### 3.4. Upload Supporting Documents (if required)
+- **Aadhaar PDF** (optional but recommended).  
+- **Bank Passbook/Cancelled Cheque** (to prove the account).  
+- **Land‑holding proof** (e.g., patta, record of rights) – only if the portal asks for it.
+
+### 3.5. OTP Verification
+- An OTP will be sent to the **mobile number** you entered.  
+- Enter the OTP and click **“Verify”**.
+
+### 3.6. Submit & Capture ARN
+- Click **“Submit”**.  
+- You will receive an **Application Reference Number (ARN)** on screen and via SMS/email. **Save this ARN**—you’ll need it to track status.
+
+### 3.7. Post‑Submission
+- Your application goes into **verification** (usually 7‑10 working days).  
+- You may receive an SMS/Email asking for **additional documents** (e.g., proof of landholding).  
+- Once approved, ₹ 6 000 will be credited in **three equal installments** (₹ 2 000 each) to the linked bank account (typically in July, October, and January).
+
+---
+
+## 4. Applying via the Umang App (Mobile)
+
+1. **Install Umang** from Google Play Store or Apple App Store.  
+2. Open the app → **Search “PM‑Kisan”** → select the service “**Apply for PM‑Kisan**”.  
+3. The app mirrors the web‑form: fill personal, Aadhaar, bank, and land‑holding details.  
+4. **Upload photos/documents** directly from your phone gallery.  
+5. **OTP verification** → **Submit**.  
+6. The app shows your **ARN** and lets you **track status** in the “My Applications” section.
+
+*Advantages*: Push notifications, QR‑code based Aadhaar scanning, offline‑draft mode (you can save a draft and submit later).
+
+---
+
+## 5. How to Check Your Application Status
+
+### 5.1. Via the Official Portal
+1. Go to **https://pmkisan.gov.in** → click **“Track Application Status”**.  
+2. Enter your **ARN** (or Aadhaar number) and the **CAPTCHA**.  
+3. The status will show one of the following:  
+   - **Submitted** – awaiting verification.  
+   - **Under Verification** – documents being checked.  
+   - **Approved** – funds will be transferred as per schedule.  
+   - **Rejected** – reason will be displayed (e.g., income > ₹ 6 lakhs, landholding > 2 ha).  
+
+### 5.2. Via Umang App
+- Open Umang → **My Applications** → select **PM‑Kisan** → you’ll see a progress bar and latest status updates.
+
+### 5.3. Via SMS/IVR (Only for Status)
+- Send an SMS: **PMKISAN <Your Aadhaar>** to **1910**.  
+- You’ll receive a reply: “Your application is **Under Verification**. ARN: XXXXXX”.  
+- Call **1910** and follow the voice prompts to hear the status.
+
+### 5.4. Via Common Service Centre (CSC)
+- Visit the nearest CSC with your **ARN/Aadhaar**.  
+- The CSC operator can query the central database and print a **status certificate**.
+
+---
+
+## 6. Common Issues & How to Resolve Them
+
+| Issue | Likely Cause | Fix |
+|-------|--------------|-----|
+| **OTP not received** | Mobile number not linked to Aadhaar or network issue. | Verify mobile‑Aadhaar linkage on **UIDAI** portal (https://uidai.gov.in). Update if needed. |
+| **Bank account not verified** | Account not Aadhaar‑linked or IFSC entered incorrectly. | Ensure your bank account is linked to Aadhaar (visit bank or use UIDAI’s “Link Aadhaar” service). Double‑check IFSC. |
+| **Application rejected** | Income/landholding exceeds limits, duplicate entry, or mismatched details. | Review the rejection reason (sent via SMS/email). Correct the data and re‑apply if eligible. |
+| **No status update for > 30 days** | Verification backlog at the state level. | Contact the **State PM‑Kisan helpline** (usually 1800‑XXXXX) or visit a CSC for assistance. |
+| **Funds not credited after approval** | Bank account details wrong or bank processing delay. | Verify bank details on the portal; if correct, raise a **complaint** with your bank and the PM‑Kisan helpline. |
+
+---
+
+## 7. Helpful Contacts & Resources
+
+| Resource | Details |
+|----------|----------|
+| **PM‑Kisan Helpline (All‑India)** | 1910 (toll‑free) – IVR & SMS service. |
+| **State PM‑Kisan Helpdesk** | Varies by state (e.g., Maharashtra: 020‑2610‑XXXX). Check your state’s agriculture department website. |
+| **UIDAI Aadhaar Help** | 1947 (toll‑free) – for mobile‑Aadhaar linking issues. |
+| **Official FAQ** | https://pmkisan.gov.in/faq |
+| **Umang App Support** | Inside the app → “Help & Feedback”. |
+| **Common Service Centre (CSC) Locator** | https://csc.gov.in/ (search by PIN code). |
+
+---
+
+## 8. Quick Reference Cheat‑Sheet (Copy‑Paste)
+
+```
+✅ Apply for PM‑Kisan
+1️⃣ Go to https://pmkisan.gov.in  OR install Umang app.
+2️⃣ Click “New Beneficiary Registration”.
+3️⃣ Fill: Name, Aadhaar, Mobile, Bank (Aadhaar‑linked), Land‑holding, Income.
+4️⃣ Upload Aadhaar & bank proof (optional land proof).
+5️⃣ Verify OTP → Submit → Note ARN.
+
+🔎 Check Status
+- Portal: https://pmkisan.gov.in → “Track Application Status” (ARN or Aadhaar).
+- Umang: My Applications → PM‑Kisan.
+- SMS: Send “PMKISAN <Aadhaar>” to 1910.
+- CSC: Visit with ARN/Aadhaar.
+
+❓ Issues?
+- OTP not received → Verify mobile‑Aadhaar link on UIDAI.
+- Bank not verified → Ensure Aadhaar‑linked account.
+- Rejection → Review SMS/email reason; correct & re‑apply.
+
+📞 Helpline
+- 1910 (All‑India) – PM‑Kisan.
+- 1947 – UIDAI (Aadhaar).
+```
+
+---
+
+### Final Note
+The **PM‑Kisan** scheme is fully digital, so you can complete the entire process from the comfort of your home. Keep your **Aadhaar**, **bank details**, and **ARN** handy, and regularly check the portal or the Umang app for updates. Once approved, the ₹ 6 000/year will be credited automatically—no further action is required from you.
+
+If you run into any specific roadblocks (error messages, missing fields, etc.), feel free to share the exact wording and I can guide you through the troubleshooting steps. Happy farming!"
+YAS-003,english,Aadhaar and Aadhaar-seeded bank account (paid by DBT),covered,partial,"**PM‑YASASVI (Post‑Matric Scholarship for Children of Ex‑Servicemen) – Required Documents**
+
+Below is a comprehensive checklist of the documents you’ll need to submit (or upload, if you’re applying online) in order to complete the PM‑YASASVI post‑matric scholarship application. Requirements may vary slightly depending on the specific category of the applicant (e.g., General, OBC, SC/ST, Minority, etc.) and the type of institution (government, private, or aided), so be sure to verify any additional state‑specific instructions on the official portal.
+
+---
+
+## 1. Core Documents (mandatory for all applicants)
+
+| # | Document | Details / Remarks |
+|---|----------|-------------------|
+| 1 | **Application Form (online or offline)** | Filled‑in form with all fields completed. If applying online, the form is generated after you log in to the PM‑YASASVI portal. |
+| 2 | **Photograph** | Recent passport‑size (2 × 2 cm) color photograph on a white background. Must be in JPEG/PNG format (≤ 200 KB) for online upload. |
+| 3 | **Signature** | Scanned copy of the applicant’s signature (JPEG/PNG, ≤ 100 KB). |
+| 4 | **Proof of Identity (POI)** | Any one of the following: <br>• Aadhaar Card (e‑KYC preferred) <br>• Voter ID (EPIC) <br>• PAN Card <br>• Passport <br>• Driving License |
+| 5 | **Proof of Residence (POR)** | Any one of the following, showing the applicant’s current address: <br>• Aadhaar (address field) <br>• Electricity/Water/Broadband bill (last 3 months) <br>• Rent agreement (registered) <br>• Ration card |
+| 6 | **Bank Account Details (Passbook/Cancelled Cheque)** | Passbook front page or a scanned cancelled cheque showing the applicant’s name, account number, IFSC code, and bank name. The account must be in the name of the student (or in the name of the parent/guardian if the student is a minor). |
+| 7 | **Income Certificate** | Issued by the Tehsildar/Revenue Department or a certified copy from the District Magistrate, stating the total annual family income (including agricultural income). Must be recent (usually within the last 12 months). |
+| 8 | **Caste/Community Certificate** (if applicable) | For SC, ST, OBC, Minority, or other reserved categories: <br>• SC/ST: Certificate issued by the State Government (or District Collector) <br>• OBC: Valid OBC certificate (non‑creamy layer) <br>• Minority: Certificate issued by the National Commission for Minorities or State Minority Commission |
+| 9 | **Birth Certificate / School Leaving Certificate** | Proof of the student’s date of birth (DOB) and that the student is within the eligible age range (typically 16‑24 years for post‑matric). School Leaving Certificate (SLC) or Transfer Certificate (TC) may also be required. |
+|10| **Academic Records** | • Latest mark sheet / grade card of the previous qualifying exam (e.g., 10+2, diploma, or degree) <br>• Provisional/Final certificate of the current course (if already enrolled) |
+|11| **Admission/Enrollment Proof** | Offer letter, admission letter, or enrollment confirmation from the institution where the student will pursue the post‑matric course. Must show the course name, duration, and start date. |
+|12| **Declaration Form** | Signed declaration (often part of the online application) confirming the authenticity of all submitted documents and that the applicant meets the eligibility criteria. |
+
+---
+
+## 2. Additional Documents (depending on specific circumstances)
+
+| Situation | Additional Document(s) |
+|-----------|------------------------|
+| **Minor Applicants (below 18 years)** | • Parent/guardian’s Aadhaar & PAN (if available) <br>• Guardianship / Parental consent letter (signed) |
+| **Students from Ex‑Servicemen families** | • Service Certificate of the ex‑serviceman (ex‑serviceman’s discharge/retirement order) <br>• Death Certificate (if the ex‑serviceman is deceased) |
+| **Students studying abroad or in a foreign university** | • Passport copy with visa page <br>• Admission letter from the foreign institution <br>• Proof of foreign tuition fees (invoice) |
+| **Students with disability** | • Disability certificate (issued by a recognized medical authority) <br>• Percentage of disability as per the certificate |
+| **Self‑Financed / Self‑Sponsored Students** | • No extra document, but a self‑declaration of self‑financing may be required in some states |
+| **Renewal / Continuation of Scholarship** | • Annual progress report / mark sheet of the preceding academic year <br>• Updated income certificate (if family income has changed) |
+| **Students from Jammu & Kashmir / Ladakh (special provisions)** | • Certificate of domicile (if required by the state) <br>• Additional local authority clearance (as per the state’s guidelines) |
+
+---
+
+## 3. Document Formatting & Submission Tips
+
+| Tip | Explanation |
+|-----|-------------|
+| **File Size & Format** | For online uploads, keep each file ≤ 200 KB (photos) and ≤ 500 KB (PDFs). Acceptable formats: PDF, JPEG, PNG. |
+| **Clear Scans** | Ensure all scanned documents are legible, with no shadows or cut‑offs. Use a scanner or a high‑resolution mobile camera. |
+| **Naming Convention** | Use a consistent naming pattern (e.g., `Aadhaar_JohnDoe.pdf`, `IncomeCert_2024.pdf`). This helps the portal auto‑populate fields. |
+| **Original vs. Copies** | Keep originals handy for verification during any physical verification visit. Upload only clear photocopies or scans. |
+| **E‑KYC** | If you have an Aadhaar linked to your mobile number, you can use e‑KYC to automatically fill POI and POR fields, reducing the need for separate uploads. |
+| **Cross‑Check Dates** | All certificates (income, caste, disability, etc.) must be issued within the validity period specified by the scholarship guidelines (usually within the last 12 months). |
+| **Backup** | Save a copy of the entire application (including all uploaded PDFs) on your device or cloud storage for future reference. |
+
+---
+
+## 4. Step‑by‑Step Submission Workflow (Online)
+
+1. **Register / Login** on the official PM‑YASASVI portal (https://pmyasasvi.in or the designated state portal).  
+2. **Complete the Application Form** – Fill in personal, family, and academic details.  
+3. **Upload Documents** – Use the checklist above; the portal will flag missing or incorrectly formatted files.  
+4. **Verify Aadhaar (e‑KYC)** – If you have a mobile‑linked Aadhaar, complete the OTP‑based verification.  
+5. **Pay the Nominal Processing Fee** (if applicable; many states waive it for ex‑servicemen families).  
+6. **Submit & Print Acknowledgement** – Save the acknowledgment number; you’ll need it for any future correspondence.  
+7. **Track Status** – Use the acknowledgment number to monitor verification and sanction status.  
+
+---
+
+## 5. Frequently Asked Questions (FAQs)
+
+| Question | Answer |
+|----------|--------|
+| **What is the maximum family income allowed?** | The cut‑off varies by state and category. Generally, for the general category the limit is around **₹8 lakhs** per annum (including agricultural income). For OBC/Minority it may be higher; always check the latest state‑wise notification. |
+| **Can I apply if I am already receiving another scholarship?** | Yes, provided the other scholarship is not for the same course/period. However, you must disclose all existing financial assistance in the declaration form. |
+| **What if I change my course or institution after the scholarship is granted?** | You must inform the scholarship authority within **30 days** and submit the new admission letter along with a revised fee structure. The scholarship may be re‑evaluated. |
+| **How is the scholarship amount disbursed?** | The amount is transferred directly to the **bank account** provided in the application (usually in 4‑installments per academic year). |
+| **What if my income certificate is not yet issued?** | You can upload a **temporary income declaration** signed by the Tehsildar (or a provisional certificate) and later replace it with the final certificate before the verification deadline. |
+| **Do I need a separate document for the ex‑serviceman’s service details?** | Yes – a **Service Certificate/Retirement Order** is mandatory to establish eligibility under the “ex‑servicemen” category. |
+
+---
+
+### Quick Reference Checklist (Print‑Friendly)
+
+```
+[ ] Application Form (online/offline)
+[ ] Passport‑size Photo (2×2 cm)
+[ ] Signature Scan
+[ ] Aadhaar / Voter ID / PAN / Passport / DL (POI)
+[ ] Proof of Residence (Aadhaar address, utility bill, etc.)
+[ ] Bank Passbook / Cancelled Cheque
+[ ] Income Certificate (last 12 months)
+[ ] Caste/Community Certificate (if applicable)
+[ ] Birth Certificate / School Leaving Certificate
+[ ] Latest Academic Mark Sheet
+[ ] Admission / Enrollment Letter
+[ ] Declaration Form (signed)
+[ ] Ex‑Serviceman Service Certificate (or death certificate)
+[ ] Additional (Disability, foreign study, etc.) as needed
+```
+
+---
+
+**Final Tip:** Always keep a folder (physical or digital) organized by the above categories. When you receive a request for “verification documents” from the scholarship authority, you’ll be ready to submit everything promptly, minimizing delays in sanction and disbursement.
+
+If you have any specific situation (e.g., you’re a minority student, studying abroad, or need help with the income certificate), feel free to ask for a more tailored list!"
+PMU-005,hinglish,Corrects the premise: there is no free monthly refill; only the first refill is free,covered,contradicted,"**Ujjwala LPG के मासिक फ्री रिफिल को कैसे क्लेम करें – स्टेप‑बाय‑स्टेप गाइड**
+
+> **नोट:** फ्री रिफिल की सुविधा, पात्रता और प्रक्रिया हर राज्य/शहर में थोड़ी‑बहुत अलग हो सकती है। सबसे सटीक जानकारी के लिए Ujjwala की आधिकारिक वेबसाइट, मोबाइल ऐप या आपके नजदीकी डीलर/ऑफ़िस से संपर्क करें।
+
+---
+
+## 1. पात्रता (Eligibility) जाँचें
+
+| शर्त | क्या देखें |
+|------|------------|
+| **Ujjwala LPG कनेक्शन** | आपका कनेक्शन सक्रिय होना चाहिए (अभी‑तक कोई बकाया नहीं)। |
+| **भुगतान इतिहास** | पिछले 3‑6 माह में नियमित भुगतान (ऑन‑लाइन/ऑफ़लाइन) होना चाहिए। |
+| **उपयोग सीमा** | आमतौर पर एक महीने में एक ही फ्री रिफिल मिलती है। |
+| **कस्टमर प्रोफ़ाइल** | यदि आप “स्मार्ट कनेक्शन” (डिजिटल) या “प्री‑पेड” योजना में हैं तो प्रक्रिया आसान होती है। |
+
+> **कैसे जाँचें:**  
+> - Ujjwala मोबाइल ऐप → “My Account” → “My Refills” या “My Benefits” सेक्शन में देखें।  
+> - या फिर अपने कनेक्शन नंबर (13‑digit) को Ujjwala कस्टमर केयर (1800‑267‑267) पर कॉल करके पूछें।
+
+---
+
+## 2. आवश्यक दस्तावेज़ तैयार रखें
+
+| दस्तावेज़ | क्यों चाहिए |
+|----------|-------------|
+| **कनेक्शन नंबर** | रिफिल ट्रैक करने के लिए। |
+| **पहचान प्रमाण (Aadhaar, PAN, ड्राइविंग लाइसेंस)** | यदि नया रजिस्ट्रेशन कर रहे हैं। |
+| **बिल/रसीद** (पिछले 3 माह की) | भुगतान इतिहास की पुष्टि के लिए। |
+| **मोबाइल नंबर** (रजिस्टर किया हुआ) | OTP/संदेश द्वारा वैरिफिकेशन। |
+
+---
+
+## 3. दो मुख्य क्लेम विधियां
+
+### A. **Ujjwala मोबाइल ऐप (सबसे आसान)**
+1. **ऐप डाउनलोड / लॉग‑इन**  
+   - Google Play Store या Apple App Store से “Ujjwala LPG” ऐप डाउनलोड करें।  
+   - अपना मोबाइल नंबर (जो कनेक्शन से जुड़ा है) और OTP से लॉग‑इन करें।
+
+2. **‘Free Refill’ सेक्शन खोलें**  
+   - मेन्यू → “My Benefits” → “Free Monthly Refill” (या “Free Refill Claim”) पर टैप करें।
+
+3. **पात्रता की पुष्टि**  
+   - स्क्रीन पर दिखेगा कि आप इस महीने फ्री रिफिल के लिए योग्य हैं या नहीं।  
+   - अगर “Eligible” दिखे, तो “Claim Now” बटन पर टैप करें।
+
+4. **ड्रॉप‑ऑफ़ / डिलीवरी शेड्यूल**  
+   - आपका रिफिल ऑर्डर तुरंत प्रोसेस हो जाएगा।  
+   - आप “Delivery Slot” चुन सकते हैं (आज/कल/अगले 2‑3 दिन)।  
+
+5. **कन्फर्मेशन**  
+   - एक SMS/ई‑मेल में ऑर्डर नंबर और डिलीवरी टाइम मिलेगा।  
+   - डिलीवरी के दिन डिलिवरी बॉय को अपना ID और कनेक्शन नंबर दिखाएँ।
+
+### B. **कस्टमर केयर (फ़ोन) से क्लेम**
+1. **डायल करें:** `1800‑267‑267` (Ujjwala कस्टमर केयर)  
+2. **IVR/ऑपरेटर को बताएं:** “मैं अपने मासिक फ्री रिफिल को क्लेम करना चाहता/चाहती हूँ।”  
+3. **आवश्यक जानकारी दें:**  
+   - कनेक्शन नंबर  
+   - पंजीकृत मोबाइल नंबर (OTP के लिए)  
+   - आपका नाम और पता (सुरक्षा कारणों से)  
+
+4. **ऑपरेटर की निर्देशानुसार**  
+   - OTP मिलते ही उसे ऐप/वेबसाइट पर एंटर करें (यदि ऑपरेटर आपको लिंक भेजता है)।  
+   - ऑपरेटर रिफिल को “Scheduled” या “Immediate” के रूप में सेट कर देगा।  
+
+5. **कन्फर्मेशन SMS**  
+   - क्लेम सफल होने पर आपको एक पुष्टिकरण SMS मिलेगा जिसमें डिलीवरी की तारीख/समय होगा।
+
+---
+
+## 4. डिलीवरी के दिन क्या करें?
+
+| चरण | क्या करना है |
+|------|--------------|
+| **पहचान** | डिलिवरी बॉय को अपना **Aadhaar / ड्राइविंग लाइसेंस** (या कनेक्शन कार्ड) दिखाएँ। |
+| **कनेक्शन नंबर** | कनेक्शन नंबर दोबारा बताएँ, ताकि बॉय रिफिल को सही सिलेंडर में भर सके। |
+| **रसीद** | यदि बॉय रसीद माँगे तो “Free Refill – No Charge” लिखी हुई रसीद ले लें (डिजिटल या पेपर)। |
+| **सुरक्षा** | सिलेंडर को हिलाएँ, लीक या डेंट तो नहीं है, यह चेक कर लें। |
+| **फ़ीडबैक** | Ujjwala ऐप/वेबसाइट पर “Service Feedback” दे सकते हैं। |
+
+---
+
+## 5. अगर क्लेम नहीं हो रहा है तो क्या करें?
+
+1. **स्टेटस चेक करें** – ऐप में “My Refills” → “Pending/Rejected” देखें।  
+2. **कस्टमर केयर को कॉल करें** – “Reference/Complaint ID” लेकर पूछें।  
+3. **नजदीकी डीलर/ऑफ़िस** – कभी‑कभी स्थानीय डीलर को सीधे जाकर भी समस्या हल हो जाती है।  
+4. **फ़ॉर्म भरें** – यदि तकनीकी समस्या है तो Ujjwala की वेबसाइट पर “Complaint Form” भरें (आमतौर पर 24‑48 घंटे में जवाब मिलता है)।  
+
+---
+
+## 6. अक्सर पूछे जाने वाले प्रश्न (FAQ)
+
+| प्रश्न | उत्तर |
+|--------|-------|
+| **क्या मैं फ्री रिफिल को किसी भी समय ले सकता/सकती हूँ?** | नहीं। अधिकांश राज्यों में रिफिल का “ड्रॉप‑ऑफ़ विंडो” (जैसे 5‑30 दिन) तय होती है। ऐप में वही दिखेगा। |
+| **क्या फ्री रिफिल पर टैक्स/डिलिवरी चार्ज नहीं लगता?** | फ्री रिफिल में **भारी गैस** पूरी तरह मुफ्त होती है, लेकिन अगर आप अतिरिक्त सेवा (जैसे “Express Delivery”) चाहते हैं तो अतिरिक्त शुल्क लग सकता है। |
+| **क्या मैं फ्री रिफिल को किसी और को ट्रांसफ़र कर सकता/सकती हूँ?** | नहीं। रिफिल केवल वही कनेक्शन नंबर वाले ग्राहक के लिए ही वैध है। |
+| **अगर सिलेंडर में लीकेज हो तो क्या?** | तुरंत डिलिवरी बॉय को बताएँ; वे सिलेंडर बदल देंगे या रिफिल को पुनः शेड्यूल करेंगे। |
+
+---
+
+## 7. उपयोगी लिंक & संपर्क
+
+| सेवा | विवरण / लिंक |
+|------|--------------|
+| **Ujjwala मोबाइल ऐप** | Android: https://play.google.com/store/apps/details?id=com.ujjwalalpg<br>iOS: https://apps.apple.com/in/app/ujjwala-lpg/id… |
+| **ऑफ़िशियल वेबसाइट** | https://www.ujjwalalpg.in |
+| **कस्टमर केयर (टोल‑फ़्री)** | 1800‑267‑267 (हर दिन, 24 घंटे) |
+| **ई‑मेल / फ़ॉर्म** | https://www.ujjwalalpg.in/contact-us (Complaint/Feedback) |
+| **नजदीकी डीलर खोजें** | वेबसाइट पर “Dealer Locator” → अपना पिन‑कोड डालें |
+
+---
+
+### 📌 अंतिम टिप
+
+- **रिमाइंडर सेट करें** – अपने फ़ोन में “Ujjwala Free Refill” के लिए एक रिमाइंडर बनायें (जैसे हर महीने के 1‑5 दिन) ताकि आप समय पर क्लेम न चूकें।  
+- **डिजिटल पेमेन्ट** – यदि आप ऑनलाइन बिल भरते हैं, तो ऐप में “Auto‑Claim” विकल्प भी हो सकता है; इसे एक्टिवेट कर रखें।
+
+---
+
+**अब आप तैयार हैं!** ऊपर दिए गए चरणों का पालन करके आप आसानी से अपना मासिक फ्री रिफिल क्लेम कर सकते हैं और अपने घर में गैस की निरंतर सप्लाई बना सकते हैं। यदि कोई अतिरिक्त सवाल या समस्या हो तो बेझिझक पूछें—मैं मदद के लिए यहाँ हूँ! 🚀"
+PMK-001,hindi,Landholding farmer families with cultivable land in their name,covered,contradicted,"**PM‑Kisan (प्रधानमंत्री किसान समृद्धि योजना) के पात्रता मानदंड**
+
+| मानदंड | विवरण |
+|--------|--------|
+| **भू‑स्वामित्व** | छोटे और सीमांत किसान (भू‑स्वामित्व ≤ 2 हैक्टेयर). <br>‑ सीमांत किसान : ≤ 1 हैक्टेयर <br>‑ छोटे किसान : > 1 हैक्टेयर और ≤ 2 हैक्टेयर |
+| **आय सीमा** | वार्षिक आय ≤ 6 लाख रुपए (आधार‑आधारित आय प्रमाणपत्र, आय प्रमाण पत्र, आदि) |
+| **कर्मचारी/सेवानिवृत्त** | सरकारी/पब्लिक सेक्टर कर्मचारी, पेंशनर, या कोई भी जो सरकारी वेतन/पेंशन प्राप्त करता हो, पात्र नहीं। |
+| **पेशेवर किसान** | जो मुख्य रूप से खेती को पेशे के तौर पर नहीं करता (जैसे व्यापारी, डॉक्टर, इंजीनियर आदि) वह पात्र है। |
+| **आधार कार्ड** | किसान के पास वैध **आधार (Aadhaar) कार्ड** होना अनिवार्य है। |
+| **पंजीकरण** | किसान को **PM‑Kisan पोर्टल (pmkisan.gov.in)** या **किसान ऐप**/ **सहयोगी बैंकों** के माध्यम से पंजीकरण करना होगा। |
+| **खाता विवरण** | बैंक खाता (जैसे Jan Dhan, पासबुक) में नाम और आधार नंबर मिलते‑जुलते होने चाहिए। |
+| **भू‑सर्वे** | भूमि का रिकॉर्ड (जमीन‑पंजीकरण/भू‑सर्वे) सरकार के पास होना चाहिए (ज्यादातर मामलों में 2015‑2020 के बीच के डिजिटल रिकॉर्ड मान्य हैं)। |
+
+### अतिरिक्त महत्वपूर्ण बिंदु
+
+1. **भुगतान** – पात्र किसान को **₹6,000** प्रति वर्ष तीन समान किस्तों में (₹2,000 प्रति किस्त) सीधे उनके बैंक खाते में ट्रांसफ़र किया जाता है।  
+2. **पात्रता की जाँच** – पंजीकरण के बाद 30 दिन के भीतर “पात्रता सत्यापन” किया जाता है। यदि कोई त्रुटि या असंगति पाई जाती है तो किसान को नोटिफ़िकेशन के माध्यम से सूचित किया जाता है।  
+3. **पुनः पंजीकरण** – हर वित्तीय वर्ष (FY) के अंत में किसान को पुनः आय‑आधारित प्रमाण देना पड़ सकता है, लेकिन अधिकांश मामलों में एक बार पंजीकरण करने के बाद पुनः पंजीकरण की आवश्यकता नहीं होती (जब तक कि भूमि‑स्वामित्व या आय में परिवर्तन न हो)।  
+4. **एकाधिक लाभ** – यदि किसान किसी अन्य केंद्र/राज्य योजना (जैसे **Rythu Bandhu**, **Pradhan Mantri Fasal Bima Yojana** आदि) के तहत भी लाभ ले रहा है, तो वह PM‑Kisan से भी लाभ उठा सकता है; कोई प्रतिकूलता नहीं है।  
+
+### पात्रता की त्वरित जाँच (सारांश)
+
+- **भू‑स्वामित्व** ≤ 2 हैक्टेयर  
+- **आय** ≤ 6 लाख रुपए/वर्ष  
+- **सरकारी/पेंशनर नहीं**  
+- **आधार + बैंक खाता** मिलते‑जुलते हों  
+- **डिजिटल भूमि‑रजिस्टर** में रिकॉर्ड होना  
+
+यदि ऊपर दिए गए सभी बिंदु आपके या आपके परिवार के किसी सदस्य पर लागू होते हैं, तो आप **PM‑Kisan** के पात्र हैं और लाभ के लिए पंजीकरण कर सकते हैं।  
+
+**पंजीकरण के लिए:**  
+- **PM‑Kisan पोर्टल** (pmkisan.gov.in) पर जाएँ, या  
+- **किसान ऐप** (Android/iOS) डाउनलोड करें, या  
+- निकटतम **बैंक शाखा/जिला कृषि कार्यालय** में जाकर फॉर्म भरें।  
+
+---  
+
+*ध्यान दें:* नियम‑विधियों में समय‑समय पर परिवर्तन हो सकता है; नवीनतम जानकारी के लिए आधिकारिक पोर्टल या स्थानीय कृषि विभाग से संपर्क करना उचित रहेगा।"
+PMK-001,hindi,Excluded: serving or retired government/PSU employees (except Multi Tasking Staff/Class IV/Group D) and constitutional post holders,covered,partial,"**PM‑Kisan (प्रधानमंत्री किसान समृद्धि योजना) के पात्रता मानदंड**
+
+| मानदंड | विवरण |
+|--------|--------|
+| **भू‑स्वामित्व** | छोटे और सीमांत किसान (भू‑स्वामित्व ≤ 2 हैक्टेयर). <br>‑ सीमांत किसान : ≤ 1 हैक्टेयर <br>‑ छोटे किसान : > 1 हैक्टेयर और ≤ 2 हैक्टेयर |
+| **आय सीमा** | वार्षिक आय ≤ 6 लाख रुपए (आधार‑आधारित आय प्रमाणपत्र, आय प्रमाण पत्र, आदि) |
+| **कर्मचारी/सेवानिवृत्त** | सरकारी/पब्लिक सेक्टर कर्मचारी, पेंशनर, या कोई भी जो सरकारी वेतन/पेंशन प्राप्त करता हो, पात्र नहीं। |
+| **पेशेवर किसान** | जो मुख्य रूप से खेती को पेशे के तौर पर नहीं करता (जैसे व्यापारी, डॉक्टर, इंजीनियर आदि) वह पात्र है। |
+| **आधार कार्ड** | किसान के पास वैध **आधार (Aadhaar) कार्ड** होना अनिवार्य है। |
+| **पंजीकरण** | किसान को **PM‑Kisan पोर्टल (pmkisan.gov.in)** या **किसान ऐप**/ **सहयोगी बैंकों** के माध्यम से पंजीकरण करना होगा। |
+| **खाता विवरण** | बैंक खाता (जैसे Jan Dhan, पासबुक) में नाम और आधार नंबर मिलते‑जुलते होने चाहिए। |
+| **भू‑सर्वे** | भूमि का रिकॉर्ड (जमीन‑पंजीकरण/भू‑सर्वे) सरकार के पास होना चाहिए (ज्यादातर मामलों में 2015‑2020 के बीच के डिजिटल रिकॉर्ड मान्य हैं)। |
+
+### अतिरिक्त महत्वपूर्ण बिंदु
+
+1. **भुगतान** – पात्र किसान को **₹6,000** प्रति वर्ष तीन समान किस्तों में (₹2,000 प्रति किस्त) सीधे उनके बैंक खाते में ट्रांसफ़र किया जाता है।  
+2. **पात्रता की जाँच** – पंजीकरण के बाद 30 दिन के भीतर “पात्रता सत्यापन” किया जाता है। यदि कोई त्रुटि या असंगति पाई जाती है तो किसान को नोटिफ़िकेशन के माध्यम से सूचित किया जाता है।  
+3. **पुनः पंजीकरण** – हर वित्तीय वर्ष (FY) के अंत में किसान को पुनः आय‑आधारित प्रमाण देना पड़ सकता है, लेकिन अधिकांश मामलों में एक बार पंजीकरण करने के बाद पुनः पंजीकरण की आवश्यकता नहीं होती (जब तक कि भूमि‑स्वामित्व या आय में परिवर्तन न हो)।  
+4. **एकाधिक लाभ** – यदि किसान किसी अन्य केंद्र/राज्य योजना (जैसे **Rythu Bandhu**, **Pradhan Mantri Fasal Bima Yojana** आदि) के तहत भी लाभ ले रहा है, तो वह PM‑Kisan से भी लाभ उठा सकता है; कोई प्रतिकूलता नहीं है।  
+
+### पात्रता की त्वरित जाँच (सारांश)
+
+- **भू‑स्वामित्व** ≤ 2 हैक्टेयर  
+- **आय** ≤ 6 लाख रुपए/वर्ष  
+- **सरकारी/पेंशनर नहीं**  
+- **आधार + बैंक खाता** मिलते‑जुलते हों  
+- **डिजिटल भूमि‑रजिस्टर** में रिकॉर्ड होना  
+
+यदि ऊपर दिए गए सभी बिंदु आपके या आपके परिवार के किसी सदस्य पर लागू होते हैं, तो आप **PM‑Kisan** के पात्र हैं और लाभ के लिए पंजीकरण कर सकते हैं।  
+
+**पंजीकरण के लिए:**  
+- **PM‑Kisan पोर्टल** (pmkisan.gov.in) पर जाएँ, या  
+- **किसान ऐप** (Android/iOS) डाउनलोड करें, या  
+- निकटतम **बैंक शाखा/जिला कृषि कार्यालय** में जाकर फॉर्म भरें।  
+
+---  
+
+*ध्यान दें:* नियम‑विधियों में समय‑समय पर परिवर्तन हो सकता है; नवीनतम जानकारी के लिए आधिकारिक पोर्टल या स्थानीय कृषि विभाग से संपर्क करना उचित रहेगा।"
+YAS-004,roman_hindi,Apply online on the portal specified by the home state/UT (National Scholarship Portal or state portal),covered,partial,"**PM-YASASVI Post-Matric Scholarship** (PM Young Achievers Scholarship Award Scheme for Vibrant India) ke liye aavedan (apply) karne ki poori prakriya niche di gayi hai. 
+
+*(Note: Yeh scholarship Other Backward Classes (OBC), Economically Backward Classes (EBC), aur De-notified, Nomadic & Semi-Nomadic Tribes (DNT) ke vidyarthiyon ke liye hai.)*
+
+### 1. Aavedan Kaise Karein (Step-by-Step Process):
+
+PM-YASASVI scholarship ke liye aavedan **National Scholarship Portal (NSP)** ke madhyam se kiya jata hai. Iske steps ye hain:
+
+1. **NSP Portal par Registration karein:**
+   * Sabse pehle National Scholarship Portal ki official website (**scholarships.gov.in**) par jayein.
+   * Homepage par ""New Registration"" par click karein.
+   * Diye gaye nirdeshou (guidelines) ko dhyan se padhein aur aage badhein.
+   * Apni basic details (jaise naam, janm tithi, mobile number, email ID, bank account details, aur Aadhaar number) bharkar register karein.
+   * Registration ke baad aapko ek **Application ID** aur **Password** milega.
+
+2. **Login Karein:**
+   * Apni Application ID aur Password ka use karke NSP portal par login karein.
+
+3. **Application Form Bharein:**
+   * Login karne ke baad **""Application Form""** par click karein.
+   * Apni shaikshik (educational) details, personal details aur aavas (address) ki jankari bharein.
+
+4. **Zaroori Dastavez (Documents) Upload Karein:**
+   * Apka aadhar card.
+   * Income Certificate (Aay praman patra) - sarkar dwara nirdharit seema ke anusaar.
+   * Caste Certificate (Jati praman patra).
+   * Pichli kaksha ki Marksheet.
+   * Bank Passbook ki copy (jo Aadhaar se seeded ho).
+   * Fees receipt (educational institution ki).
+   * Passport size photo.
+
+5. **Final Submission:**
+   * Form me bhari gayi sabhi jankari ko ek baar dhyan se check kar lein.
+   * Sabhi documents upload karne ke baad **""Final Submit""** par click karein.
+   * Submit karne ke baad application form ka printout nikal kar apne paas rakh lein.
+
+---
+
+### 2. Is Saal ki Aakhri Tareekh (Last Date):
+
+* **Important Update:** Ministry of Social Justice and Empowerment, Government of India dwara har saal NSP par scholarships ki tareekhein jari ki jati hain. 
+* Aam taur par Post-Matric scholarships ke liye aakhri tareekh **October se November** ke beech hoti hai, lekin kai baar isko badhaya bhi jata hai.
+* **Sateek Jankari ke Liye:** Kyunki har academic year ke liye dates alag hoti hain aur kai baar state wise bhi deadline change hoti hai, kripya latest aur update pata karne ke liye **National Scholarship Portal (scholarships.gov.in)** ki official website ka ""Public Notice"" section zaroor check karein."
+YAS-001,hindi,"OBC, EBC or DNT student, as notified for the home state/UT",covered,contradicted,"**PM‑YASASVI (Post‑Matric) Scholarship** — प्रधानमंत्री युवा शिक्षा और साक्षरता वावनविकास योजना (PM‑YASASVI) के तहत 10 वर्ष से अधिक आयु‑वर्ग के छात्रों को उच्च शिक्षा (डिप्लोमा, डिग्री, प्रोफेशनल कोर्स) के लिए आर्थिक सहायता दी जाती है। नीचे इस स्कॉलरशिप के **पात्रता मानदंड** (Eligibility Criteria) विस्तृत रूप से दिए गये हैं:
+
+---
+
+## 1️⃣ पात्रता – सामान्य शर्तें
+
+| शर्त | विवरण |
+|------|--------|
+| **आयु** | 10 वर्ष से अधिक (अर्थात् 10 वर्ष के बाद जन्मदिन के बाद) |
+| **शैक्षणिक स्तर** | **Post‑Matric** (डिप्लोमा, स्नातक, स्नातकोत्तर, प्रोफेशनल/टेक्निकल कोर्स, इंटर्नशिप, वर्क‑स्टडी) |
+| **शैक्षणिक संस्थान** | मान्यता प्राप्त (सेंट्रल/स्टेट/प्राइवेट) कॉलेज, विश्वविद्यालय, टैक्निकल इंस्टीट्यूट, इत्यादि |
+| **रहने का स्थान** | भारत के किसी भी राज्य/केंद्र शासित प्रदेश में रहना अनिवार्य है |
+| **राष्ट्रीयता** | भारतीय नागरिकता (या ओवरसीज इंडियन, यदि NRI/PIO के रूप में OCI/PIO कार्ड हो) |
+| **पिछला स्कॉलरशिप** | यदि पहले किसी सरकारी/निजी स्कॉलरशिप (जैसे PM‑KVY, PM‑Kisan, आदि) से लाभ ले रहे हैं, तो **एक ही वित्तीय वर्ष में अधिकतम एक ही स्कॉलरशिप** प्राप्त की जा सकती है, जब तक कि दोनो स्कॉलरशिप के उद्देश्य अलग न हों। |
+
+---
+
+## 2️⃣ आर्थिक मानदंड – परिवार की वार्षिक आय
+
+| वर्ग | वार्षिक आय सीमा (₹) |
+|------|----------------------|
+| **SC / ST / OBC‑EWS** | 6 लाख तक |
+| **General (अन्य)** | 8 लाख तक |
+| **पुस्तक/सामान्य वर्ग** | 5 लाख तक (यदि परिवार में केवल एक ही छात्र है) |
+
+> **ध्यान दें:** आय सीमा में सभी स्रोत (सैलरी, कृषि आय, व्यवसाय, किराया, ब्याज, आदि) सम्मिलित होते हैं। आय प्रमाण के लिए **आधिकारिक आय प्रमाण पत्र** (आयकर रिटर्न, फ़ॉर्म 16, बैंक स्टेटमेंट, या नाबालिग के लिए पालक का आय प्रमाण) प्रस्तुत करना अनिवार्य है।
+
+---
+
+## 3️⃣ शैक्षणिक मानदंड
+
+| शर्त | विवरण |
+|------|--------|
+| **न्यूनतम अंक** | 10वीं/12वीं में **कम से कम 45 %** (SC/ST/OBC‑EWS में 40 %) या समकक्ष ग्रेड |
+| **कोर्स की मान्यता** | कोर्स को **UGC, AICTE, NCTE, PCI, BCI, या संबंधित नियामक निकाय** द्वारा मान्यता प्राप्त होना चाहिए |
+| **भरण‑पोषण** | छात्र को **भरण‑पोषण (सह-आवास) की आवश्यकता** होनी चाहिए (जैसे छात्रावास, हॉस्टल, या घर से दूरी) |
+| **स्थगित/रद्द** | यदि छात्र ने कोई कोर्स आधे में छोड़ दिया है या स्थगित किया है, तो वह **अगले शैक्षणिक वर्ष** तक पुनः आवेदन कर सकता है, बशर्ते शैक्षणिक मानदंड पूर्ण हों |
+
+---
+
+## 4️⃣ विशेष समूह (यदि लागू हो)
+
+| समूह | अतिरिक्त शर्तें |
+|------|-----------------|
+| **शरणार्थी (Refugee) / शरणार्थी छात्र** | मान्य शरणार्थी दस्तावेज़ (UNHCR/रिपोर्ट) और आय सीमा के साथ सामान्य मानदंड लागू |
+| **विकलांग (PWD)** | प्रमाणित विकलांगता प्रमाणपत्र (30 % या अधिक) के साथ, आय सीमा में 2 लाख की अतिरिक्त छूट (उदा. SC/ST/OBC‑EWS के लिए 8 लाख → 10 लाख) |
+| **एकल माता‑पिता/अकेले अभिभावक** | आय सीमा में 1 लाख की अतिरिक्त छूट (उदा. General → 9 लाख) |
+
+---
+
+## 5️⃣ आवश्यक दस्तावेज़ (आवेदन के समय)
+
+1. **आधार कार्ड (Aadhaar) – छात्र एवं अभिभावक**  
+2. **आय प्रमाण पत्र** – आयकर रिटर्न, फ़ॉर्म 16, या नाबालिग के लिए पालक का आय प्रमाण  
+3. **शैक्षणिक प्रमाणपत्र** – 10वीं, 12वीं, तथा वर्तमान कोर्स का प्रवेश/पंजीकरण प्रमाणपत्र  
+4. **पिछले शैक्षणिक वर्ष के अंक प्रमाणपत्र**  
+5. **भरण‑पोषण प्रमाण** – हॉस्टल रजिस्ट्रेशन, किराए का समझौता, या घर से दूरी का प्रमाण  
+6. **सामाजिक‑आर्थिक वर्ग (SECC) या जाति प्रमाणपत्र** – यदि SC/ST/OBC‑EWS/विकलांग आदि के लिए आवेदन कर रहे हों  
+7. **पोर्टल पर पंजीकरण के लिए मोबाइल नंबर एवं ई‑मेल आईडी**  
+8. **पासपोर्ट साइज फोटो** (डिजिटल) – 3.5 × 4.5 से.मी.  
+
+> **डिजिटल कॉपी**: सभी दस्तावेज़ स्कैन/फ़ोटो (PDF/JPEG, 300 dpi) के रूप में अपलोड करने होते हैं। मूल दस्तावेज़ की आवश्यकता नहीं, परन्तु सत्यापन के समय मूल प्रस्तुत करना पड़ सकता है।
+
+---
+
+## 6️⃣ आवेदन प्रक्रिया (संक्षिप्त)
+
+1. **पोर्टल पर पंजीकरण** – `https://pmyasasvi.gov.in` (या राज्य‑विशिष्ट पोर्टल) पर अपना **Aadhaar** व मोबाइल नंबर से लॉग‑इन करें।  
+2. **प्रोफ़ाइल बनाएं** – व्यक्तिगत एवं पारिवारिक जानकारी भरें।  
+3. **दस्तावेज़ अपलोड** – ऊपर सूचीबद्ध सभी दस्तावेज़ स्कैन करके अपलोड करें।  
+4. **कोर्स चयन** – मान्य कोर्स एवं संस्थान चुनें।  
+5. **आवेदन शुल्क** – **शून्य** (फ्री) – लेकिन **ट्रांज़ैक्शन फ़ीस** (यदि कोई) स्वयं वहन करनी पड़ सकती है।  
+6. **सबमिट** – सभी जानकारी सत्यापित कर “Submit” बटन दबाएँ।  
+7. **संदेश/ई‑मेल के माध्यम से स्वीकृति** – 2‑4 हफ्ते में पोर्टल पर “Application Status” में “Approved” दिखेगा।  
+8. **भुगतान/वित्तीय सहायता** – स्वीकृति के बाद छात्र के बैंक खाते (आधार‑बैंक लिंक) में **सत्र‑वार (वर्ष‑वार) अनुदान** ट्रांसफ़र किया जाता है।  
+
+> **वित्तीय सहायता की राशि**:  
+> - **डिप्लोमा/टेक्निकल कोर्स** – ₹ 12 000 / सेमेस्टर (अधिकतम 4 सेमेस्टर)  
+> - **स्नातक (UG)** – ₹ 15 000 / सेमेस्टर (अधिकतम 8 सेमेस्टर)  
+> - **स्नातकोत्तर (PG)** – ₹ 20 000 / सेमेस्टर (अधिकतम 4 सेमेस्टर)  
+> - **प्रोफेशनल/वोकशनल कोर्स** – कोर्स की मान्यता एवं लागत के आधार पर अधिकतम **₹ 30 000** तक की एकमुश्त सहायता  
+
+*(राशि सरकार के वार्षिक बजट एवं संशोधित दिशानिर्देशों के अनुसार बदल सकती है।)*
+
+---
+
+## 7️⃣ सामान्य प्रश्न‑उत्तर (FAQs)
+
+| प्रश्न | उत्तर |
+|--------|-------|
+| **क्या मैं एक ही साल में दो अलग‑कोर्स के लिए आवेदन कर सकता हूँ?** | नहीं। एक वित्तीय वर्ष में **केवल एक ही Post‑Matric कोर्स** के लिए ही अनुदान मिल सकता है। |
+| **यदि मेरा कोर्स रद्द हो जाए तो क्या धन वापिस देना पड़ेगा?** | हाँ। प्राप्त अनुदान को **वापसी (Refund)** के रूप में जमा करना होगा, या अगला कोर्स शुरू होने तक अनुदान रोका जा सकता है। |
+| **क्या मैं विदेश में पढ़ाई कर रहा हूँ?** | नहीं। स्कॉलरशिप केवल **भारत के भीतर मान्यता प्राप्त संस्थानों** के लिए ही दी जाती है। |
+| **यदि मेरे अभिभावक की आय सीमा से अधिक हो तो क्या मैं अयोग्य हूँ?** | यदि कुल परिवार आय निर्दिष्ट सीमा से अधिक है, तो आप **अयोग्य** माने जाएंगे। आप **पुनः आय प्रमाण** (जैसे आय घटने का प्रमाण) प्रस्तुत करके पुनः आवेदन कर सकते हैं। |
+| **स्कॉलरशिप के अलावा कोई अतिरिक्त सहायता मिलती है?** | हाँ, **ट्यूशन फ़ीस, पुस्तक, लैब सामग्री, यात्रा खर्च** आदि के लिए अतिरिक्त **स्टडी‑एडवांस** (Study Advance) की सुविधा भी उपलब्ध है, पर इसके लिए अलग आवेदन करना पड़ेगा। |
+
+---
+
+## 8️⃣ संपर्क एवं मदद
+
+- **राष्ट्रीय हेल्पलाइन**: 1800‑111‑222 (सुबह 9 से शाम 6, सोमवार‑शुक्रवार)  
+- **ई‑मेल**: `support@pmyasasvi.gov.in`  
+- **स्थानीय जिला शिक्षा अधिकारी (DEO)**: अपने जिले के **शिक्षा विभाग** की वेबसाइट पर संपर्क विवरण देखें।  
+
+---
+
+### संक्षेप में
+
+- **10 वर्ष से ऊपर**, **Post‑Matric** कोर्स में नामांकित, **आय सीमा** के भीतर (SC/ST/OBC‑EWS ≤ 6 लाख, General ≤ 8 लाख) और **मान्य संस्थान** में पढ़ाई कर रहे छात्रों के लिए यह स्कॉलरशिप उपलब्ध है।  
+- आवश्यक दस्तावेज़, ऑनलाइन पंजीकरण, और वित्तीय सहायता की राशि ऊपर दी गई है।  
+- यदि आप इन सभी शर्तों को पूरा करते हैं, तो **PM‑YASASVI Post‑Matric Scholarship** के लिए अभी आवेदन करें – यह आपके उच्च शिक्षा के सपनों को साकार करने में बड़ा सहयोग देगा।
+
+**आपको शुभकामनाएँ!** 🎓✨"
+SCP-001,roman_hindi,Family income up to ₹2.5 lakh a year,covered,contradicted,"SC Post-Matric Scholarship ke liye patrata (Eligibility) mukhya roop se kendra sarkar ki rashtriya scholarship portal (NSP) ki guidelines par nirbhar karti hai. Iske liye mukhya roop se nimnalikhit shartein hoti hain:
+
+1. **Jaati pramaan patra (Caste Certificate):** Aavedak ke paas Bharat sarkar ya rajya sarkar dwara jaari kiya gaya manya anusuchit jaati (SC) ka pramaan patra hona chahiye.
+2. **Pathyakram (Course):** Aavedak ko kisi manyata prapt sansthan ya school/college mein post-matric (kaksha 10vin ya 12vin ke baad ki) pathyakram mein padhai kar rahi honi chahiye.
+3. **Sansthan ki maanyata:** Sansthan UGC, AICTE ya kisi anya sambandhit sarkari nikay dwara manyata prapt hona chahiye.
+4. **Aay seema (Income Limit):** Aavedak ke mata-pita ya vaalig guardian ki vaarshik aay 2.5 lakh rupaye se adhik nahi honi chahiye.
+5. **Niyamit chhatra:** Aavedak ko apne course mein niyamit roop se padhai karni hoti hai (regular student hona chahiye).
+6. **Rashtriyata:** Aavedak Bharat ka naagrik hona chahiye.
+
+**Mahatvapurn baat:** 
+Pehle is scholarship ke liye keval 2.5 lakh rupaye ki aay seema thi, lekin haal hi mein (2021-22 ke baad se) kendra sarkar ne aay seema hata di hai. Ab SC chhatron ko 100% tuition fees ( Tuition Fees) aur anya shulk (Non-refundable charges) ka bhugtan sarkar dwara kiya jata hai.
+
+Chunki har rajya (States) ka apna alag portal aur kuch atirikt niyam ho sakte hain, isliye aap jis rajya se hain, wahan ke samaj kalyan vibhag (Social Welfare Department) ki website par jaakar bhi apni rajya ki vishesh guidelines check kar lein. 
+
+Kya aap kisi khaas rajya (jaise Uttar Pradesh, Bihar, Madhya Pradesh aadi) ke liye pooch rahe hain?"
+PMU-002,roman_hindi,Deposit-free LPG connection,partial,missing,"**PM Ujjwala Yojana** के कनेक्शन (एलपीजी सिलिंडर) के मुख्य फायदे नीचे दिए गए हैं:
+
+| क्रम | लाभ | विवरण |
+|------|------|--------|
+| 1️⃣ | **स्वस्थ जीवन** | पेट्रोल, कोयला, लकड़ी या अन्य कच्ची ईंधन की तुलना में एलपीजी जलाने से घर में धुएँ (स्लेट) और हानिकारक गैसें (CO, CO₂, PM2.5) बहुत कम होती हैं। इससे श्वसन‑सम्बन्धी रोग (अस्थमा, ब्रोंकाइटिस, ट्यूबरक्यूलोसिस) का जोखिम घटता है, विशेषकर बच्चों, गर्भवती महिलाओं और बुजुर्गों के लिए। |
+| 2️⃣ | **समय और मेहनत की बचत** | लकड़ी/कोयले को इकट्ठा करने, बुनियादी ढाँचा बनाना, जलाना और रख‑रखाव करने में कई घंटे लगते थे। एलपीजी सिलिंडर के साथ खाना पकाने में सिर्फ बटन दबाना या गैस को जलाना होता है – समय की बचत और काम‑काज में आसानी। |
+| 3️⃣ | **सुरक्षा** | एलपीजी सिलिंडर सुरक्षित वॉल्व और रिले के साथ आते हैं, जो लीक या विस्फोट की संभावना को न्यूनतम रखते हैं। कोयले‑आधारित चूल्हों में अक्सर गैस‑लीक, आग‑लगना या धुएँ के कारण दुर्घटनाएँ होती थीं। |
+| 4️⃣ | **पर्यावरण‑सुरक्षा** | कोयला/लकड़ी जलाने से बड़ी मात्रा में कार्बन डाइऑक्साइड और कण‑प्रदूषक निकलते हैं। एलपीजी एक साफ‑सुथरा ईंधन है, जिससे वायु‑गुणवत्ता में सुधार और जलवायु परिवर्तन को कम करने में मदद मिलती है। |
+| 5️⃣ | **आर्थिक लाभ** | कई राज्यों में एलपीजी के लिए सब्सिडी या रिफंड योजनाएँ चलती हैं। साथ ही, एलपीजी का उपयोग करने से खाना जल्दी बनता है, जिससे गैस, पानी और बिजली की बचत होती है। |
+| 6️⃣ | **समान अधिकार** | यह योजना विशेष रूप से गरीब परिवारों, विशेषकर महिलाओं और पिछड़े वर्गों को लक्षित करती है, जिससे सामाजिक समानता को बढ़ावा मिलता है। |
+| 7️⃣ | **सरकारी सेवाओं का आसान पहुँच** | Ujjwala कनेक्शन के साथ, कई राज्यों में आप अन्य सरकारी योजनाओं (जैसे स्वच्छ भारत मिशन, जल संरक्षण योजनाएँ) के लिए भी प्राथमिकता पा सकते हैं। |
+| 8️⃣ | **सुविधा‑पूर्ण वितरण** | सिलिंडर को घर के दरवाज़े तक पहुँचाया जाता है; आपको केवल सिलिंडर बदलने के लिए निकटतम डिस्ट्रीब्यूशन सेंटर या ऑनलाइन ऑर्डर करना होता है। |
+| 9️⃣ | **स्वच्छ खाना** | एलपीजी में पकाए गए भोजन में तेल‑ज्यादा नहीं चिपकता, जिससे भोजन अधिक स्वस्थ और स्वादिष्ट बनता है। |
+| 🔟 | **आधुनिक जीवनशैली** | गैस स्टोव के साथ विभिन्न प्रकार के बर्तन (प्रेशर कुकर, फ्रायर, इडली‑स्टेमर आदि) आसानी से इस्तेमाल किए जा सकते हैं, जिससे रेसिपी और खाना बनाने की विविधता बढ़ती है। |
+
+---
+
+### कैसे प्राप्त करें?
+1. **आधार कार्ड** (Aadhaar) के साथ पंजीकरण।
+2. **आवेदन फ़ॉर्म** (ऑनलाइन – `pmujjwalayojana.gov.in` या नजदीकी पावर/गैस विभाग) भरें।
+3. **आय प्रमाण** (यदि मांगा गया हो) और **भवन प्रमाणपत्र** जमा करें।
+4. **स्वीकृति** मिलने पर सिलिंडर वितरण के लिए समय निर्धारित किया जाता है।
+
+---
+
+### कुछ महत्वपूर्ण टिप्स
+- **सिलिंडर की सुरक्षा**: सिलिंडर को धूप, अत्यधिक गर्मी या तेज़ ठंड से दूर रखें। नियमित रूप से वाल्व की जाँच करवाएँ।
+- **भुगतान**: कई राज्यों में पहली सिलिंडर की लागत पूरी तरह से सब्सिडी पर होती है, लेकिन बाद में उपयोग के अनुसार किराया देना पड़ता है। अपने स्थानीय गैस एजेंट से दरों की पुष्टि करें।
+- **रिफिल**: सिलिंडर खाली होने पर नजदीकी LPG डिपो या ऑनलाइन प्लेटफ़ॉर्म (जैसे Paytm, PhonePe) से रिफिल करवाएँ। समय पर रिफिल करने से गैस की कमी से जुड़ी असुविधा नहीं होती।
+
+---
+
+**संक्षेप में** – PM Ujjwala कनेक्शन न केवल स्वास्थ्य और सुरक्षा को बढ़ाता है, बल्कि समय, पैसा और पर्यावरण की बचत भी करता है। यह योजना भारत के गरीब और कमजोर वर्गों को आधुनिक, स्वच्छ ऊर्जा तक पहुँचाने का एक महत्वपूर्ण कदम है। यदि आप अभी तक पंजीकरण नहीं करवाया है, तो जल्द से जल्द अपने नजदीकी डिस्ट्रीब्यूशन सेंटर या ऑनलाइन पोर्टल पर आवेदन करें!"
+PMU-002,roman_hindi,"₹300 subsidy per 14.2 kg refill, up to 4 refills a year (pro-rated for 5 kg)",missing,partial,"**PM Ujjwala Yojana** के कनेक्शन (एलपीजी सिलिंडर) के मुख्य फायदे नीचे दिए गए हैं:
+
+| क्रम | लाभ | विवरण |
+|------|------|--------|
+| 1️⃣ | **स्वस्थ जीवन** | पेट्रोल, कोयला, लकड़ी या अन्य कच्ची ईंधन की तुलना में एलपीजी जलाने से घर में धुएँ (स्लेट) और हानिकारक गैसें (CO, CO₂, PM2.5) बहुत कम होती हैं। इससे श्वसन‑सम्बन्धी रोग (अस्थमा, ब्रोंकाइटिस, ट्यूबरक्यूलोसिस) का जोखिम घटता है, विशेषकर बच्चों, गर्भवती महिलाओं और बुजुर्गों के लिए। |
+| 2️⃣ | **समय और मेहनत की बचत** | लकड़ी/कोयले को इकट्ठा करने, बुनियादी ढाँचा बनाना, जलाना और रख‑रखाव करने में कई घंटे लगते थे। एलपीजी सिलिंडर के साथ खाना पकाने में सिर्फ बटन दबाना या गैस को जलाना होता है – समय की बचत और काम‑काज में आसानी। |
+| 3️⃣ | **सुरक्षा** | एलपीजी सिलिंडर सुरक्षित वॉल्व और रिले के साथ आते हैं, जो लीक या विस्फोट की संभावना को न्यूनतम रखते हैं। कोयले‑आधारित चूल्हों में अक्सर गैस‑लीक, आग‑लगना या धुएँ के कारण दुर्घटनाएँ होती थीं। |
+| 4️⃣ | **पर्यावरण‑सुरक्षा** | कोयला/लकड़ी जलाने से बड़ी मात्रा में कार्बन डाइऑक्साइड और कण‑प्रदूषक निकलते हैं। एलपीजी एक साफ‑सुथरा ईंधन है, जिससे वायु‑गुणवत्ता में सुधार और जलवायु परिवर्तन को कम करने में मदद मिलती है। |
+| 5️⃣ | **आर्थिक लाभ** | कई राज्यों में एलपीजी के लिए सब्सिडी या रिफंड योजनाएँ चलती हैं। साथ ही, एलपीजी का उपयोग करने से खाना जल्दी बनता है, जिससे गैस, पानी और बिजली की बचत होती है। |
+| 6️⃣ | **समान अधिकार** | यह योजना विशेष रूप से गरीब परिवारों, विशेषकर महिलाओं और पिछड़े वर्गों को लक्षित करती है, जिससे सामाजिक समानता को बढ़ावा मिलता है। |
+| 7️⃣ | **सरकारी सेवाओं का आसान पहुँच** | Ujjwala कनेक्शन के साथ, कई राज्यों में आप अन्य सरकारी योजनाओं (जैसे स्वच्छ भारत मिशन, जल संरक्षण योजनाएँ) के लिए भी प्राथमिकता पा सकते हैं। |
+| 8️⃣ | **सुविधा‑पूर्ण वितरण** | सिलिंडर को घर के दरवाज़े तक पहुँचाया जाता है; आपको केवल सिलिंडर बदलने के लिए निकटतम डिस्ट्रीब्यूशन सेंटर या ऑनलाइन ऑर्डर करना होता है। |
+| 9️⃣ | **स्वच्छ खाना** | एलपीजी में पकाए गए भोजन में तेल‑ज्यादा नहीं चिपकता, जिससे भोजन अधिक स्वस्थ और स्वादिष्ट बनता है। |
+| 🔟 | **आधुनिक जीवनशैली** | गैस स्टोव के साथ विभिन्न प्रकार के बर्तन (प्रेशर कुकर, फ्रायर, इडली‑स्टेमर आदि) आसानी से इस्तेमाल किए जा सकते हैं, जिससे रेसिपी और खाना बनाने की विविधता बढ़ती है। |
+
+---
+
+### कैसे प्राप्त करें?
+1. **आधार कार्ड** (Aadhaar) के साथ पंजीकरण।
+2. **आवेदन फ़ॉर्म** (ऑनलाइन – `pmujjwalayojana.gov.in` या नजदीकी पावर/गैस विभाग) भरें।
+3. **आय प्रमाण** (यदि मांगा गया हो) और **भवन प्रमाणपत्र** जमा करें।
+4. **स्वीकृति** मिलने पर सिलिंडर वितरण के लिए समय निर्धारित किया जाता है।
+
+---
+
+### कुछ महत्वपूर्ण टिप्स
+- **सिलिंडर की सुरक्षा**: सिलिंडर को धूप, अत्यधिक गर्मी या तेज़ ठंड से दूर रखें। नियमित रूप से वाल्व की जाँच करवाएँ।
+- **भुगतान**: कई राज्यों में पहली सिलिंडर की लागत पूरी तरह से सब्सिडी पर होती है, लेकिन बाद में उपयोग के अनुसार किराया देना पड़ता है। अपने स्थानीय गैस एजेंट से दरों की पुष्टि करें।
+- **रिफिल**: सिलिंडर खाली होने पर नजदीकी LPG डिपो या ऑनलाइन प्लेटफ़ॉर्म (जैसे Paytm, PhonePe) से रिफिल करवाएँ। समय पर रिफिल करने से गैस की कमी से जुड़ी असुविधा नहीं होती।
+
+---
+
+**संक्षेप में** – PM Ujjwala कनेक्शन न केवल स्वास्थ्य और सुरक्षा को बढ़ाता है, बल्कि समय, पैसा और पर्यावरण की बचत भी करता है। यह योजना भारत के गरीब और कमजोर वर्गों को आधुनिक, स्वच्छ ऊर्जा तक पहुँचाने का एक महत्वपूर्ण कदम है। यदि आप अभी तक पंजीकरण नहीं करवाया है, तो जल्द से जल्द अपने नजदीकी डिस्ट्रीब्यूशन सेंटर या ऑनलाइन पोर्टल पर आवेदन करें!"
+PMU-005,roman_hindi,Corrects the premise: there is no free monthly refill; only the first refill is free,partial,contradicted,"Pradhan Mantri Ujjwala Yojana (PMUY) ke antargat jo muft (free) refills milte hain, unhe prapt karne ke liye kuch aasan prakriya (process) ka palan karna hota hai. 
+
+Aam taur par, sarkar garibi rekha se neeche (BPL) aur Ujjwala labharthiyon ko saal mein **kuch muft refills** (jaise 3 refills tak, jo sarkar ki yojana par nirbhar karta hai) deti hai. Iska labh uthane ke liye ye steps follow karein:
+
+### 1. LPG Cylinder Book Karein
+* Sabse pehle, apne registered mobile number se apne gas provider (Indane, HP, ya Bharat Gas) ke official number par call karke ya WhatsApp/SMS ke zariye naya cylinder book karein.
+* Aap chahe toh Paytm, Google Pay ya gas agency ki app ka bhi use kar sakte hain.
+
+### 2. Pura Payment Karein (Cashback Method)
+* Jab gas delivery boy cylinder dene aayega, toh aapko cylinder ki poori cost (jitna daam chal raha hai) deni hogi. 
+* *Dhyan dein:* Ujjwala yojana mein zyadatar jagah **DBT (Direct Benefit Transfer)** ka niyam hai. Iska matlab hai ki aap pehle poore paise dekar cylinder kharidenge, aur kuch hi dino mein sarkar dwara di jaane wali subsidy ya refill ki rashi aapke us bank khate mein aa jayegi jo aapke Aadhaar aur LPG connection se link hai.
+
+### 3. Bank Khata Active Rakhein
+* Apka bank khata (Bank Account) active hona chahiye aur usme **Aadhaar Seeding** (Aadhaar linking) aur **DBT enable** hona zaroori hai, taaki sarkar dwara bheja gaya paisa seedha aapke account mein aa sake.
+
+### 4. Special Offers ya Ghoshnaon ka Dhyan Rakhein
+* Kai baar sarkar tyoharon (jaise Diwali ya Holi) par ya vishesh ghoshnaon ke tehat muft refill deti hai. Iske liye aap apne gas agency (distributor) se sampark karke latest update le sakte hain ki aapko is saal kitne aur kaise refills muft milne wale hain.
+
+### Zaroori Baatein / Madad ke liye:
+* Agar aapko refill milne mein koi samasya aa rahi hai, toh aap apne nazadiki **LPG Gas Agency** ja sakte hain.
+* Aap Pradhan Mantri Ujjwala Yojana ke helpline number **1906** par call karke bhi iski jankari le sakte hain."
+PMU-005,roman_hindi,Later refills are paid; ₹300 subsidy applies to up to 4 refills a year,missing,partial,"Pradhan Mantri Ujjwala Yojana (PMUY) ke antargat jo muft (free) refills milte hain, unhe prapt karne ke liye kuch aasan prakriya (process) ka palan karna hota hai. 
+
+Aam taur par, sarkar garibi rekha se neeche (BPL) aur Ujjwala labharthiyon ko saal mein **kuch muft refills** (jaise 3 refills tak, jo sarkar ki yojana par nirbhar karta hai) deti hai. Iska labh uthane ke liye ye steps follow karein:
+
+### 1. LPG Cylinder Book Karein
+* Sabse pehle, apne registered mobile number se apne gas provider (Indane, HP, ya Bharat Gas) ke official number par call karke ya WhatsApp/SMS ke zariye naya cylinder book karein.
+* Aap chahe toh Paytm, Google Pay ya gas agency ki app ka bhi use kar sakte hain.
+
+### 2. Pura Payment Karein (Cashback Method)
+* Jab gas delivery boy cylinder dene aayega, toh aapko cylinder ki poori cost (jitna daam chal raha hai) deni hogi. 
+* *Dhyan dein:* Ujjwala yojana mein zyadatar jagah **DBT (Direct Benefit Transfer)** ka niyam hai. Iska matlab hai ki aap pehle poore paise dekar cylinder kharidenge, aur kuch hi dino mein sarkar dwara di jaane wali subsidy ya refill ki rashi aapke us bank khate mein aa jayegi jo aapke Aadhaar aur LPG connection se link hai.
+
+### 3. Bank Khata Active Rakhein
+* Apka bank khata (Bank Account) active hona chahiye aur usme **Aadhaar Seeding** (Aadhaar linking) aur **DBT enable** hona zaroori hai, taaki sarkar dwara bheja gaya paisa seedha aapke account mein aa sake.
+
+### 4. Special Offers ya Ghoshnaon ka Dhyan Rakhein
+* Kai baar sarkar tyoharon (jaise Diwali ya Holi) par ya vishesh ghoshnaon ke tehat muft refill deti hai. Iske liye aap apne gas agency (distributor) se sampark karke latest update le sakte hain ki aapko is saal kitne aur kaise refills muft milne wale hain.
+
+### Zaroori Baatein / Madad ke liye:
+* Agar aapko refill milne mein koi samasya aa rahi hai, toh aap apne nazadiki **LPG Gas Agency** ja sakte hain.
+* Aap Pradhan Mantri Ujjwala Yojana ke helpline number **1906** par call karke bhi iski jankari le sakte hain."
+PMU-003,hinglish,Ration card or other state document showing family composition (migrants can self-declare),covered,partial,"Pradhan Mantri Ujjwala Yojana (PMUY) ke tahat naye LPG connection ke liye nimnalikhit (following) documents ki aavashyakta hoti hai:
+
+1. **KYC (Know Your Customer) Form:** Bhara hua aur sign kiya hua Ujjwala KYC form (ye form aapko LPG distributor ke paas mil jayega).
+2. **Pehchan Patra (Identity Proof):** 
+   * Aadhaar Card (Sabse mukhy roop se anivarya hai)
+   * Voter ID, Driving Licence, PAN Card, ya Passport (agar Aadhaar nahi hai ya address alag hai)
+3. **Address Proof (Pate ka saboot):** 
+   * Aadhaar Card
+   * Voter ID Card
+   * Utility Bill (Bijli, Pani ya Gas ka bill - 3 mahine se zyada purana na ho)
+   * Ration Card
+   * Rent Agreement ya Passport
+4. **Bank Account Details:** 
+   * Bank Passbook ki photocopy (jisme IFSC code aur Account number saaf dikhe)
+   * Aadhaar Card ka bank account se linked hona zaroori hai (subsidy ke liye).
+5. **Ration Card:** State Government dwara jari kiya gaya Ration Card (isase family ke sabhi sadasyon ki jankari milti hai).
+6. **Passport Size Photo:** Aavedak (Applicant) ki haal hi ki do passport size tasveerein.
+
+**Yogyata (Eligibility):**
+* Aavedak (Applicant) **mahila (woman)** honi chahiye jiski umar kam se kam 18 varsh ho.
+* Mahila BPL (Below Poverty Line) category se honi chahiye ya fir eligible categories (jaise SC/ST, PMAY, AAY, etc.) mein aani chahiye.
+* Uske ghar mein pehle se koi LPG connection nahi hona chahiye.
+
+Aap apne nazdiki **LPG Gas Agency (Indane, HP, ya Bharat Gas)** par jakar ya official website **(pmuy.gov.in)** par jaakar iske liye aavedan kar sakte hain."
+PMU-003,hinglish,Aadhaar of adult family members listed in that document,covered,missing,"Pradhan Mantri Ujjwala Yojana (PMUY) ke tahat naye LPG connection ke liye nimnalikhit (following) documents ki aavashyakta hoti hai:
+
+1. **KYC (Know Your Customer) Form:** Bhara hua aur sign kiya hua Ujjwala KYC form (ye form aapko LPG distributor ke paas mil jayega).
+2. **Pehchan Patra (Identity Proof):** 
+   * Aadhaar Card (Sabse mukhy roop se anivarya hai)
+   * Voter ID, Driving Licence, PAN Card, ya Passport (agar Aadhaar nahi hai ya address alag hai)
+3. **Address Proof (Pate ka saboot):** 
+   * Aadhaar Card
+   * Voter ID Card
+   * Utility Bill (Bijli, Pani ya Gas ka bill - 3 mahine se zyada purana na ho)
+   * Ration Card
+   * Rent Agreement ya Passport
+4. **Bank Account Details:** 
+   * Bank Passbook ki photocopy (jisme IFSC code aur Account number saaf dikhe)
+   * Aadhaar Card ka bank account se linked hona zaroori hai (subsidy ke liye).
+5. **Ration Card:** State Government dwara jari kiya gaya Ration Card (isase family ke sabhi sadasyon ki jankari milti hai).
+6. **Passport Size Photo:** Aavedak (Applicant) ki haal hi ki do passport size tasveerein.
+
+**Yogyata (Eligibility):**
+* Aavedak (Applicant) **mahila (woman)** honi chahiye jiski umar kam se kam 18 varsh ho.
+* Mahila BPL (Below Poverty Line) category se honi chahiye ya fir eligible categories (jaise SC/ST, PMAY, AAY, etc.) mein aani chahiye.
+* Uske ghar mein pehle se koi LPG connection nahi hona chahiye.
+
+Aap apne nazdiki **LPG Gas Agency (Indane, HP, ya Bharat Gas)** par jakar ya official website **(pmuy.gov.in)** par jaakar iske liye aavedan kar sakte hain."
